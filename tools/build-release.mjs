@@ -114,6 +114,7 @@ const readme = [
   'npm run docs:consistency          # 文档数字与测试规模一致',
   'npm run demo:check                # 离线演示四组样例 4/4（需浏览器；CI 跳过）',
   'npm run preflight                 # 发布前一条命令：演示+静态站+法规+文档+评测（无浏览器加 -- --skip-browser）',
+  'npm run release:verify -- <发布包目录>  # 校验哈希、bundle HEAD、zip 入口与自检报告',
   'node eval/run-eval.mjs --validate # 50 例标注集校验',
   '```',
   '',

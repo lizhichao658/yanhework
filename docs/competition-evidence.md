@@ -2,6 +2,16 @@
 
 按常见评审维度整理“做了什么、证据在哪、怎么复现、还差什么”。所有命令在仓库根目录执行；Windows 用 `npm.cmd`。按三项竞赛方向逐条对照（方向一/二/三判定与缺口）见 `docs/competition-matrix.md`；现场问答口径见 `docs/qna.md`。
 
+## 填表速查（可直接改写）
+
+| 能力 | 可写的一句话 | 证据文件 | 一条命令 |
+|---|---|---|---|
+| 公网可体验入口 | 已完成离线演示、静态评审站与离线 zip；真实模型 H5 代码与部署文件就绪，待 Key 与托管账号。 | `docs/deploy-h5.md`、`docs/online-acceptance.md` | `npm run release:verify -- <发布包目录>` |
+| 30–50 例评测 | 50 例标注集（31 官方改编 / 12 构造 / 7 合规），规则层召回 12.7%、精确率 78.9%、检出 30.2%、负例误报 0；真实模型待跑。 | `eval/README.md`、`docs/eval-gaps.md` | `npm run eval:rules` |
+| AIGC 标识 | 显式角标 + 隐式元数据（模型 / 提示词 / 生成时间），Word/JSON 导出保留标识。 | `docs/aigc-compliance.md` | `npm test -- review-workflow report-content` |
+| 多用户与云端案例 | 云端案例按 owner 隔离，每人 50 条、软删除、单条 ≤200KB，本机先存后异步同步。 | `docs/cloud-cases.md` | `npm run test:integration` |
+| 法规 RAG | 登记 11 部法规 / 18 条 / 20 条引用；命中法条注入上下文、引用回验、检索不到降级。 | `docs/law-registry.md` | `npm run law:check` |
+
 ## 3 分钟评审路径
 
 1. 双击 `demo/打开离线演示.cmd`（或直接打开 `demo/index.html?sample=0`）：不联网、不调模型，先看 C01 真实模型回放（12 条线索 / 22 项待办 / 0.008 元）；
