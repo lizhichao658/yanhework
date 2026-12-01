@@ -89,6 +89,8 @@ function toResult(sample) {
 }
 
 const fixtures = SAMPLES.map((s) => ({ id: s.id, scene: s.scene, label: s.label, text: s.text, result: toResult(s) }))
+const replay = JSON.parse(fs.readFileSync(new URL('./fixtures/c01.json', import.meta.url), 'utf8'))
+fixtures.unshift(replay)
 const out = '// 由 demo/build-fixtures.mjs 生成，请勿手改。\nwindow.__YANHE_DEMO_FIXTURES__ = ' + JSON.stringify(fixtures, null, 2) + '\n'
 fs.writeFileSync(new URL('./fixtures.js', import.meta.url), out, 'utf8')
 console.log('fixtures:', fixtures.map((f) => `${f.id}:${f.result.findings.length}线索/${f.result.manualChecks.length}待办/${((f.result.lawContext && f.result.lawContext.articles) || []).length}法条`).join('  '))

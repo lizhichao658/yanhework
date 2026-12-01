@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>言合 · 离线评审演示</title>
-  <meta name="description" content="言合离线评审演示：内置三组样例结果，使用本地规则与演示模板生成，不调用模型。">
+  <meta name="description" content="言合离线评审演示：内置四组样例（含一组 2026-11-10 真实模型回放），其余由本地规则与演示模板生成，不调用模型。">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -18,7 +18,7 @@
     </div>
     <div class="quota" id="quota" aria-live="polite">正在读取演示额度…</div>
   </header>
-  <div style="max-width:1240px;margin:18px auto 0;padding:10px 16px;border-left:4px solid #B4552D;background:#FBF3EA;color:#7a4a32;font-size:14px;line-height:1.7;">离线演示：内置三组样例结果，使用本地规则与演示模板生成，<strong>不调用模型、不联网</strong>。真实模型效果见在线版或小程序；本页仅用于评审现场展示交互与结果形态。</div>
+  <div style="max-width:1240px;margin:18px auto 0;padding:10px 16px;border-left:4px solid #B4552D;background:#FBF3EA;color:#7a4a32;font-size:14px;line-height:1.7;">离线演示：内置四组样例（含一组 2026-11-10 真实模型回放），其余由本地规则与演示模板生成，<strong>不调用模型、不联网</strong>。真实模型效果见在线版或小程序；本页仅用于评审现场展示交互与结果形态。</div>
 
   <main class="layout">
     <section class="card input-card" aria-labelledby="inputTitle">
@@ -28,8 +28,8 @@
       </div>
 
       <div class="scenes" role="tablist" aria-label="内容场景">
-        <button type="button" role="tab" class="scene is-active" data-scene="laozihao" aria-selected="true">老字号</button>
-        <button type="button" role="tab" class="scene" data-scene="feiyi" aria-selected="false">非遗</button>
+        <button type="button" role="tab" class="scene" data-scene="laozihao" aria-selected="false">老字号</button>
+        <button type="button" role="tab" class="scene is-active" data-scene="feiyi" aria-selected="true">非遗</button>
         <button type="button" role="tab" class="scene" data-scene="other" aria-selected="false">地方商家</button>
       </div>
 
@@ -42,9 +42,10 @@
 
       <div class="samples">
         <span>试试样例：</span>
-        <button type="button" class="link" data-sample="0">非遗剪纸</button>
-        <button type="button" class="link" data-sample="1">老字号糕点</button>
-        <button type="button" class="link" data-sample="2">地方农产品</button>
+        <button type="button" class="link" data-sample="0">C01 真实模型回放</button>
+        <button type="button" class="link" data-sample="1">非遗剪纸</button>
+        <button type="button" class="link" data-sample="2">老字号糕点</button>
+        <button type="button" class="link" data-sample="3">地方农产品</button>
       </div>
 
       <button type="button" id="submit" class="primary">提交检查</button>
@@ -69,4 +70,6 @@
   <script src="fixtures.js"></script><script src="demo-shim.js"></script><script src="app.js"></script>
 </body>
 </html>
+
+
 

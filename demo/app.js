@@ -16,6 +16,11 @@
     }
   ]
 
+  var FIXTURES = window.__YANHE_DEMO_FIXTURES__ || []
+  if (FIXTURES.length === 4) {
+    SAMPLES = FIXTURES.map(function (f) { return { scene: f.scene, text: f.text } })
+  }
+
   var ERROR_TEXT = {
     DEMO_RATE_LIMIT: '今天的公开演示次数已用完，请明天再试，或按 README 在本地运行完整版。',
     DEMO_BUDGET_EXHAUSTED: '今天的公开演示额度已用完，请明天再试。',
@@ -151,7 +156,7 @@
     if (!list.length) return null
     var wrap = el('div')
     var platformHead = section('平台稿', '需人工核验并保留标识')
-    platformHead.appendChild(badge(result.demoMode === 'offline' ? '演示稿' : 'AI 生成', 'ai'))
+    platformHead.appendChild(badge(result.demoMode === 'replay' ? '模型回放稿' : (result.demoMode === 'offline' ? '演示稿' : 'AI 生成'), 'ai'))
     wrap.appendChild(platformHead)
     var tabs = el('div', 'platform-tabs')
     list.forEach(function (item, index) {
@@ -182,7 +187,7 @@
 
     var head = el('div', 'result-head')
     head.appendChild(el('h2', null, '检查结果'))
-    head.appendChild(badge(result.demoMode === 'offline' ? '离线演示' : '已完成', ''))
+    head.appendChild(badge(result.demoMode === 'replay' ? '真实模型回放' : (result.demoMode === 'offline' ? '离线演示' : '已完成'), ''))
     if (result.model) head.appendChild(badge('模型：' + result.model, 'ai'))
     if (result.promptVersion) head.appendChild(badge('提示词：' + result.promptVersion, ''))
     resultEl.appendChild(head)
@@ -207,7 +212,7 @@
 
     if (result.rewrittenText) {
       var rewriteHead = section('整稿改写建议', '应用前须逐项核验')
-      rewriteHead.appendChild(badge(result.demoMode === 'offline' ? '演示改写' : 'AI 生成', 'ai'))
+      rewriteHead.appendChild(badge(result.demoMode === 'replay' ? '模型回放改写' : (result.demoMode === 'offline' ? '演示改写' : 'AI 生成'), 'ai'))
       resultEl.appendChild(rewriteHead)
       var rewrite = el('div', 'platform-text', result.rewrittenText)
       resultEl.appendChild(rewrite)
@@ -382,4 +387,5 @@
     setTimeout(submit, 300)
   }
 })()
+
 

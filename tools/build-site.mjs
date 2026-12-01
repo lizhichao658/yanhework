@@ -62,7 +62,7 @@ const html = `<!doctype html>
   <div class="grid">
     <a class="card" href="demo/index.html">
       <div class="t">离线评审演示 →</div>
-      <div class="d">内置三组样例，完整展示风险线索、人工待办、参考法条与平台稿；页面明确标注“离线演示”。</div>
+      <div class="d">内置四组样例（含 C01 真实模型回放），完整展示风险线索、人工待办、参考法条与平台稿；页面明确标注“真实模型回放 / 离线演示”。</div>
     </a>
     <a class="card" href="eval/index.html">
       <div class="t">评测报告（规则层） →</div>
@@ -84,7 +84,7 @@ const html = `<!doctype html>
 
   <h2>建议评审路线（约 5 分钟）</h2>
   <ol>
-    <li>打开「离线评审演示」，提交一段样例，看线索、待办、法条、改写与「演示」标注；</li>
+    <li>打开「离线评审演示」，提交一段样例，看 C01 真实回放的语义线索、待办、法条与「模型回放」标注；</li>
     <li>打开「评测报告」，看 50 例逐例命中/漏检与规则层基线，确认哪些不是模型效果；</li>
     <li>看「能力边界 PDF」，核对“不做什么”与证据到哪一步，再决定是否读仓库里的源码与测试。</li>
   </ol>
@@ -99,3 +99,4 @@ const html = `<!doctype html>
 `
 fs.writeFileSync(path.join(site, 'index.html'), html, 'utf8')
 console.log(`site: _site (demo/ + eval/ + index.html${fs.existsSync(pdf) ? ' + capability-boundary.pdf' : ''})`)
+
