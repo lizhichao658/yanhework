@@ -22,7 +22,7 @@ git push -u origin main
 
 ## 2. Render 部署
 
-> 只想给评委一个不花钱、不联网的入口：先看第 2.1 节的离线演示，再决定是否部署真实模型。
+> 只想给评委一个不花钱、不联网的入口：先看第 2.3 节的离线演示，再决定是否部署真实模型。
 
 ### 2.1 生成移交发布包（本地，无需账号）
 
@@ -34,7 +34,15 @@ npm run release:build -- --out <输出目录>
 
 发布前会自动跑一次离线演示冒烟：用本机 Chrome/Edge 打开四组样例（`sample=0..3`），检查场景、线索数与回放角标，4/4 通过才继续打包。没有浏览器或 CI 环境加 `--skip-demo` 跳过。更完整的发布前检查用 `npm run preflight`（见 `docs/ci.md`）。
 
-### 2.2 Render 真实模型部署
+拿到发布包的人可以一条命令核对“没被改过”：
+
+```bash
+npm run release:verify -- <发布包目录>
+```
+
+它会检查 `SHA256SUMS.txt` 逐文件哈希、`RELEASE.json` 与清单一致、`git bundle` 可验证且 HEAD 一致、静态站 zip 的四入口齐全、`发布前自检报告` 结论为“全部通过”。任何一项不一致都会退出码 1。
+
+### 2.2 Render 真实模型部署（需要 ARK Key）
 
 1. 注册 Render，选 **New → Blueprint**，连接刚推的仓库；
 2. Render 会读取 `render.yaml`：`npm ci --omit=dev`、`node server/index.cjs`、健康检查 `/api/demo/health`；
@@ -45,7 +53,7 @@ npm run release:build -- --out <输出目录>
 
 免费实例 15 分钟无访问会休眠，冷启动约 30–60 秒；评审前一天先访问一次唤醒。
 
-## 2.1 只发布离线演示（GitHub Pages，无需 Key）
+### 2.3 只发布离线演示（GitHub Pages，无需 Key）
 
 如果暂时没有 ARK Key、也不想开 Render，可以先把 `demo/` 发成公开静态页：
 

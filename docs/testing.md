@@ -122,3 +122,6 @@ npm run test:integration   # 需 MONGOMS_SYSTEM_BINARY 或首次下载 mongod
 
 无浏览器环境用 `npm run preflight -- --skip-browser`；CI 不跑浏览器部分，只跑单测/法规/文档/评测。
 
+发布包校验（2026-12-01 实测）：`npm run release:verify -- release` 六项 PASS——目录存在、7 个文件哈希、RELEASE.json、bundle HEAD、静态站 zip 四入口、preflight 报告 6 项；篡改 README 后哈希与大小两项 FAIL、退出码 1。
+
+
