@@ -63,6 +63,9 @@ http.createServer((req, res) => {
     const inject = '<script>window.addEventListener("load",function(){var card=document.querySelector(".card");var ta=document.querySelector("textarea");var pre=document.createElement("pre");pre.style.cssText="position:fixed;left:0;top:0;z-index:99;background:#fff;padding:8px;font-size:12px";pre.textContent="inner="+innerWidth+" scroll="+document.documentElement.scrollWidth+" card="+card.getBoundingClientRect().width+" ta="+ta.getBoundingClientRect().width;document.body.appendChild(pre)})</script>'
     body = Buffer.from(body.toString('utf8').replace('</body>', inject + '</body>'), 'utf8')
   }
-  res.writeHead(200, { 'Content-Type': types[path.extname(name)] || 'text/plain' })
+  res.writeHead(200, {
+    'Content-Type': types[path.extname(name)] || 'text/plain',
+    'Content-Security-Policy': "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; frame-ancestors 'none'"
+  })
   res.end(body)
 }).listen(port, '127.0.0.1', () => console.log('preview: http://127.0.0.1:' + port + '/#sample'))

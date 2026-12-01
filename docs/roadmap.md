@@ -39,7 +39,7 @@
 - 接口：`GET /api/demo/health`、`POST /api/demo/review`；每日预算（默认 3 元）、单 IP 次数（默认 3）、1500 字、单并发。
 - 安全：模型 Key 只在服务端；`/api/review` 仍要访问口令；演示页有 CSP、输出用 `textContent`。
 - 本地已验：页面 200、健康检查、假数据结果页截图、4 条接口测试。
-- 本地仓库已 `git init`（main）；`docs/yanhe-repo.bundle` 可离线克隆后推送。- 推送仓库与上线步骤见 `docs/git-and-deploy.md`、`docs/deploy-h5.md`（Render Blueprint + 环境变量 + 验证命令）；仓库已含 `render.yaml`、`Dockerfile`、`.dockerignore`。
+- 本地仓库已 `git init`（main）；`docs/yanhe-repo.bundle` 可离线克隆后推送。- 部署后自检：`node tools/check-deploy.mjs <url>`；验收清单见 `docs/online-acceptance.md`。- 推送仓库与上线步骤见 `docs/git-and-deploy.md`、`docs/deploy-h5.md`（Render Blueprint + 环境变量 + 验证命令）；仓库已含 `render.yaml`、`Dockerfile`、`.dockerignore`。
 - 真实 Key 到位后先本地跑 12 例冒烟（见 `docs/eval-runbook.md`），再上线做一次真实端到端。
 
 ## 4. 多用户与云端案例（已实现，待真机验收）
@@ -78,6 +78,7 @@ node eval/run-eval.mjs --rules --out eval/report-rules.md
 node eval/run-eval.mjs --replay "<C01 的 02-输出目录>" --only C01 --out eval/report-c01.md
 node tools/preview-demo.cjs 8013   # 打开 http://127.0.0.1:8013/#sample
 ```
+
 
 
 

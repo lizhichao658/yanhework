@@ -20,7 +20,8 @@
     "eval:rules": "node eval/run-eval.mjs --rules --out eval/report-rules.md",
     "eval:gaps": "node eval/gaps.mjs",
     "docs:check": "node tools/check-docs.mjs",
-    "demo:build": "node demo/build-fixtures.mjs"
+    "demo:build": "node demo/build-fixtures.mjs",
+    "deploy:check": "node tools/check-deploy.mjs"
   },
   "dependencies": {
     "@dcloudio/uni-app": "3.0.0-5020620260917001",
