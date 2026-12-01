@@ -95,3 +95,14 @@ npm run test:integration   # 需 MONGOMS_SYSTEM_BINARY 或首次下载 mongod
 
 
 
+
+## 离线演示四组样例冒烟（2026-12-01 实测）
+
+`npm run demo:check` 用本机 Chrome 打开 `demo/index.html?sample=0..3`，检查场景、线索数与角标；四组均 PASS：
+
+- sample=0：C01 真实模型回放，12 条线索，`真实模型回放` 角标；
+- sample=1：非遗剪纸，3 条线索；
+- sample=2：老字号糕点，3 条线索；
+- sample=3：地方农产品，0 条线索（合规样例）。
+
+该脚本依赖本机浏览器，不进 CI；发布前在 Windows 上跑一次即可。

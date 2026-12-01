@@ -37,7 +37,7 @@
     SERVICE_ERROR: '检查未能完成，请稍后重试。'
   }
 
-  var state = { scene: 'laozihao', busy: false, result: null, text: '', demoEnabled: false, platforms: [], activePlatform: '' }
+  var state = { scene: 'feiyi', busy: false, result: null, text: '', demoEnabled: false, platforms: [], activePlatform: '' }
 
   var $ = function (id) { return document.getElementById(id) }
   var textEl = $('text')
@@ -381,8 +381,12 @@
   refreshQuota()
   showEmpty()
 
-  // 演示链接：/#sample 自动填入一条样例并提交，方便评委或截图直接看到结果。
-  if (window.location.hash === '#sample') {
+  // 演示链接：/#sample 或 /?sample=N 自动填入一条样例并提交，方便评委或截图直接看到结果。
+  var sampleParam = new URLSearchParams(window.location.search).get('sample')
+  if (sampleParam !== null && /^\d+$/.test(sampleParam)) {
+    applySample(Number(sampleParam))
+    setTimeout(submit, 300)
+  } else if (window.location.hash === '#sample') {
     applySample(0)
     setTimeout(submit, 300)
   }

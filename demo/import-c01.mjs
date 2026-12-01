@@ -63,10 +63,14 @@ const platforms = (data.platforms || []).map((p) => ({ key: p.key, label: p.labe
 
 const aiCount = findings.filter((f) => f.source === 'ai').length
 const ruleCount = findings.filter((f) => f.source === 'rule').length
+const usage = provider.usage || {}
+const cost = ((usage.promptTokens || 0) * 0.8 + (usage.completionTokens || 0) * 2.7) / 1e6
+const usageText =
+  `${raw.elapsedSec || 51} 秒、输入 ${usage.promptTokens || 0} / 输出 ${usage.completionTokens || 0} tokens、约 ${cost.toFixed(5)} 元`
 const result = {
   demoMode: 'replay',
   summary:
-    `真实模型回放（2026-11-10，${provider.model} / ${provider.promptVersion}）：` +
+    `真实模型回放（2026-11-10，${provider.model} / ${provider.promptVersion}，${usageText}）：` +
     `模型返回 ${aiCount} 条语义线索与 9 项人工待办，叠加本地规则 ${ruleCount} 条（其中 4 条为事实资料中“非遗”正常引用的误报）；` +
     `共 ${findings.length} 条线索、${manualChecks.length} 项待办。回放不调用模型，规则引用已按 2025 修订后的登记表校正。`,
   findings,

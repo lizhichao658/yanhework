@@ -60,9 +60,9 @@ const html = `<!doctype html>
   <p class="lead">老字号、非遗项目与地方商家的发布前内容自检工作台。这里放的是评委可以直接打开的静态材料：不登录、不调用模型、不产生费用。</p>
 
   <div class="grid">
-    <a class="card" href="demo/index.html">
+    <a class="card" href="demo/index.html?sample=0">
       <div class="t">离线评审演示 →</div>
-      <div class="d">内置四组样例（含 C01 真实模型回放），完整展示风险线索、人工待办、参考法条与平台稿；页面明确标注“真实模型回放 / 离线演示”。</div>
+      <div class="d">点开即看 C01 真实模型回放（2026-11-10，51 秒 / 0.008 元 / 12 条线索）；另有非遗、老字号、农产品三组规则样例；页面明确标注“真实模型回放 / 离线演示”。</div>
     </a>
     <a class="card" href="eval/index.html">
       <div class="t">评测报告（规则层） →</div>
@@ -99,4 +99,5 @@ const html = `<!doctype html>
 `
 fs.writeFileSync(path.join(site, 'index.html'), html, 'utf8')
 console.log(`site: _site (demo/ + eval/ + index.html${fs.existsSync(pdf) ? ' + capability-boundary.pdf' : ''})`)
+
 
