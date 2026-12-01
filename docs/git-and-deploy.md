@@ -22,6 +22,18 @@ git push -u origin main
 
 ## 2. Render 部署
 
+> 只想给评委一个不花钱、不联网的入口：先看第 2.1 节的离线演示，再决定是否部署真实模型。
+
+### 2.1 生成移交发布包（本地，无需账号）
+
+```bash
+npm run release:build -- --out <输出目录>
+```
+
+输出：`yanhe-repo.bundle`（完整 Git 历史）、`言合-评审材料-静态站.zip`（离线演示+规则报告+PDF）、`言合-能力边界与评测说明.pdf`、`SHA256SUMS.txt`、`RELEASE.json`、`README-移交说明.md`。把整个目录拷给队友或上传网盘即可，对方用 `git clone yanhe-repo.bundle` 就能复现。
+
+### 2.2 Render 真实模型部署
+
 1. 注册 Render，选 **New → Blueprint**，连接刚推的仓库；
 2. Render 会读取 `render.yaml`：`npm ci --omit=dev`、`node server/index.cjs`、健康检查 `/api/demo/health`；
 3. 在 Environment 里填 `ARK_API_KEY`（普通按量 Key，不能是套餐 Key）；`ARK_KEY_TYPE=payg` 已写好；

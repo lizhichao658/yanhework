@@ -25,7 +25,8 @@
     "eval:report": "node eval/build-report.mjs",
     "site:build": "node tools/build-site.mjs",
     "site:zip": "node tools/zip-site.mjs",
-    "docs:consistency": "node tools/check-consistency.mjs"
+    "docs:consistency": "node tools/check-consistency.mjs",
+    "release:build": "node tools/build-release.mjs"
   },
   "dependencies": {
     "@dcloudio/uni-app": "3.0.0-5020620260917001",
