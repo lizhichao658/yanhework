@@ -37,7 +37,7 @@ git push -u origin main
 
 1. 仓库推到 GitHub；
 2. **Settings → Pages → Source** 选 **GitHub Actions**；
-3. 推送 `main`（或手动跑 `pages` workflow），地址为 `https://<用户名>.github.io/<仓库名>/`；
+3. 推送 `main`（或手动跑 `pages` workflow），地址为 `https://<用户名>.github.io/<仓库名>/`，下面有 `/demo/`（离线演示）与 `/eval/`（规则层评测报告）；
 4. 验收：`node tools/check-deploy.mjs https://<用户名>.github.io/<仓库名>/ --static`。
 
 这个入口只展示内置样例，页面明确标注“离线演示”，不调用模型；真实模型入口仍走 Render。GitHub Pages 不支持自定义响应头，静态检查会跳过 CSP 与接口。
@@ -71,5 +71,6 @@ curl -s -X POST https://<服务名>.onrender.com/api/demo/review \
 ```
 
 第二条会真实调用方舟并产生约 0.008 元费用；返回 `ok:true` 且 `result.findings` 非空即打通。完整边界见 `docs/capability-boundary.md`，成本见 `docs/eval-runbook.md`。
+
 
 

@@ -28,3 +28,6 @@ docs/_preview*/
 
 docs/*.bundle
 
+
+_site/
+eval/site/

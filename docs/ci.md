@@ -1,6 +1,6 @@
 # 持续集成（GitHub Actions）
 
-工作流：`.github/workflows/ci.yml`（测试）与 `.github/workflows/pages.yml`（离线演示静态发布），推送到 `main` 时自动跑。
+工作流：`.github/workflows/ci.yml`（测试）与 `.github/workflows/pages.yml`（评审站静态发布：落地页 + 离线演示 + 规则报告），推送到 `main` 时自动跑。
 
 ## 默认任务：单测 + 法规 + 文档 + 评测校验
 
@@ -56,4 +56,5 @@ Windows 下建议用 `npm.cmd`，避免 PowerShell 执行策略拦截 `npm.ps1`�
 | integration | mongod 下载日志 | 镜像不可达、版本变量拼错 |
 
 CI 通过不等于公网可用；公网验收用 `tools/check-deploy.mjs`，见 `docs/online-acceptance.md`。
+
 

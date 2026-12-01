@@ -24,10 +24,12 @@
 
 ## 发布成公开链接（GitHub Pages）
 
-仓库推到 GitHub 后，在 **Settings → Pages → Build and deployment → Source** 选 **GitHub Actions**，再推一次 `main`（或手动跑 `pages` workflow）。`demo/` 会作为静态站点发布，地址形如：
+仓库推到 GitHub 后，在 **Settings → Pages → Build and deployment → Source** 选 **GitHub Actions**，再推一次 `main`（或手动跑 `pages` workflow）。发布的是 `tools/build-site.mjs` 组装的评审站：
 
 ```
-https://<用户名>.github.io/<仓库名>/
+https://<用户名>.github.io/<仓库名>/          # 落地页
+https://<用户名>.github.io/<仓库名>/demo/     # 本页
+https://<用户名>.github.io/<仓库名>/eval/     # 规则层评测报告
 ```
 
 发布后可用静态检查确认：
@@ -36,7 +38,7 @@ https://<用户名>.github.io/<仓库名>/
 node tools/check-deploy.mjs https://<用户名>.github.io/<仓库名>/ --static
 ```
 
-GitHub Pages 不能设置自定义响应头，所以 `--static` 会跳过 CSP 与接口检查。这是“离线演示”的公网入口，不调用模型；真实模型入口仍需 Render + ARK Key。
+GitHub Pages 不能设置自定义响应头，所以 `--static` 会跳过 CSP 与接口检查，但会检查落地页、`demo/` 与 `eval/` 三个入口。这是“离线演示”的公网入口，不调用模型；真实模型入口仍需 Render + ARK Key。
 
 ## 重新生成
 

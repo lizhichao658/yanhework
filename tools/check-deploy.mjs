@@ -49,7 +49,16 @@ async function main() {
   }
 
   if (staticOnly) {
-    console.log('SKIP  健康接口 / 演示审核（--static，静态离线演示不含接口）')
+    for (const [name, p, marker] of [['离线演示', '/demo/', '离线评审演示'], ['评测报告', '/eval/', '50 例标注集']]) {
+      try {
+        const response = await fetchWithTimeout(base + p)
+        const text = await response.text()
+        record(response.ok && text.includes(marker), name, `HTTP ${response.status}，${text.length} 字节`)
+      } catch (error) {
+        record(false, name, error.message)
+      }
+    }
+    console.log('SKIP  健康接口 / 演示审核（--static，静态站点不含接口）')
     const failedStatic = results.filter((r) => !r.ok)
     console.log('\n' + (failedStatic.length ? `结果：${failedStatic.length} 项未通过` : '结果：全部通过'))
     process.exit(failedStatic.length ? 1 : 0)
