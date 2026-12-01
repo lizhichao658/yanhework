@@ -8,7 +8,7 @@
 | --- | --- | --- | --- |
 | 1. AIGC 显式标识 | 显式 + 隐式元数据完成 | 角标、导出注记、`provider.aiMetadata`；`docs/aigc-compliance.md`；`npm test` 含 6 条标识用例 | 真机目视验收；同步到交付副本 |
 | 2. 准确率与漏检率评测 | 50 例标注集 + 校验器 + 规则层基线 | `eval/cases.json`、`eval/run-eval.mjs`（`--validate/--rules/--estimate/--limit`）、`docs/eval-runbook.md` | ARK Key 跑真实模型；官方案例换决定书原文 |
-| 3. 公网可体验入口 | H5 页面、演示接口、部署文件、离线评审演示完成 | `web/`、`render.yaml`、`Dockerfile`、`docs/deploy-h5.md`、截图、4 条接口测试 | 仓库 + Render 账号 + ARK Key；上线后真实端到端 |
+| 3. 公网可体验入口 | H5 页面、演示接口、部署文件、离线评审演示、Pages 静态发布完成 | `web/`、`demo/`、`render.yaml`、`Dockerfile`、`docs/deploy-h5.md`、`docs/git-and-deploy.md`、截图、4 条接口测试 | 仓库 + Render 账号 + ARK Key；上线后真实端到端 |
 | 4. 多用户与云端案例 | 云端案例库与同步完成（待控制台建集合/索引） | `server/cloud-cases.cjs`、`miniprogram/utils/case-sync.js`、`docs/cloud-cases.md`、13 条单测 + 3 条 Mongo 集成 | 真机双账号验收、控制台建集合与索引 |
 | 5. 规则库升级为法规 RAG | 检索、注入、引用回验与降级完成；待模型实测 | `src/core/laws.json`、`server/law-registry.cjs`、`server/law-context.cjs`、`server/law-citations.cjs`、24 条法规测试、H5/小程序「参考法条」区、离线演示 \| 真实模型输出抽样与误报复盘 |
 
@@ -39,7 +39,11 @@
 - 接口：`GET /api/demo/health`、`POST /api/demo/review`；每日预算（默认 3 元）、单 IP 次数（默认 3）、1500 字、单并发。
 - 安全：模型 Key 只在服务端；`/api/review` 仍要访问口令；演示页有 CSP、输出用 `textContent`。
 - 本地已验：页面 200、健康检查、假数据结果页截图、4 条接口测试。
-- 本地仓库已 `git init`（main）；`docs/yanhe-repo.bundle` 可离线克隆后推送。- 持续集成：`.github/workflows/ci.yml`，说明见 `docs/ci.md`；参赛证据索引见 `docs/competition-evidence.md`。- 部署后自检：`node tools/check-deploy.mjs <url>`；验收清单见 `docs/online-acceptance.md`。- 推送仓库与上线步骤见 `docs/git-and-deploy.md`、`docs/deploy-h5.md`（Render Blueprint + 环境变量 + 验证命令）；仓库已含 `render.yaml`、`Dockerfile`、`.dockerignore`。
+- 本地仓库已 `git init`（main）；`docs/yanhe-repo.bundle` 可离线克隆后推送。
+- 持续集成：`.github/workflows/ci.yml`，说明见 `docs/ci.md`；参赛证据索引见 `docs/competition-evidence.md`。
+- 离线演示的公开入口：`.github/workflows/pages.yml` 把 `demo/` 发到 GitHub Pages，验收用 `node tools/check-deploy.mjs <pages-url> --static`。
+- 部署后自检：`node tools/check-deploy.mjs <url>`；验收清单见 `docs/online-acceptance.md`。
+- 推送仓库与上线步骤见 `docs/git-and-deploy.md`、`docs/deploy-h5.md`（Render Blueprint + 环境变量 + 验证命令）；仓库已含 `render.yaml`、`Dockerfile`、`.dockerignore`。
 - 真实 Key 到位后先本地跑 12 例冒烟（见 `docs/eval-runbook.md`），再上线做一次真实端到端。
 
 ## 4. 多用户与云端案例（已实现，待真机验收）

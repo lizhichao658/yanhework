@@ -5,10 +5,11 @@
 const args = process.argv.slice(2)
 const base = (args.find((a) => !a.startsWith('--')) || '').replace(/\/+$/, '')
 const skipReview = args.includes('--skip-review')
+const staticOnly = args.includes('--static')
 const timeoutMs = Number((args.find((a) => a.startsWith('--timeout=')) || '').split('=')[1] || 60000)
 
 if (!base) {
-  console.error('用法：node tools/check-deploy.mjs https://<服务名>.onrender.com [--skip-review] [--timeout=60000]')
+  console.error('用法：node tools/check-deploy.mjs https://<服务名>.onrender.com [--skip-review] [--static] [--timeout=60000]')
   process.exit(2)
 }
 
@@ -36,11 +37,22 @@ async function main() {
     const response = await fetchWithTimeout(base + '/')
     const text = await response.text()
     const csp = response.headers.get('content-security-policy') || ''
-    record(response.ok && text.includes('言合') && text.includes('提交检查'), '首页可访问', `HTTP ${response.status}，${text.length} 字节`)
-    record(/default-src/.test(csp), 'CSP 响应头', csp ? csp.slice(0, 60) + '…' : '缺失')
+    record(response.ok && text.includes('言合') && (text.includes('提交检查') || text.includes('离线评审演示')), '首页可访问', `HTTP ${response.status}，${text.length} 字节`)
+    if (staticOnly) {
+      console.log('SKIP  CSP 响应头（--static，GitHub Pages 不支持自定义头）')
+    } else {
+      record(/default-src/.test(csp), 'CSP 响应头', csp ? csp.slice(0, 60) + '…' : '缺失')
+    }
     page = { status: response.status, csp }
   } catch (error) {
     record(false, '首页可访问', error.message)
+  }
+
+  if (staticOnly) {
+    console.log('SKIP  健康接口 / 演示审核（--static，静态离线演示不含接口）')
+    const failedStatic = results.filter((r) => !r.ok)
+    console.log('\n' + (failedStatic.length ? `结果：${failedStatic.length} 项未通过` : '结果：全部通过'))
+    process.exit(failedStatic.length ? 1 : 0)
   }
 
   try {

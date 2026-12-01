@@ -22,6 +22,22 @@
 - 内置结果由 `build-fixtures.mjs` 用本地规则与演示模板生成，页面已如实标注；
 - 真实评测见 `eval/README.md` 与 `docs/eval-gaps.md`。
 
+## 发布成公开链接（GitHub Pages）
+
+仓库推到 GitHub 后，在 **Settings → Pages → Build and deployment → Source** 选 **GitHub Actions**，再推一次 `main`（或手动跑 `pages` workflow）。`demo/` 会作为静态站点发布，地址形如：
+
+```
+https://<用户名>.github.io/<仓库名>/
+```
+
+发布后可用静态检查确认：
+
+```bash
+node tools/check-deploy.mjs https://<用户名>.github.io/<仓库名>/ --static
+```
+
+GitHub Pages 不能设置自定义响应头，所以 `--static` 会跳过 CSP 与接口检查。这是“离线演示”的公网入口，不调用模型；真实模型入口仍需 Render + ARK Key。
+
 ## 重新生成
 
 ```bash

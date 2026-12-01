@@ -31,6 +31,16 @@ git push -u origin main
 
 免费实例 15 分钟无访问会休眠，冷启动约 30–60 秒；评审前一天先访问一次唤醒。
 
+## 2.1 只发布离线演示（GitHub Pages，无需 Key）
+
+如果暂时没有 ARK Key、也不想开 Render，可以先把 `demo/` 发成公开静态页：
+
+1. 仓库推到 GitHub；
+2. **Settings → Pages → Source** 选 **GitHub Actions**；
+3. 推送 `main`（或手动跑 `pages` workflow），地址为 `https://<用户名>.github.io/<仓库名>/`；
+4. 验收：`node tools/check-deploy.mjs https://<用户名>.github.io/<仓库名>/ --static`。
+
+这个入口只展示内置样例，页面明确标注“离线演示”，不调用模型；真实模型入口仍走 Render。GitHub Pages 不支持自定义响应头，静态检查会跳过 CSP 与接口。
 ## 3. 没有远端账号时
 
 仓库里带了一个 `docs/yanhe-repo.bundle`（Git bundle），可以离线复制到另一台机器再推：
@@ -61,4 +71,5 @@ curl -s -X POST https://<服务名>.onrender.com/api/demo/review \
 ```
 
 第二条会真实调用方舟并产生约 0.008 元费用；返回 `ok:true` 且 `result.findings` 非空即打通。完整边界见 `docs/capability-boundary.md`，成本见 `docs/eval-runbook.md`。
+
 
