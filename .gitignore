@@ -25,3 +25,6 @@ outputs/*.zip
 .run.json
 web-demo*.png
 docs/_preview*/
+
+docs/*.bundle
+
