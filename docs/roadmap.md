@@ -1,6 +1,6 @@
 # 言合完善路线图（2026-12）
 
-目标：把「实训作品」提升为可参加其他竞赛、可对外演示、可复核的产品。开发以本仓库为准；交付副本 `01-完整源码` 在里程碑同步（最近一次见 `docs/improvement-log.md`）。三项竞赛要求的逐条对照见 `docs/competition-matrix.md`。
+目标：把「实训作品」提升为可参加其他竞赛、可对外演示、可复核的产品。开发以本仓库为准；交付副本 `01-完整源码` 在里程碑同步（最近一次见 `docs/improvement-log.md`）。三项竞赛要求的逐条对照见 `docs/competition-matrix.md`；现场问答口径见 `docs/qna.md`。
 
 ## 状态总览
 
@@ -82,6 +82,7 @@ node eval/run-eval.mjs --rules --out eval/report-rules.md
 node eval/run-eval.mjs --replay "<C01 的 02-输出目录>" --only C01 --out eval/report-c01.md
 node tools/preview-demo.cjs 8013   # 打开 http://127.0.0.1:8013/#sample
 ```
+
 
 
 

@@ -48,7 +48,7 @@ ticketId 或 `budget`），读出时剥离 `_id`，使返回值与内存适配�
 ## 文档与数字一致性
 
 ```bash
-npm.cmd run docs:check        # 22 篇文档的链接、脚本、本机绝对路径
+npm.cmd run docs:check        # 23 篇文档的链接、脚本、本机绝对路径
 npm.cmd run docs:consistency  # 单测/集成/评测规模与文档数字是否一致
 ```
 
@@ -84,12 +84,13 @@ npm run test:integration   # 需 MONGOMS_SYSTEM_BINARY 或首次下载 mongod
 | `npm ci` | 644 packages，17.1 s |
 | `npm test` | 444 passed / 30 files，1.19 s |
 | `law:check` | 全部 lawRef 已登记，未引用已改号条款 |
-| `docs:check` | 22 篇 ok |
+| `docs:check` | 23 篇 ok |
 | `docs:consistency` | 16 篇 ok（444 单测 / 30 文件；10 集成 / 2 文件；50 例） |
 | `eval --validate` | 50 条通过（31 official / 12 constructed / 7 compliant） |
 | `test:integration` | 10 passed / 2 files，4.41 s（真实 mongod） |
 
 结论：仓库自包含，冷启动只依赖 npm registry 与本机 mongod（或首次下载）；没有“只在这台机器上通过”的隐式依赖。
+
 
 
 

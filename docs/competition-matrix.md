@@ -1,7 +1,7 @@
 # 三项竞赛要求 × 言合证据对照
 
 > 用途：报名、答辩或填表时直接查“这条要求对应哪个文件、哪条命令、哪张截图”。
-> 判定口径：✅ 有可运行实现与可复现证据；⚠️ 部分满足或需补材料；❌ 当前不成立。
+> 判定口径：✅ 有可运行实现与可复现证据；⚠️ 部分满足或需补材料；❌ 当前不成立。现场问答口径见 `docs/qna.md`。
 
 ## 0. 一句话与现状
 
@@ -15,7 +15,7 @@
 | 多用户与云端案例 | ✅ 代码/集成测试 | `server/cloud-cases.cjs`、`miniprogram/utils/case-sync.js`、7+4+2+3 条测试 | 云开发控制台建集合/索引 + 双账号真机 |
 | 法规 RAG | ✅ 可核对引用 | `src/core/laws.json`、`server/law-context.cjs`、`law-citations.cjs`、`law:check` | 真实模型抽样复盘 |
 
-工程基线：`npm test` 444 / 30 files；`npm run test:integration` 10 / 2 files；`npm run law:check` 26 条；`docs:check` 22 篇；`docs:consistency` 16 篇。
+工程基线：`npm test` 444 / 30 files；`npm run test:integration` 10 / 2 files；`npm run law:check` 26 条；`docs:check` 23 篇；`docs:consistency` 16 篇。
 
 ## 1. 方向一：AI 创新应用开发（首选）
 
@@ -108,3 +108,4 @@ node eval/run-eval.mjs --validate
 npm.cmd run eval:rules
 npm.cmd run eval:gaps
 ```
+
