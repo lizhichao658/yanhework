@@ -1,0 +1,87 @@
+# 评测执行手册（拿到 ARK Key 后照做）
+
+目标：用同一套 50 例标注集，跑出可写进材料的准确率、召回率、漏检率与误报率，并与规则层基线对比。
+
+## 0. 前置
+
+- 普通按量方舟 Key（`payg`），不要用 Agent Plan / Coding Plan 套餐 Key。
+- 在 `<仓库目录>\.env.local` 写入：
+  ```
+  ARK_API_KEY=...
+  ARK_KEY_TYPE=payg
+  ```
+- 确认服务能启动：`node server/index.cjs`，另开终端 `curl http://127.0.0.1:8009/api/demo/health`。
+
+## 1. 先估算，不花钱
+
+```powershell
+node eval/run-eval.mjs --estimate
+node eval/run-eval.mjs --estimate --limit 12
+```
+
+当前估算：50 例约 **0.15 元**（每例预留 900 输入 + 800 输出 token，实际以账单为准）；12 例约 0.035 元。
+
+## 2. 先跑冒烟（12 例，约 2 分钟）
+
+```powershell
+node eval/run-eval.mjs --base-url http://127.0.0.1:8009 --limit 12 --out eval/report-smoke.md
+```
+
+看三件事：
+
+1. 有没有 `MODEL_NOT_CONFIGURED` / `AGENT_PLAN_KEY_NOT_SUPPORTED`（Key 类型或未加载）；
+2. 有没有大量 `INVALID_AI_OUTPUT`（提示词/结构问题）；
+3. 报告里的 `线索级召回 / 精确率 / 合规负例误报` 是否在合理区间。
+
+## 3. 跑全量（50 例，约 6–10 分钟）
+
+```powershell
+node eval/run-eval.mjs --base-url http://127.0.0.1:8009 --out eval/report-v1.md
+```
+
+脚本每例间隔 1.2 秒，避免触发限流。中途失败会记入“错误”，不会中断整批；跑完看 `report-v1.md` 的“错误”表。
+
+## 4. 与基线对比
+
+| 口径 | 规则层（--rules） | C01 回放 | 真实模型 |
+| --- | --- | --- | --- |
+| 线索召回 | 15/118 = 12.7% | 5/5 = 100% | 待跑 |
+| 线索精确率 | 15/19 = 78.9% | 5/12 = 41.7% | 待跑 |
+| 案例检出 | 13/43 = 30.2% | 1/1 | 待跑 |
+| 合规负例误报 | 0/7 = 0% | — | 待跑 |
+
+写材料时明确：
+
+- 规则层是“地板”，不是竞品对比；
+- C01 是团队构造案例，不能代表总体；
+- 官方案例目前是“案情改编”，下一版换处罚决定书原文并补文号。
+
+## 5. 失败处理
+
+| 错误码 | 处理 |
+| --- | --- |
+| `MODEL_NOT_CONFIGURED` | `.env.local` 没被读到；确认文件在仓库根目录、无 BOM |
+| `AGENT_PLAN_KEY_NOT_SUPPORTED` | 换普通按量 Key |
+| `MODEL_RATE_LIMIT` | 调大脚本里的 1.2 秒间隔，或减少并发 |
+| `INVALID_AI_OUTPUT` | 看 `eval/report-*.json` 的原始返回；多半是模型没按 JSON Schema 输出 |
+| 大量 `LAW_CITATION_REVIEW` | 说明模型引用了未登记/未检索条款，引用回验生效；这不是脚本错误 |
+
+## 6. 记录与归档
+
+- 报告：`eval/report-v1.md` + `eval/report-v1.json`；
+- 截图：结果页含“参考法条”与「AI 生成」角标；
+- 账单：方舟控制台导出当日用量，写进材料“成本”一节；
+- 更新 `docs/roadmap.md` 第 2 项，把“待跑”改成实测数字。
+
+## 7. 复现命令（写进 README/PPT）
+
+```powershell
+npm test
+npm run test:integration
+npm run law:check
+node eval/run-eval.mjs --validate
+node eval/run-eval.mjs --rules --out eval/report-rules.md
+node eval/run-eval.mjs --base-url http://127.0.0.1:8009 --out eval/report-v1.md
+```
+
+

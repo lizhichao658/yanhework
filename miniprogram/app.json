@@ -1,0 +1,43 @@
+{
+  "pages": [
+    "pages/check/index",
+    "pages/cases/index",
+    "pages/about/index"
+  ],
+  "window": {
+    "navigationBarTitleText": "言合",
+    "navigationBarBackgroundColor": "#F5F3E9",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#F5F3E9",
+    "backgroundTextStyle": "dark"
+  },
+  "tabBar": {
+    "color": "#8A917E",
+    "selectedColor": "#315746",
+    "backgroundColor": "#FFFEF8",
+    "borderStyle": "black",
+    "list": [
+      {
+        "pagePath": "pages/check/index",
+        "text": "审核",
+        "iconPath": "assets/tabbar/check.png",
+        "selectedIconPath": "assets/tabbar/check-active.png"
+      },
+      {
+        "pagePath": "pages/cases/index",
+        "text": "案例",
+        "iconPath": "assets/tabbar/case.png",
+        "selectedIconPath": "assets/tabbar/case-active.png"
+      },
+      {
+        "pagePath": "pages/about/index",
+        "text": "说明",
+        "iconPath": "assets/tabbar/info.png",
+        "selectedIconPath": "assets/tabbar/info-active.png"
+      }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json",
+  "lazyCodeLoading": "requiredComponents"
+}

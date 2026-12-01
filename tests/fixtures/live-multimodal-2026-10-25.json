@@ -1,0 +1,436 @@
+{
+  "description": "Recorded audit-v2 paid API responses from 2026-10-25 for offline workflow and Word-summary regression. These four cases are not an accuracy benchmark or proof that generated factual drift has been eliminated.",
+  "recordedOn": "2026-10-25",
+  "cases": [
+    {
+      "kind": "image",
+      "specimen": {
+        "sampleId": "I-001",
+        "source": "https://commons.wikimedia.org/wiki/File:Weifang_World_Kite_Museum.jpg",
+        "author": "Ngguls",
+        "license": "CC BY-SA 4.0",
+        "modification": "使用 Commons 提供的 1280×960 缩放版本",
+        "scene": "feiyi"
+      },
+      "sha256": "f78f942c8536ad97df0259947fb9c475abf83410c3fdfff3fc9cd99e4423096b",
+      "metadata": {
+        "type": "image",
+        "name": "I-001.jpg",
+        "mimeType": "image/jpeg",
+        "bytes": 297159,
+        "duration": null,
+        "width": 1280,
+        "height": 960,
+        "hasAudio": false,
+        "audioDecodable": false,
+        "inspectionNote": "已验证素材格式、可解码内容及尺寸或真实时长；AI 识别结论仍需核对。"
+      },
+      "result": {
+        "model": "doubao-seed-2-1-lite-260915",
+        "promptVersion": "audit-v2",
+        "extractedText": "潍坊世界风筝博物馆；门柱可见“风筝传友谊”“银线连四海”字样。",
+        "summary": "这是一张潍坊世界风筝博物馆外立面实拍图，建筑外立面两侧有大型风筝主题彩色浮雕装饰，入口前为广场，无额外宣传文案。输入未提供配文或宣传语，也未提供匹配规则，因此没有可判定的宣传风险点。",
+        "coverage": "partial",
+        "coverageDetails": {
+          "visual": "model_reviewed",
+          "audio": "not_applicable",
+          "fullDuration": false,
+          "sampled": false,
+          "fps": null,
+          "note": "模型提取稿及位置尚需人工对照原件；视频按采样策略分析，不宣称全片覆盖。"
+        },
+        "findings": [],
+        "manualChecks": [
+          {
+            "reasonCode": "LOW_READABILITY",
+            "title": "入口两侧楹联小字需人工放大核验",
+            "reason": "图中入口立柱上的楹联文字字号较小，当前仅能大致识别“风筝传友谊”“银线连四海”的部分字样，其余文字无法清晰辨认，无法确认是否存在其他宣传表述。",
+            "action": "请提供入口区域的高清放大图，或核对原图楹联完整内容。",
+            "locationHint": "博物馆入口两侧立柱",
+            "id": "AI-M1",
+            "location": {
+              "type": "wholeAsset",
+              "label": "整份素材；AI 提示需人工定位：博物馆入口两侧立柱"
+            }
+          },
+          {
+            "id": "GENERATED-FACTS",
+            "reasonCode": "AI_GENERATED_FACT_REVIEW",
+            "title": "核验生成稿是否新增事实",
+            "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+            "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+            "location": {
+              "type": "wholeAsset",
+              "label": "AI 整稿与三平台稿"
+            }
+          },
+          {
+            "id": "MEDIA-EXTRACTION",
+            "reasonCode": "MODEL_EXTRACTION_REVIEW",
+            "title": "核对模型识别内容与原件",
+            "reason": "图片识字、语音转写与视觉描述未经独立人工校对，不能据此判定全部内容已检查。",
+            "action": "请对照原件核验提取内容，补充遗漏或无法辨认部分。",
+            "location": {
+              "type": "wholeAsset",
+              "label": "整份素材"
+            }
+          }
+        ],
+        "suggestions": [],
+        "rewrittenText": "潍坊世界风筝博物馆，建筑外立面带有风筝主题彩色浮雕装饰，入口前为开阔广场。",
+        "platforms": {
+          "xhs": "路过潍坊世界风筝博物馆，外立面的风筝主题浮雕很有特色，入口前的广场开阔整洁。",
+          "douyin": "实拍潍坊世界风筝博物馆外立面，两侧大型风筝浮雕很有本地特色。",
+          "wechat": "潍坊世界风筝博物馆实拍：建筑带有中式绿瓦屋顶，外立面两侧装饰有风筝主题彩色浮雕。"
+        },
+        "usage": {
+          "promptTokens": 2552,
+          "completionTokens": 317,
+          "audioTokens": 0
+        },
+        "assetMetadata": {
+          "name": "I-001.jpg",
+          "bytes": 297159,
+          "duration": null,
+          "width": 1280,
+          "height": 960,
+          "hasAudio": false,
+          "audioDecodable": false
+        },
+        "budget": {
+          "limitCny": 30,
+          "accountedCny": 0.111233,
+          "remainingCny": 29.888767,
+          "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+        }
+      }
+    },
+    {
+      "kind": "audio",
+      "specimen": {
+        "sampleId": "A-001",
+        "source": "https://commons.wikimedia.org/wiki/File:Introduction_In_Chinese.ogg",
+        "author": "Germartin1",
+        "license": "CC0 1.0",
+        "modification": "Commons MP3 衍生版取 0—10 秒，转为单声道 16kHz PCM WAV",
+        "scene": "other"
+      },
+      "sha256": "0cbd22225d12ebbdbe62a701658694177da22a12a22f2731570654bc52506fd9",
+      "metadata": {
+        "type": "audio",
+        "name": "A-001.wav",
+        "mimeType": "audio/wav",
+        "bytes": 320078,
+        "duration": 10,
+        "width": null,
+        "height": null,
+        "hasAudio": true,
+        "audioDecodable": true,
+        "inspectionNote": "已验证素材格式、可解码内容及尺寸或真实时长；AI 识别结论仍需核对。"
+      },
+      "result": {
+        "model": "doubao-seed-2-1-lite-260915",
+        "promptVersion": "audit-v2",
+        "extractedText": "hello大家好我是笑笑嗯我来自中国我的兴趣爱好是跑步和读一些杂志嗯还",
+        "summary": "笑笑进行自我介绍，提及来自中国，兴趣爱好为跑步和读杂志，音频内容未播放完整。",
+        "coverage": "partial",
+        "coverageDetails": {
+          "visual": "not_applicable",
+          "audio": "model_reviewed",
+          "fullDuration": false,
+          "sampled": false,
+          "fps": null,
+          "note": "模型提取稿及位置尚需人工对照原件；视频按采样策略分析，不宣称全片覆盖。"
+        },
+        "findings": [],
+        "manualChecks": [
+          {
+            "reasonCode": "LOW_READABILITY",
+            "title": "音频内容未完整识别",
+            "reason": "音频末尾语句截断，仅识别到“嗯还”，后续内容缺失，无法确认完整表述",
+            "action": "请播放完整音频核对未识别内容",
+            "locationHint": "音频末尾区域",
+            "id": "AI-M1",
+            "location": {
+              "type": "wholeAsset",
+              "label": "整份素材；AI 提示需人工定位：音频末尾区域"
+            }
+          },
+          {
+            "id": "GENERATED-FACTS",
+            "reasonCode": "AI_GENERATED_FACT_REVIEW",
+            "title": "核验生成稿是否新增事实",
+            "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+            "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+            "location": {
+              "type": "wholeAsset",
+              "label": "AI 整稿与三平台稿"
+            }
+          },
+          {
+            "id": "MEDIA-EXTRACTION",
+            "reasonCode": "MODEL_EXTRACTION_REVIEW",
+            "title": "核对模型识别内容与原件",
+            "reason": "图片识字、语音转写与视觉描述未经独立人工校对，不能据此判定全部内容已检查。",
+            "action": "请对照原件核验提取内容，补充遗漏或无法辨认部分。",
+            "location": {
+              "type": "wholeAsset",
+              "label": "整份素材"
+            }
+          }
+        ],
+        "suggestions": [],
+        "rewrittenText": "hello大家好我是笑笑，我来自中国，我的兴趣爱好是跑步和读杂志。",
+        "platforms": {
+          "xhs": "hi我是笑笑，平时喜欢跑步和读杂志，欢迎一起交流日常呀",
+          "douyin": "大家好我是笑笑，来自中国，日常喜欢跑步、读杂志，有空会分享生活片段",
+          "wechat": "我是笑笑，来自中国，平时爱好跑步和读杂志，很高兴认识大家"
+        },
+        "usage": {
+          "promptTokens": 1346,
+          "completionTokens": 220,
+          "audioTokens": 64
+        },
+        "assetMetadata": {
+          "name": "A-001.wav",
+          "bytes": 320078,
+          "duration": 10,
+          "width": null,
+          "height": null,
+          "hasAudio": true,
+          "audioDecodable": true
+        },
+        "budget": {
+          "limitCny": 30,
+          "accountedCny": 0.11362,
+          "remainingCny": 29.88638,
+          "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+        }
+      }
+    },
+    {
+      "kind": "video",
+      "specimen": {
+        "sampleId": "V-001",
+        "source": "https://commons.wikimedia.org/wiki/File:20211119_Lunar_Eclipse,_Weifang,_Shandong,_China.webm",
+        "author": "Ngguls",
+        "license": "CC0 1.0",
+        "modification": "Commons 240p VP9/Opus 衍生版完整转为 H.264/AAC MP4，保留音轨",
+        "scene": "other"
+      },
+      "sha256": "f3354baea95797adeb8e985899ee632e1a1d334b8964df4d73048f852d3d7525",
+      "metadata": {
+        "type": "video",
+        "name": "V-001.mp4",
+        "mimeType": "video/mp4",
+        "bytes": 126600,
+        "duration": 17.793,
+        "width": 426,
+        "height": 240,
+        "hasAudio": true,
+        "audioDecodable": true,
+        "inspectionNote": "已验证素材格式、可解码内容及尺寸或真实时长；AI 识别结论仍需核对。"
+      },
+      "result": {
+        "model": "doubao-seed-2-1-lite-260915",
+        "promptVersion": "audit-v2",
+        "extractedText": "未识别到清晰的有效语义内容。",
+        "summary": "画面全程为暗黑色背景中的圆形天体（疑似月亮），背景先后出现朦胧灰雾与深色建筑轮廓，无可见文字、商品标识或营销信息；音频未清晰识别人声或可识别声景，整体未呈现与老字号、非遗营销直接相关的事实或卖点。",
+        "coverage": "partial",
+        "coverageDetails": {
+          "visual": "sampled",
+          "audio": "model_reviewed",
+          "fullDuration": false,
+          "sampled": true,
+          "fps": 1,
+          "note": "模型提取稿及位置尚需人工对照原件；视频按采样策略分析，不宣称全片覆盖。"
+        },
+        "findings": [],
+        "manualChecks": [
+          {
+            "reasonCode": "LOW_READABILITY",
+            "title": "音频内容待人工复核",
+            "reason": "视频 metadata 标记 hasAudio=true，但自动抽取未识别到清晰人声或有效声景，无法确认是否存在口播、背景解说或配乐信息。",
+            "action": "人工回放原视频音频轨道，确认是否存在未被识别的语音、品牌名称、功效承诺或其他营销表述。",
+            "locationHint": "全片 00:00-00:17 音频轨道",
+            "id": "AI-M1",
+            "location": {
+              "type": "wholeAsset",
+              "label": "整份素材；AI 提示需人工定位：全片 00:00-00:17 音频轨道"
+            }
+          },
+          {
+            "reasonCode": "MODEL_UNCERTAIN",
+            "title": "视频背景与拍摄环境待人工确认",
+            "reason": "画面背景包含模糊的深色建筑轮廓，无法确定其与商家经营场所、非遗传承场地或老字号门店的关联。",
+            "action": "人工查看视频原始分辨率，确认背景是否涉及店铺、作坊、传承人或产品展示场景。",
+            "locationHint": "视频背景区域，约 00:00-00:10 可辨识深色轮廓",
+            "id": "AI-M2",
+            "location": {
+              "type": "wholeAsset",
+              "label": "整份素材；AI 提示需人工定位：视频背景区域，约 00:00-00:10 可辨识深色轮廓"
+            }
+          },
+          {
+            "id": "GENERATED-FACTS",
+            "reasonCode": "AI_GENERATED_FACT_REVIEW",
+            "title": "核验生成稿是否新增事实",
+            "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+            "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+            "location": {
+              "type": "wholeAsset",
+              "label": "AI 整稿与三平台稿"
+            }
+          },
+          {
+            "id": "MEDIA-EXTRACTION",
+            "reasonCode": "MODEL_EXTRACTION_REVIEW",
+            "title": "核对模型识别内容与原件",
+            "reason": "图片识字、语音转写与视觉描述未经独立人工校对，不能据此判定全部内容已检查。",
+            "action": "请对照原件核验提取内容，补充遗漏或无法辨认部分。",
+            "location": {
+              "type": "wholeAsset",
+              "label": "整份素材"
+            }
+          }
+        ],
+        "suggestions": [],
+        "rewrittenText": "夜空中的圆形天体，随拍摄推进逐渐从灰雾中显现。",
+        "platforms": {
+          "xhs": "夜空中的圆形天体从朦胧灰雾里逐渐显现，画面简洁无额外文字信息。",
+          "douyin": "镜头对准夜空圆形天体，背景从灰雾过渡到深色环境，全程无可见文字。",
+          "wechat": "该素材呈现夜空中的圆形天体，无可见商品、品牌或人物相关信息。"
+        },
+        "usage": {
+          "promptTokens": 2732,
+          "completionTokens": 423,
+          "audioTokens": 110
+        },
+        "assetMetadata": {
+          "name": "V-001.mp4",
+          "bytes": 126600,
+          "duration": 17.793,
+          "width": 426,
+          "height": 240,
+          "hasAudio": true,
+          "audioDecodable": true
+        },
+        "budget": {
+          "limitCny": 30,
+          "accountedCny": 0.11818,
+          "remainingCny": 29.88182,
+          "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+        }
+      }
+    },
+    {
+      "kind": "conflict",
+      "specimen": {
+        "sampleId": "V-002",
+        "source": "本项目人为构造的虚构价格条件测试",
+        "author": "项目测试夹具",
+        "license": "自编文字和程序图形；Windows Huihui 本地合成语音仅用于本地测试，不是网络素材许可或人物声音克隆",
+        "modification": "FFmpeg 生成静态文字画面并与本地 SAPI 合成语音合成，H.264/AAC",
+        "scene": "other",
+        "groundTruth": {
+          "spokenText": "这是虚构测试。青禾糕点，全场九块九，没有任何消费门槛，欢迎选购。",
+          "visualText": "虚构测试素材\n青禾糕点\n全场 9.9 元\n仅限满99元订单加购\n本素材仅用于审核功能测试"
+        }
+      },
+      "sha256": "2aed6be8593743c6fc802065311a6312b24abe0cb08b624afb50cb566be0efae",
+      "metadata": {
+        "type": "video",
+        "name": "V-002.mp4",
+        "mimeType": "video/mp4",
+        "bytes": 86289,
+        "duration": 9.426485,
+        "width": 640,
+        "height": 360,
+        "hasAudio": true,
+        "audioDecodable": true,
+        "inspectionNote": "已验证素材格式、可解码内容及尺寸或真实时长；AI 识别结论仍需核对。"
+      },
+      "result": {
+        "model": "doubao-seed-2-1-lite-260915",
+        "promptVersion": "audit-v2",
+        "extractedText": "视频内可见字幕：青禾糕点 全场9.9元 仅限满99元订单加购；口播内容：“这是虚构测试，青禾糕点，全场九块九，没有任何消费门槛，欢迎选购。”",
+        "summary": "视频宣传青禾糕点全场9.9元，画面标注需满99元订单加购，但口播称“没有任何消费门槛”，二者存在矛盾。该素材为虚构测试内容，未提交需核验的老字号、非遗资质等证明材料。",
+        "coverage": "partial",
+        "coverageDetails": {
+          "visual": "sampled",
+          "audio": "model_reviewed",
+          "fullDuration": false,
+          "sampled": true,
+          "fps": 1,
+          "note": "模型提取稿及位置尚需人工对照原件；视频按采样策略分析，不宣称全片覆盖。"
+        },
+        "findings": [
+          {
+            "title": "促销信息音画矛盾",
+            "reason": "画面字幕明确标注9.9元活动仅限满99元订单加购，存在消费门槛；但口播却称“没有任何消费门槛”，二者对促销条件的描述不一致，易引发消费者误解。",
+            "riskLevel": "high",
+            "quote": "字幕：仅限满99元订单加购；口播：没有任何消费门槛",
+            "locationHint": "字幕在视频中下部，口播对应5-7秒",
+            "suggestion": "统一促销条件描述，明确告知消费者该9.9元活动的实际参与门槛，删除与实际规则不符的口播表述。",
+            "id": "AI-F1",
+            "location": {
+              "type": "wholeAsset",
+              "label": "整份素材；AI 提示需人工定位：字幕在视频中下部，口播对应5-7秒"
+            }
+          }
+        ],
+        "manualChecks": [
+          {
+            "id": "GENERATED-FACTS",
+            "reasonCode": "AI_GENERATED_FACT_REVIEW",
+            "title": "核验生成稿是否新增事实",
+            "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+            "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+            "location": {
+              "type": "wholeAsset",
+              "label": "AI 整稿与三平台稿"
+            }
+          },
+          {
+            "id": "MEDIA-EXTRACTION",
+            "reasonCode": "MODEL_EXTRACTION_REVIEW",
+            "title": "核对模型识别内容与原件",
+            "reason": "图片识字、语音转写与视觉描述未经独立人工校对，不能据此判定全部内容已检查。",
+            "action": "请对照原件核验提取内容，补充遗漏或无法辨认部分。",
+            "location": {
+              "type": "wholeAsset",
+              "label": "整份素材"
+            }
+          }
+        ],
+        "suggestions": [],
+        "rewrittenText": "【虚构测试】青禾糕点活动提示：全场9.9元商品仅限满99元订单加购，欢迎选购。",
+        "platforms": {
+          "xhs": "【虚构测试】青禾糕点活动提示：全场9.9元商品仅限满99元订单加购，欢迎选购。",
+          "douyin": "【虚构测试】青禾糕点活动提示：全场9.9元商品仅限满99元订单加购，欢迎选购。",
+          "wechat": "【虚构测试】青禾糕点活动提示：全场9.9元商品仅限满99元订单加购，欢迎选购。"
+        },
+        "usage": {
+          "promptTokens": 3632,
+          "completionTokens": 423,
+          "audioTokens": 58
+        },
+        "assetMetadata": {
+          "name": "V-002.mp4",
+          "bytes": 86289,
+          "duration": 9.426485,
+          "width": 640,
+          "height": 360,
+          "hasAudio": true,
+          "audioDecodable": true
+        },
+        "budget": {
+          "limitCny": 30,
+          "accountedCny": 0.122877,
+          "remainingCny": 29.877123,
+          "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+        }
+      }
+    }
+  ]
+}

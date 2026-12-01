@@ -1,0 +1,15 @@
+<view class="page ink-page {{reducedMotion ? 'motion-reduced' : ''}} {{motionActive ? '' : 'motion-paused'}}">
+  <view class="ink-atmosphere" style="transform: translate3d(0, {{backdropShift}}rpx, 0)"><image class="ink-background-image" src="/assets/ink/bg-landscape.jpg" mode="aspectFill" /></view>
+  <view class="ink-content">
+  <view class="intro-card ink-panel"><image class="panel-landscape" src="/assets/ink/bg-landscape.jpg" mode="aspectFill" style="transform: translate3d(0, {{heroShift}}rpx, 0)" /><view class="eyebrow">言合 · 审查存卷</view><view class="intro-title ink-heading">把每一次审查<view>留成可复核的记录。</view></view><view class="intro-desc">原始输入、AI 结果、人工依据、修改与复检，保存在同一条案例中。</view><view class="archive-count">本机已保存 <text>{{count}}</text> / {{maxCases}} 条</view></view>
+  <view wx:if="{{errorMsg}}" class="error-box">{{errorMsg}}</view>
+  <view wx:if="{{cloudMsg}}" class="notice">{{cloudMsg}}</view>
+  <view wx:if="{{!items.length}}" class="section-card empty-card"><view class="empty-seal">案</view><view class="section-title">还没有保存的案例</view><view class="paragraph">在审核页完成一次检查，点击“保存案例”。这里展示实际保存的记录，不预填虚构的成功案例。</view><button class="primary-btn" bindtap="goCheck">开始第一条审核</button></view>
+  <view wx:for="{{items}}" wx:key="id" class="section-card case-card">
+    <view class="case-meta"><text class="case-type">{{item.type}} · {{item.scene}}</text><text class="case-revision">v{{item.revision}}</text></view><view class="case-title">{{item.title}}</view><view class="case-status">{{item.label}}<text wx:if="{{item.pendingCount}}"> · {{item.pendingCount}} 项待核验</text></view><view class="case-model">{{item.model}}</view><view class="case-date">{{item.date}}</view>
+    <view class="button-row"><button class="small-button solid" data-id="{{item.id}}" bindtap="openCase">打开记录</button><button class="small-button" data-id="{{item.id}}" bindtap="exportCase" loading="{{exportingId === item.id}}" disabled="{{!!exportingId}}">导出 Word</button><button class="small-button danger" data-id="{{item.id}}" bindtap="deleteCase" disabled="{{!!exportingId}}">删除</button></view>
+    <view wx:if="{{exportCaseId === item.id && exportMsg}}" class="export-feedback {{exportFailed ? 'failed' : ''}}">{{exportMsg}}<view class="button-row"><button class="small-button" data-id="{{item.id}}" bindtap="copyCase" disabled="{{!!exportingId}}">复制摘要</button></view></view>
+  </view>
+  <view class="section-card"><view class="section-title">关于记录与证据</view><view class="paragraph">Word 精简呈现当前稿、问题与人工核验；完整历史和三平台全文请打开记录后导出完整 JSON。开发者工具优先打开 Word 预览，不支持时仅复制摘要。</view><view class="paragraph">测试素材与真实商家案例应在文案、来源记录和参赛材料中明确区分。核验备注应写清证据与处理范围，不以“已看过”替代依据。</view><view class="notice">案例按微信账号隔离，同时保存在本机缓存与云端案例库（最多 50 条，本机缓存最近 30 条）。换设备登录同一账号可拉取；清理本机缓存不会删除云端记录。原媒体不随案例永久保存，请保留原文件并及时导出报告。</view></view><view class="footer">言合 · 有依据，也有来路</view><view class="safe-bottom"></view>
+  </view>
+</view>

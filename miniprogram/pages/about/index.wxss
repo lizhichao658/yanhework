@@ -1,0 +1,40 @@
+.profile-card { padding: 32rpx; background: #244738; color: #fff7e9; border-radius: 26rpx; }
+.profile-top,.section-head,.advanced-heading { display: flex; justify-content: space-between; align-items: center; gap: 16rpx; }
+.profile-mark { width: 64rpx; height: 64rpx; line-height: 64rpx; text-align: center; border: 1rpx solid #a0a98a; border-radius: 14rpx; color: #e1d1a8; font-size: 35rpx; font-family: serif; }
+.profile-tag { color: #ccd4be; font-size: 22rpx; letter-spacing: 3rpx; }
+.profile-name { margin-top: 29rpx; font-size: 39rpx; font-weight: 600; line-height: 1.5; }
+.profile-desc { margin-top: 14rpx; color: #d1d9c5; font-size: 25rpx; line-height: 1.8; }
+.version { margin-top: 24rpx; padding-top: 20rpx; border-top: 1rpx solid #4f6b55; color: #b6c3a9; font-size: 21rpx; }
+.step-caption { color: #7c8b6f; font-size: 21rpx; }
+.start-step { display: flex; gap: 20rpx; margin-top: 26rpx; }
+.step-num { flex-shrink: 0; width: 44rpx; color: #a69464; font-family: Georgia, serif; font-size: 29rpx; line-height: 1.5; }
+.step-title { color: #3c5742; font-size: 26rpx; font-weight: 600; line-height: 1.5; }
+.start-step .paragraph { margin-top: 6rpx; }
+.full-width { width: 100%; margin-top: 30rpx; }
+.service-kind { padding: 6rpx 12rpx; background: #edf1e6; color: #637d54; border-radius: 8rpx; font-size: 20rpx; white-space: nowrap; }
+.field-label { margin-top: 26rpx; color: #52694a; font-size: 24rpx; }
+.config-input { margin-top: 12rpx; width: 100%; height: 82rpx; padding: 0 18rpx; border: 1rpx solid #dce3d1; border-radius: 12rpx; background: #f5f6ed; color: #344f34; font-size: 24rpx; }
+.connection-panel { margin-top: 24rpx; padding: 21rpx; border-radius: 13rpx; background: #f0f2e8; }
+.connection-panel.ready { background: #e8f0e3; }.connection-panel.unavailable { background: #f7f0de; }.connection-panel.error { background: #faeee5; }
+.connection-label { display: flex; align-items: center; gap: 12rpx; color: #526b45; font-size: 24rpx; font-weight: 600; line-height: 1.6; }
+.connection-dot { flex-shrink: 0; width: 12rpx; height: 12rpx; background: #9ca68c; border-radius: 50%; }
+.ready .connection-dot { background: #426c44; }.unavailable .connection-dot,.error .connection-dot { background: #b58c4c; }
+.connection-help { margin-top: 9rpx; color: #6d795f; font-size: 22rpx; line-height: 1.75; word-break: break-word; }
+.cloud-identity { margin-top: 18rpx; padding: 18rpx; border-radius: 12rpx; background: #f5f6ed; color: #657957; font-size: 22rpx; line-height: 1.7; }
+.caller-id { display: block; margin-top: 8rpx; word-break: break-all; color: #425b3c; }
+.advanced-heading { margin-top: 28rpx; padding-top: 23rpx; border-top: 1rpx solid #e7eadc; }
+.advanced-title { color: #5b7050; font-size: 24rpx; font-weight: 600; }.advanced-sub { margin-top: 6rpx; color: #909c80; font-size: 21rpx; line-height: 1.6; }.advanced-toggle { flex-shrink: 0; color: #617a52; font-size: 22rpx; }
+.advanced-body { margin-top: 18rpx; padding: 20rpx; border-radius: 14rpx; background: #f8f8f1; }
+.config-picker { display: flex; justify-content: space-between; align-items: center; margin-top: 12rpx; height: 82rpx; padding: 0 18rpx; border: 1rpx solid #dce3d1; border-radius: 12rpx; background: #fffef8; color: #425b3c; font-size: 23rpx; }.picker-arrow { color: #7b8d65; }
+.detail-label { margin-top: 25rpx; color: #637957; font-size: 23rpx; font-weight: 600; }
+.model-row { display: flex; gap: 17rpx; padding: 16rpx 0; border-top: 1rpx solid #e5e9da; margin-top: 12rpx; font-size: 22rpx; }.model-type { color: #657957; width: 60rpx; flex-shrink: 0; }.model-value { color: #728164; word-break: break-all; }.capability-row { margin-top: 15rpx; font-size: 21rpx; color: #758466; line-height: 1.7; word-break: break-all; }
+.feature-row { display: flex; gap: 20rpx; margin-top: 27rpx; }.feature-index { width: 49rpx; height: 49rpx; text-align: center; line-height: 49rpx; background: #e9eedf; border-radius: 10rpx; color: #678057; font-size: 27rpx; flex-shrink: 0; font-family: serif; }.feature-title { color: #526b46; font-size: 25rpx; font-weight: 600; }.feature-row .paragraph { margin-top: 7rpx; }
+.disclaimer-card { margin-top: 22rpx; padding: 28rpx; border-radius: 20rpx; border: 1rpx solid #e6ddc4; background: #f0eddf; }.button-row .primary-btn { flex: 1; }
+.profile-card { border-radius: 15rpx; background: #eee9d9; color: #30463b; padding: 30rpx; }
+.profile-mark { color: #fff2d6; background: #a34f3a; border: 1rpx solid #9d503c; border-radius: 3rpx; width: 54rpx; height: 58rpx; line-height: 56rpx; font-size: 31rpx; }
+.profile-tag { color: #748063; font-size: 21rpx; }.profile-name { color: #294238; font-size: 43rpx; letter-spacing: 3rpx; line-height: 1.6; margin-top: 24rpx; }
+.profile-logo { display: block; width: 88rpx; height: 88rpx; flex-shrink: 0; }
+.profile-desc { color: #64745d; font-size: 24rpx; }.version { color: #6d7d62; border-color: #c6cfb5; }
+.step-num { color: #aa8151; }.service-kind { color: #697c5a; border: 1rpx solid #d9dec8; border-radius: 4rpx; background: #eff1e4; }
+.connection-panel,.advanced-body,.cloud-identity,.config-picker { border-radius: 8rpx; }
+.disclaimer-card { border-radius: 13rpx; background: rgba(243,237,220,.96); border-color: #d7cbb3; }

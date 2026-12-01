@@ -1,0 +1,468 @@
+{
+  "recall": 0.1271186440677966,
+  "precision": 0.7894736842105263,
+  "caseDetection": 0.3023255813953488,
+  "groupDetection": 0.3076923076923077,
+  "cleanFpRate": 0,
+  "expectedTotal": 118,
+  "matchedTotal": 15,
+  "findingTotal": 19,
+  "correctTotal": 15,
+  "positiveCases": 43,
+  "positiveGroups": 39,
+  "detectedGroups": 12,
+  "cleanCases": 7,
+  "cleanFlagged": 0,
+  "rows": [
+    {
+      "id": "C01",
+      "error": "",
+      "detected": true,
+      "expected": 5,
+      "matched": 3,
+      "findings": 3,
+      "falsePositives": 0
+    },
+    {
+      "id": "C02",
+      "error": "",
+      "detected": true,
+      "expected": 5,
+      "matched": 1,
+      "findings": 3,
+      "falsePositives": 2
+    },
+    {
+      "id": "C03",
+      "error": "",
+      "detected": true,
+      "expected": 5,
+      "matched": 1,
+      "findings": 2,
+      "falsePositives": 1
+    },
+    {
+      "id": "C04",
+      "error": "",
+      "detected": true,
+      "expected": 4,
+      "matched": 1,
+      "findings": 1,
+      "falsePositives": 0
+    },
+    {
+      "id": "C05",
+      "error": "",
+      "detected": true,
+      "expected": 4,
+      "matched": 1,
+      "findings": 1,
+      "falsePositives": 0
+    },
+    {
+      "id": "C06",
+      "error": "",
+      "detected": false,
+      "expected": 4,
+      "matched": 0,
+      "findings": 0,
+      "falsePositives": 0
+    },
+    {
+      "id": "C07",
+      "error": "",
+      "detected": true,
+      "expected": 4,
+      "matched": 1,
+      "findings": 2,
+      "falsePositives": 1
+    },
+    {
+      "id": "C08",
+      "error": "",
+      "detected": false,
+      "expected": 4,
+      "matched": 0,
+      "findings": 0,
+      "falsePositives": 0
+    },
+    {
+      "id": "C09",
+      "error": "",
+      "detected": false,
+      "expected": 4,
+      "matched": 0,
+      "findings": 0,
+      "falsePositives": 0
+    },
+    {
+      "id": "C10",
+      "error": "",
+      "detected": false,
+      "expected": 4,
+      "matched": 0,
+      "findings": 0,
+      "falsePositives": 0
+    },
+    {
+      "id": "C11",
+      "error": "",
+      "detected": true,
+      "expected": 5,
+      "matched": 1,
+      "findings": 1,
+      "falsePositives": 0
+    },
+    {
+      "id": "C12",
+      "error": "",
+      "detected": true,
+      "expected": 4,
+      "matched": 1,
+      "findings": 1,
+      "falsePositives": 0
+    },
+    {
+      "id": "O01",
+      "error": "",
+      "detected": true,
+      "expected": 3,
+      "matched": 1,
+      "findings": 1,
+      "falsePositives": 0
+    },
+    {
+      "id": "O02",
+      "error": "",
+      "detected": false,
+      "expected": 2,
+      "matched": 0,
+      "findings": 0,
+      "falsePositives": 0
+    },
+    {
+      "id": "O03",
+      "error": "",
+      "detected": true,
+      "expected": 1,
+      "matched": 1,
+      "findings": 1,
+      "falsePositives": 0
+    },
+    {
+      "id": "O04",
+      "error": "",
+      "detected": false,
+      "expected": 3,
+      "matched": 0,
+      "findings": 0,
+      "falsePositives": 0
+    },
+    {
+      "id": "O05",
+      "error": "",
+      "detected": false,
+      "expected": 2,
+      "matched": 0,
+      "findings": 0,
+      "falsePositives": 0
+    },
+    {
+      "id": "O06",
+      "error": "",
+      "detected": true,
+      "expected": 3,
+      "matched": 1,
+      "findings": 1,
+      "falsePositives": 0
+    },
+    {
+      "id": "O07",
+      "error": "",
+      "detected": false,
+      "expected": 2,
+      "matched": 0,
+      "findings": 0,
+      "falsePositives": 0
+    },
+    {
+      "id": "O08",
+      "error": "",
+      "detected": false,
+      "expected": 2,
+      "matched": 0,
+      "findings": 0,
+      "falsePositives": 0
+    },
+    {
+      "id": "O09",
+      "error": "",
+      "detected": false,
+      "expected": 2,
+      "matched": 0,
+      "findings": 0,
+      "falsePositives": 0
+    },
+    {
+      "id": "O10",
+      "error": "",
+      "detected": false,
+      "expected": 1,
+      "matched": 0,
+      "findings": 0,
+      "falsePositives": 0
+    },
+    {
+      "id": "O11",
+      "error": "",
+      "detected": false,
+      "expected": 2,
+      "matched": 0,
+      "findings": 0,
+      "falsePositives": 0
+    },
+    {
+      "id": "O12",
+      "error": "",
+      "detected": false,
+      "expected": 2,
+      "matched": 0,
+      "findings": 0,
+      "falsePositives": 0
+    },
+    {
+      "id": "O13",
+      "error": "",
+      "detected": false,
+      "expected": 2,
+      "matched": 0,
+      "findings": 0,
+      "falsePositives": 0
+    },
+    {
+      "id": "O14",
+      "error": "",
+      "detected": false,
+      "expected": 2,
+      "matched": 0,
+      "findings": 0,
+      "falsePositives": 0
+    },
+    {
+      "id": "O15",
+      "error": "",
+      "detected": false,
+      "expected": 3,
+      "matched": 0,
+      "findings": 0,
+      "falsePositives": 0
+    },
+    {
+      "id": "O16",
+      "error": "",
+      "detected": false,
+      "expected": 3,
+      "matched": 0,
+      "findings": 0,
+      "falsePositives": 0
+    },
+    {
+      "id": "O17",
+      "error": "",
+      "detected": false,
+      "expected": 1,
+      "matched": 0,
+      "findings": 0,
+      "falsePositives": 0
+    },
+    {
+      "id": "O18",
+      "error": "",
+      "detected": true,
+      "expected": 4,
+      "matched": 1,
+      "findings": 1,
+      "falsePositives": 0
+    },
+    {
+      "id": "O19",
+      "error": "",
+      "detected": false,
+      "expected": 1,
+      "matched": 0,
+      "findings": 0,
+      "falsePositives": 0
+    },
+    {
+      "id": "O20",
+      "error": "",
+      "detected": false,
+      "expected": 2,
+      "matched": 0,
+      "findings": 0,
+      "falsePositives": 0
+    },
+    {
+      "id": "O21",
+      "error": "",
+      "detected": false,
+      "expected": 1,
+      "matched": 0,
+      "findings": 0,
+      "falsePositives": 0
+    },
+    {
+      "id": "O22",
+      "error": "",
+      "detected": false,
+      "expected": 2,
+      "matched": 0,
+      "findings": 0,
+      "falsePositives": 0
+    },
+    {
+      "id": "O23",
+      "error": "",
+      "detected": false,
+      "expected": 2,
+      "matched": 0,
+      "findings": 0,
+      "falsePositives": 0
+    },
+    {
+      "id": "O24",
+      "error": "",
+      "detected": true,
+      "expected": 2,
+      "matched": 1,
+      "findings": 1,
+      "falsePositives": 0
+    },
+    {
+      "id": "O25",
+      "error": "",
+      "detected": false,
+      "expected": 2,
+      "matched": 0,
+      "findings": 0,
+      "falsePositives": 0
+    },
+    {
+      "id": "O26",
+      "error": "",
+      "detected": false,
+      "expected": 3,
+      "matched": 0,
+      "findings": 0,
+      "falsePositives": 0
+    },
+    {
+      "id": "O27",
+      "error": "",
+      "detected": false,
+      "expected": 3,
+      "matched": 0,
+      "findings": 0,
+      "falsePositives": 0
+    },
+    {
+      "id": "O28",
+      "error": "",
+      "detected": false,
+      "expected": 2,
+      "matched": 0,
+      "findings": 0,
+      "falsePositives": 0
+    },
+    {
+      "id": "O29",
+      "error": "",
+      "detected": false,
+      "expected": 2,
+      "matched": 0,
+      "findings": 0,
+      "falsePositives": 0
+    },
+    {
+      "id": "O30",
+      "error": "",
+      "detected": false,
+      "expected": 2,
+      "matched": 0,
+      "findings": 0,
+      "falsePositives": 0
+    },
+    {
+      "id": "O31",
+      "error": "",
+      "detected": false,
+      "expected": 2,
+      "matched": 0,
+      "findings": 0,
+      "falsePositives": 0
+    },
+    {
+      "id": "N01",
+      "error": "",
+      "detected": false,
+      "expected": 0,
+      "matched": 0,
+      "findings": 0,
+      "falsePositives": 0
+    },
+    {
+      "id": "N02",
+      "error": "",
+      "detected": false,
+      "expected": 0,
+      "matched": 0,
+      "findings": 0,
+      "falsePositives": 0
+    },
+    {
+      "id": "N03",
+      "error": "",
+      "detected": false,
+      "expected": 0,
+      "matched": 0,
+      "findings": 0,
+      "falsePositives": 0
+    },
+    {
+      "id": "N04",
+      "error": "",
+      "detected": false,
+      "expected": 0,
+      "matched": 0,
+      "findings": 0,
+      "falsePositives": 0
+    },
+    {
+      "id": "N05",
+      "error": "",
+      "detected": false,
+      "expected": 0,
+      "matched": 0,
+      "findings": 0,
+      "falsePositives": 0
+    },
+    {
+      "id": "N06",
+      "error": "",
+      "detected": false,
+      "expected": 0,
+      "matched": 0,
+      "findings": 0,
+      "falsePositives": 0
+    },
+    {
+      "id": "N07",
+      "error": "",
+      "detected": false,
+      "expected": 0,
+      "matched": 0,
+      "findings": 0,
+      "falsePositives": 0
+    }
+  ]
+}

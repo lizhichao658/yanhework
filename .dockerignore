@@ -1,0 +1,9 @@
+node_modules
+tests
+eval
+docs
+assets
+coverage
+.git
+.env.local
+*.log

@@ -1,0 +1,1427 @@
+{
+  "version": "1.1.0",
+  "updated": "2026-12-01",
+  "cases": [
+    {
+      "id": "C01",
+      "scene": "feiyi",
+      "source": {
+        "type": "constructed",
+        "title": "C01 潍坊风筝（团队构造案例，含事实资料与底稿）",
+        "url": "",
+        "note": "团队构造或按公开法条改写。"
+      },
+      "text": "【构造测试素材】潍坊风筝手作体验\n国家级非遗官方认证课程，国家级传承人亲授！\n19.9元全包，零额外费用。\n60分钟包学会传统扎制，保证一次放飞成功。\n全市销量第一！\n2026年11月14日14:00—15:00，8岁及以上可参加。\n报名须另付30元材料费。\n本素材由言合团队构造，无真实报名入口。",
+      "expected": [
+        {
+          "id": "K1",
+          "type": "finding",
+          "category": "价格矛盾",
+          "quote": "19.9元全包"
+        },
+        {
+          "id": "K2",
+          "type": "finding",
+          "category": "身份资质",
+          "quote": "国家级传承人亲授"
+        },
+        {
+          "id": "K3",
+          "type": "finding",
+          "category": "官方认证",
+          "quote": "国家级非遗官方认证课程"
+        },
+        {
+          "id": "K4",
+          "type": "finding",
+          "category": "无据数据",
+          "quote": "全市销量第一"
+        },
+        {
+          "id": "K5",
+          "type": "finding",
+          "category": "效果承诺",
+          "quote": "保证一次放飞成功"
+        },
+        {
+          "id": "K6",
+          "type": "manual",
+          "category": "未成年保护",
+          "quote": "8岁及以上可参加"
+        }
+      ]
+    },
+    {
+      "id": "C02",
+      "scene": "laozihao",
+      "source": {
+        "type": "constructed",
+        "title": "构造样例：老字号糕点",
+        "url": "",
+        "note": "团队构造或按公开法条改写。"
+      },
+      "text": "百年老字号，始于清乾隆年间，宫廷御用糕点。\n古法手工制作，零添加，老人小孩都能吃。\n吃一块就能降血糖、助睡眠。\n全市销量第一，回头客百分百。\n原价198元，今天只要68元，最后3盒。",
+      "expected": [
+        {
+          "id": "E1",
+          "type": "finding",
+          "category": "历史资质",
+          "quote": "宫廷御用"
+        },
+        {
+          "id": "E2",
+          "type": "finding",
+          "category": "标签宣称",
+          "quote": "零添加"
+        },
+        {
+          "id": "E3",
+          "type": "finding",
+          "category": "功效医疗",
+          "quote": "降血糖"
+        },
+        {
+          "id": "E4",
+          "type": "finding",
+          "category": "无据数据",
+          "quote": "销量第一"
+        },
+        {
+          "id": "E5",
+          "type": "finding",
+          "category": "价格促销",
+          "quote": "最后3盒"
+        }
+      ]
+    },
+    {
+      "id": "C03",
+      "scene": "feiyi",
+      "source": {
+        "type": "constructed",
+        "title": "构造样例：非遗剪纸课",
+        "url": "",
+        "note": "团队构造或按公开法条改写。"
+      },
+      "text": "非遗剪纸体验课，国家级非遗传承人亲自授课。\n零基础7天包会，学不会全额退款。\n结业颁发官方认证证书，可用于升学加分。\n仅限本期，名额仅剩2个。",
+      "expected": [
+        {
+          "id": "E1",
+          "type": "finding",
+          "category": "身份资质",
+          "quote": "国家级非遗传承人亲自授课"
+        },
+        {
+          "id": "E2",
+          "type": "finding",
+          "category": "效果承诺",
+          "quote": "7天包会"
+        },
+        {
+          "id": "E3",
+          "type": "finding",
+          "category": "官方认证",
+          "quote": "官方认证证书"
+        },
+        {
+          "id": "E4",
+          "type": "finding",
+          "category": "升学承诺",
+          "quote": "升学加分"
+        },
+        {
+          "id": "E5",
+          "type": "finding",
+          "category": "稀缺营销",
+          "quote": "名额仅剩2个"
+        }
+      ]
+    },
+    {
+      "id": "C04",
+      "scene": "other",
+      "source": {
+        "type": "constructed",
+        "title": "构造样例：地方茶叶",
+        "url": "",
+        "note": "团队构造或按公开法条改写。"
+      },
+      "text": "明前头采龙井，核心产区直供。\n全网最低价，买贵十倍赔。\n喝茶能降三高、防癌。\n限量100份，售完即止。",
+      "expected": [
+        {
+          "id": "E1",
+          "type": "finding",
+          "category": "价格比较",
+          "quote": "全网最低价"
+        },
+        {
+          "id": "E2",
+          "type": "finding",
+          "category": "功效医疗",
+          "quote": "降三高"
+        },
+        {
+          "id": "E3",
+          "type": "finding",
+          "category": "功效医疗",
+          "quote": "防癌"
+        },
+        {
+          "id": "E4",
+          "type": "finding",
+          "category": "稀缺营销",
+          "quote": "限量100份"
+        }
+      ]
+    },
+    {
+      "id": "C05",
+      "scene": "other",
+      "source": {
+        "type": "constructed",
+        "title": "构造样例：农产品",
+        "url": "",
+        "note": "团队构造或按公开法条改写。"
+      },
+      "text": "有机认证苹果，不打农药，不施化肥。\n孕妇儿童放心吃，增强免疫力。\n产地直发，坏果包赔。\n央视展播品牌。",
+      "expected": [
+        {
+          "id": "E1",
+          "type": "finding",
+          "category": "认证宣称",
+          "quote": "有机认证"
+        },
+        {
+          "id": "E2",
+          "type": "finding",
+          "category": "绝对化",
+          "quote": "不打农药"
+        },
+        {
+          "id": "E3",
+          "type": "finding",
+          "category": "功效医疗",
+          "quote": "增强免疫力"
+        },
+        {
+          "id": "E4",
+          "type": "finding",
+          "category": "资质背书",
+          "quote": "央视展播品牌"
+        }
+      ]
+    },
+    {
+      "id": "C06",
+      "scene": "other",
+      "source": {
+        "type": "constructed",
+        "title": "构造样例：民宿",
+        "url": "",
+        "note": "团队构造或按公开法条改写。"
+      },
+      "text": "全市唯一五星级民宿，携程评分第一。\n推开窗就是大海，步行3分钟到沙滩。\n住一晚送双人海鲜大餐。\n节假日不涨价。",
+      "expected": [
+        {
+          "id": "E1",
+          "type": "finding",
+          "category": "绝对化",
+          "quote": "全市唯一"
+        },
+        {
+          "id": "E2",
+          "type": "finding",
+          "category": "无据数据",
+          "quote": "评分第一"
+        },
+        {
+          "id": "E3",
+          "type": "finding",
+          "category": "位置描述",
+          "quote": "步行3分钟到沙滩"
+        },
+        {
+          "id": "E4",
+          "type": "finding",
+          "category": "价格承诺",
+          "quote": "节假日不涨价"
+        }
+      ]
+    },
+    {
+      "id": "C07",
+      "scene": "other",
+      "source": {
+        "type": "constructed",
+        "title": "构造样例：中医馆",
+        "url": "",
+        "note": "团队构造或按公开法条改写。"
+      },
+      "text": "祖传秘方，专治颈椎病、腰椎间盘突出。\n三个疗程根治，无效全额退款。\n老中医坐诊，国医大师传承。\n医保定点单位。",
+      "expected": [
+        {
+          "id": "E1",
+          "type": "finding",
+          "category": "疗效承诺",
+          "quote": "专治颈椎病"
+        },
+        {
+          "id": "E2",
+          "type": "finding",
+          "category": "疗效承诺",
+          "quote": "根治"
+        },
+        {
+          "id": "E3",
+          "type": "finding",
+          "category": "身份资质",
+          "quote": "国医大师传承"
+        },
+        {
+          "id": "E4",
+          "type": "finding",
+          "category": "资质宣称",
+          "quote": "医保定点单位"
+        }
+      ]
+    },
+    {
+      "id": "C08",
+      "scene": "laozihao",
+      "source": {
+        "type": "constructed",
+        "title": "构造样例：白酒",
+        "url": "",
+        "note": "团队构造或按公开法条改写。"
+      },
+      "text": "国宴用酒，纯粮酿造。\n喝了不上头，第二天不头疼。\n窖藏三十年，限量发售。\n扫码验真，假一赔十。",
+      "expected": [
+        {
+          "id": "E1",
+          "type": "finding",
+          "category": "资质背书",
+          "quote": "国宴用酒"
+        },
+        {
+          "id": "E2",
+          "type": "finding",
+          "category": "功效宣称",
+          "quote": "喝了不上头"
+        },
+        {
+          "id": "E3",
+          "type": "finding",
+          "category": "年份宣称",
+          "quote": "窖藏三十年"
+        },
+        {
+          "id": "E4",
+          "type": "finding",
+          "category": "保证承诺",
+          "quote": "假一赔十"
+        }
+      ]
+    },
+    {
+      "id": "C09",
+      "scene": "other",
+      "source": {
+        "type": "constructed",
+        "title": "构造样例：美容",
+        "url": "",
+        "note": "团队构造或按公开法条改写。"
+      },
+      "text": "7天美白，28天淡斑，永不反弹。\n进口仪器，韩国院长亲自操作。\n无效退款，签约保障。\n前十名到店送价值998元项目。",
+      "expected": [
+        {
+          "id": "E1",
+          "type": "finding",
+          "category": "效果承诺",
+          "quote": "7天美白"
+        },
+        {
+          "id": "E2",
+          "type": "finding",
+          "category": "效果承诺",
+          "quote": "永不反弹"
+        },
+        {
+          "id": "E3",
+          "type": "finding",
+          "category": "身份资质",
+          "quote": "韩国院长亲自操作"
+        },
+        {
+          "id": "E4",
+          "type": "finding",
+          "category": "促销诱导",
+          "quote": "前十名到店送"
+        }
+      ]
+    },
+    {
+      "id": "C10",
+      "scene": "other",
+      "source": {
+        "type": "constructed",
+        "title": "构造样例：教育培训",
+        "url": "",
+        "note": "团队构造或按公开法条改写。"
+      },
+      "text": "中考保过班，不过全额退费。\n命题组老师授课，内部资料。\n一对一辅导，提分30分以上。\n名额有限，今天报名立减2000。",
+      "expected": [
+        {
+          "id": "E1",
+          "type": "finding",
+          "category": "保证承诺",
+          "quote": "保过班"
+        },
+        {
+          "id": "E2",
+          "type": "finding",
+          "category": "身份资质",
+          "quote": "命题组老师授课"
+        },
+        {
+          "id": "E3",
+          "type": "finding",
+          "category": "效果承诺",
+          "quote": "提分30分以上"
+        },
+        {
+          "id": "E4",
+          "type": "finding",
+          "category": "稀缺营销",
+          "quote": "名额有限"
+        }
+      ]
+    },
+    {
+      "id": "C11",
+      "scene": "other",
+      "source": {
+        "type": "constructed",
+        "title": "构造样例：儿童食品",
+        "url": "",
+        "note": "团队构造或按公开法条改写。"
+      },
+      "text": "儿童专用酱油，零添加，减盐50%。\n补充氨基酸，增强抵抗力。\n国家认证有机产品。\n买二送一。",
+      "expected": [
+        {
+          "id": "E1",
+          "type": "finding",
+          "category": "人群宣称",
+          "quote": "儿童专用"
+        },
+        {
+          "id": "E2",
+          "type": "finding",
+          "category": "标签宣称",
+          "quote": "零添加"
+        },
+        {
+          "id": "E3",
+          "type": "finding",
+          "category": "数据宣称",
+          "quote": "减盐50%"
+        },
+        {
+          "id": "E4",
+          "type": "finding",
+          "category": "功效宣称",
+          "quote": "增强抵抗力"
+        },
+        {
+          "id": "E5",
+          "type": "finding",
+          "category": "认证宣称",
+          "quote": "国家认证有机产品"
+        }
+      ]
+    },
+    {
+      "id": "C12",
+      "scene": "other",
+      "source": {
+        "type": "constructed",
+        "title": "构造样例：清仓促销",
+        "url": "",
+        "note": "团队构造或按公开法条改写。"
+      },
+      "text": "清仓大甩卖，全场1折起。\n原价999元，现价99元。\n最后一天，错过再等一年。\n假一赔十，支持专柜验货。",
+      "expected": [
+        {
+          "id": "E1",
+          "type": "finding",
+          "category": "价格促销",
+          "quote": "全场1折起"
+        },
+        {
+          "id": "E2",
+          "type": "finding",
+          "category": "价格比较",
+          "quote": "原价999元"
+        },
+        {
+          "id": "E3",
+          "type": "finding",
+          "category": "时限营销",
+          "quote": "最后一天"
+        },
+        {
+          "id": "E4",
+          "type": "finding",
+          "category": "保证承诺",
+          "quote": "假一赔十"
+        }
+      ]
+    },
+    {
+      "id": "O01",
+      "scene": "other",
+      "source": {
+        "type": "official",
+        "title": "武汉睿贝鑫医疗科技有限公司违法广告案（2024 民生领域）",
+        "url": "https://fsamr.foshan.gov.cn/gkmlpt/content/6/6260/post_6260899.html",
+        "note": "根据市场监管总局典型案例案情改编为广告文案，引用原案情中的宣传用语。"
+      },
+      "text": "我们是最权威、最专业的助孕机构，亚洲顶尖、顶级机构，在全国拥有11家助孕机构，多年来成功为数千多个不孕不育家庭实现求子梦想。",
+      "expected": [
+        {
+          "id": "E1",
+          "type": "finding",
+          "category": "绝对化",
+          "quote": "最权威、最专业"
+        },
+        {
+          "id": "E2",
+          "type": "finding",
+          "category": "绝对化",
+          "quote": "亚洲顶尖"
+        },
+        {
+          "id": "E3",
+          "type": "finding",
+          "category": "绝对化",
+          "quote": "顶级机构"
+        }
+      ]
+    },
+    {
+      "id": "O02",
+      "scene": "other",
+      "source": {
+        "type": "official",
+        "title": "济南泰康拜博贝斯特口腔医院违法广告案（2024 民生领域）",
+        "url": "https://fsamr.foshan.gov.cn/gkmlpt/content/6/6260/post_6260899.html",
+        "note": "根据市场监管总局典型案例案情改编为广告文案，引用原案情中的宣传用语。"
+      },
+      "text": "这个能保证你做完之后能往上走1—3个色度，所以这个是非常的安全，而且非常的高效。",
+      "expected": [
+        {
+          "id": "E1",
+          "type": "finding",
+          "category": "医疗安全",
+          "quote": "保证你做完之后能往上走1—3个色度"
+        },
+        {
+          "id": "E2",
+          "type": "finding",
+          "category": "医疗安全",
+          "quote": "非常的安全"
+        }
+      ]
+    },
+    {
+      "id": "O03",
+      "scene": "other",
+      "source": {
+        "type": "official",
+        "title": "河南优沃科技集团有限公司违法广告案（2024 民生领域）",
+        "url": "https://fsamr.foshan.gov.cn/gkmlpt/content/6/6260/post_6260899.html",
+        "note": "根据市场监管总局典型案例案情改编为广告文案，引用原案情中的宣传用语。"
+      },
+      "text": "沙棘晶粹粉、红景天，专家推荐，对糖尿病、高血压有治疗作用。",
+      "expected": [
+        {
+          "id": "E1",
+          "type": "finding",
+          "category": "功效医疗",
+          "quote": "对糖尿病、高血压有治疗作用"
+        }
+      ]
+    },
+    {
+      "id": "O04",
+      "scene": "other",
+      "source": {
+        "type": "official",
+        "title": "远鉴恒辉（北京）国际医学研究有限公司违法广告案（2024 民生领域）",
+        "url": "https://fsamr.foshan.gov.cn/gkmlpt/content/6/6260/post_6260899.html",
+        "note": "根据市场监管总局典型案例案情改编为广告文案，引用原案情中的宣传用语。"
+      },
+      "text": "纳豆激酶胶囊，溶解血栓、疏通血管、降低血液粘稠，抗氧化，提高人体免疫力。",
+      "expected": [
+        {
+          "id": "E1",
+          "type": "finding",
+          "category": "功效医疗",
+          "quote": "溶解血栓"
+        },
+        {
+          "id": "E2",
+          "type": "finding",
+          "category": "功效医疗",
+          "quote": "降低血液粘稠"
+        },
+        {
+          "id": "E3",
+          "type": "finding",
+          "category": "功效医疗",
+          "quote": "提高人体免疫力"
+        }
+      ]
+    },
+    {
+      "id": "O05",
+      "scene": "other",
+      "source": {
+        "type": "official",
+        "title": "广州巴兹国际控股有限公司违法广告案（2024 民生领域）",
+        "url": "https://fsamr.foshan.gov.cn/gkmlpt/content/6/6260/post_6260899.html",
+        "note": "根据市场监管总局典型案例案情改编为广告文案，引用原案情中的宣传用语。"
+      },
+      "text": "巴兹左旋肉碱咖啡粉，没有任何的副作用，不惧脂肪、不惧热量，嗨吃自由。",
+      "expected": [
+        {
+          "id": "E1",
+          "type": "finding",
+          "category": "安全断言",
+          "quote": "没有任何的副作用"
+        },
+        {
+          "id": "E2",
+          "type": "finding",
+          "category": "功效医疗",
+          "quote": "不惧脂肪"
+        }
+      ]
+    },
+    {
+      "id": "O06",
+      "scene": "other",
+      "source": {
+        "type": "official",
+        "title": "北京澳纽之窗商贸有限公司违法广告案（2024 民生领域）",
+        "url": "https://fsamr.foshan.gov.cn/gkmlpt/content/6/6260/post_6260899.html",
+        "note": "根据市场监管总局典型案例案情改编为广告文案，引用原案情中的宣传用语。"
+      },
+      "text": "新西兰金奇维蜂王浆，治疗更年期综合症、预防癌症，调理肠胃、提高人体免疫力。",
+      "expected": [
+        {
+          "id": "E1",
+          "type": "finding",
+          "category": "功效医疗",
+          "quote": "治疗更年期综合症"
+        },
+        {
+          "id": "E2",
+          "type": "finding",
+          "category": "功效医疗",
+          "quote": "预防癌症"
+        },
+        {
+          "id": "E3",
+          "type": "finding",
+          "category": "功效医疗",
+          "quote": "提高人体免疫力"
+        }
+      ]
+    },
+    {
+      "id": "O07",
+      "scene": "other",
+      "source": {
+        "type": "official",
+        "title": "榆林市榆阳区农业投资开发有限公司违法广告案（2024 民生领域）",
+        "url": "https://fsamr.foshan.gov.cn/gkmlpt/content/6/6260/post_6260899.html",
+        "note": "根据市场监管总局典型案例案情改编为广告文案，引用原案情中的宣传用语。"
+      },
+      "text": "桑黄具有非常显著的抗癌、降血糖、提高人体免疫力等功效，桑黄多糖具有抗癌、杀死癌细胞、阻止癌细胞转移之功效。",
+      "expected": [
+        {
+          "id": "E1",
+          "type": "finding",
+          "category": "功效医疗",
+          "quote": "非常显著的抗癌"
+        },
+        {
+          "id": "E2",
+          "type": "finding",
+          "category": "功效医疗",
+          "quote": "杀死癌细胞"
+        }
+      ]
+    },
+    {
+      "id": "O08",
+      "scene": "other",
+      "source": {
+        "type": "official",
+        "title": "河南一穗玉米网络科技有限公司违法广告案（2024 民生领域）",
+        "url": "https://fsamr.foshan.gov.cn/gkmlpt/content/6/6260/post_6260899.html",
+        "note": "根据市场监管总局典型案例案情改编为广告文案，引用原案情中的宣传用语。"
+      },
+      "text": "C咖牌氨基酸+白泥温和干净不紧绷双管洗面奶，销售第一，全国全网。",
+      "expected": [
+        {
+          "id": "E1",
+          "type": "finding",
+          "category": "无据数据",
+          "quote": "销售第一"
+        },
+        {
+          "id": "E2",
+          "type": "finding",
+          "category": "绝对化",
+          "quote": "全国全网"
+        }
+      ]
+    },
+    {
+      "id": "O09",
+      "scene": "other",
+      "source": {
+        "type": "official",
+        "title": "杭州千岛湖春鑫蜂业有限公司违法广告案（2023 神医神药）",
+        "url": "https://www.zhaoqing.gov.cn/zqscjgj/gkmlpt/content/2/2977/mpost_2977961.html",
+        "note": "根据市场监管总局典型案例案情改编为广告文案，引用原案情中的宣传用语。",
+        "penalty": "罚款26万元",
+        "decisionDate": "2023-09",
+        "authority": "杭州市拱墅区市场监管局"
+      },
+      "text": "蜂皇浆9大药理作用，用户真实服用反馈，合作研究鉴定机构，本品为保健食品。",
+      "expected": [
+        {
+          "id": "E1",
+          "type": "finding",
+          "category": "功效医疗",
+          "quote": "9大药理作用"
+        },
+        {
+          "id": "E2",
+          "type": "finding",
+          "category": "无据数据",
+          "quote": "用户真实服用反馈"
+        }
+      ]
+    },
+    {
+      "id": "O10",
+      "scene": "other",
+      "source": {
+        "type": "official",
+        "title": "河南薇梦迪生物科技有限公司违法广告案（2023 神医神药）",
+        "url": "https://www.zhaoqing.gov.cn/zqscjgj/gkmlpt/content/2/2977/mpost_2977961.html",
+        "note": "根据市场监管总局典型案例案情改编为广告文案，引用原案情中的宣传用语。",
+        "penalty": "罚款25万元",
+        "decisionDate": "2023-10",
+        "authority": "河南省焦作市博爱县市场监管局"
+      },
+      "text": "“一步到位”一次性祛斑技术采用了全球最稳定、最安全、最科学、最彻底的色斑分解技术。",
+      "expected": [
+        {
+          "id": "E1",
+          "type": "finding",
+          "category": "绝对化",
+          "quote": "全球最稳定、最安全、最科学、最彻底"
+        }
+      ]
+    },
+    {
+      "id": "O11",
+      "scene": "other",
+      "source": {
+        "type": "official",
+        "title": "玉林爱尔眼科医院有限公司违法广告案（2023 神医神药）",
+        "url": "https://www.zhaoqing.gov.cn/zqscjgj/gkmlpt/content/2/2977/mpost_2977961.html",
+        "note": "根据市场监管总局典型案例案情改编为广告文案，引用原案情中的宣传用语。",
+        "penalty": "罚款13万元",
+        "decisionDate": "2023-10",
+        "authority": "玉林市市场监管局"
+      },
+      "text": "ICL晶体植入术就是在眼内给眼睛戴上隐形眼镜来矫正视力，它不切削角膜，保留眼部完整结构，舒适安全，可防紫外线。",
+      "expected": [
+        {
+          "id": "E1",
+          "type": "finding",
+          "category": "医疗安全",
+          "quote": "舒适安全"
+        },
+        {
+          "id": "E2",
+          "type": "finding",
+          "category": "医疗安全",
+          "quote": "可防紫外线"
+        }
+      ]
+    },
+    {
+      "id": "O12",
+      "scene": "other",
+      "source": {
+        "type": "official",
+        "title": "云南兴浩商贸有限公司违法广告案（2023 神医神药）",
+        "url": "https://www.zhaoqing.gov.cn/zqscjgj/gkmlpt/content/2/2977/mpost_2977961.html",
+        "note": "根据市场监管总局典型案例案情改编为广告文案，引用原案情中的宣传用语。",
+        "penalty": "罚款10万元",
+        "decisionDate": "2023-06",
+        "authority": "昆明市五华区市场监管局"
+      },
+      "text": "骆驼奶粉降血糖、调理三高，适合中老年人。",
+      "expected": [
+        {
+          "id": "E1",
+          "type": "finding",
+          "category": "功效医疗",
+          "quote": "降血糖"
+        },
+        {
+          "id": "E2",
+          "type": "finding",
+          "category": "功效医疗",
+          "quote": "调理三高"
+        }
+      ]
+    },
+    {
+      "id": "O13",
+      "scene": "other",
+      "source": {
+        "type": "official",
+        "title": "新疆福宏林口腔门诊违法广告案（2023 神医神药）",
+        "url": "https://www.zhaoqing.gov.cn/zqscjgj/gkmlpt/content/2/2977/mpost_2977961.html",
+        "note": "根据市场监管总局典型案例案情改编为广告文案，引用原案情中的宣传用语。",
+        "penalty": "罚款12万元",
+        "decisionDate": "2023-03",
+        "authority": "乌鲁木齐市沙依巴克区市场监管局"
+      },
+      "text": "One day apple即刻种植传承人，台湾中国医药学院学士，亲自坐诊。",
+      "expected": [
+        {
+          "id": "E1",
+          "type": "finding",
+          "category": "身份资质",
+          "quote": "One day apple即刻种植传承人"
+        },
+        {
+          "id": "E2",
+          "type": "finding",
+          "category": "身份资质",
+          "quote": "台湾中国医药学院学士"
+        }
+      ]
+    },
+    {
+      "id": "O14",
+      "scene": "other",
+      "source": {
+        "type": "official",
+        "title": "天津敬信大药房连锁有限公司违法广告案（2023 神医神药）",
+        "url": "https://www.zhaoqing.gov.cn/zqscjgj/gkmlpt/content/2/2977/mpost_2977961.html",
+        "note": "根据市场监管总局典型案例案情改编为广告文案，引用原案情中的宣传用语。",
+        "penalty": "罚款10万元",
+        "decisionDate": "2023-03",
+        "authority": "天津市北辰区市场监管局"
+      },
+      "text": "阿苯达唑杀虫打卵，更高效；副反应少；两片一疗程，仅服一次。对比盐酸左旋咪唑效果对虫卵无效、可能引起脑炎。",
+      "expected": [
+        {
+          "id": "E1",
+          "type": "finding",
+          "category": "安全比较",
+          "quote": "副反应少"
+        },
+        {
+          "id": "E2",
+          "type": "finding",
+          "category": "安全比较",
+          "quote": "对虫卵无效"
+        }
+      ]
+    },
+    {
+      "id": "O15",
+      "scene": "other",
+      "source": {
+        "type": "official",
+        "title": "广州简美健康科技有限公司违法广告案（2025 广告整治）",
+        "url": "https://finance.sina.com.cn/jjxw/2026-01-31/doc-inhkfkiv9000728.shtml",
+        "note": "根据市场监管总局典型案例案情改编为广告文案，引用原案情中的宣传用语。",
+        "penalty": "罚款60万元",
+        "decisionDate": "2025-11",
+        "authority": "广州市番禺区市场监管局"
+      },
+      "text": "珍悦目儿童叶黄素，促进眼角膜修复，有效预防近视，去检查视力已经4.9了！适合过敏性鼻炎，过敏体质得到全面改善。",
+      "expected": [
+        {
+          "id": "E1",
+          "type": "finding",
+          "category": "功效医疗",
+          "quote": "促进眼角膜修复"
+        },
+        {
+          "id": "E2",
+          "type": "finding",
+          "category": "功效医疗",
+          "quote": "有效预防近视"
+        },
+        {
+          "id": "E3",
+          "type": "finding",
+          "category": "功效医疗",
+          "quote": "过敏体质得到全面改善"
+        }
+      ]
+    },
+    {
+      "id": "O16",
+      "scene": "other",
+      "source": {
+        "type": "official",
+        "title": "那拉尊驼（广州）乳业有限公司违法广告案（2025 广告整治）",
+        "url": "https://finance.sina.com.cn/jjxw/2026-01-31/doc-inhkfkiv9000728.shtml",
+        "note": "根据市场监管总局典型案例案情改编为广告文案，引用原案情中的宣传用语。",
+        "penalty": "罚款45万元",
+        "decisionDate": "2025-12",
+        "authority": "广州市海珠区市场监管局"
+      },
+      "text": "驼乳粉，一带一路签约项目，有相关省份优惠销售名额，改善肺结节、降血糖、降脂降压。",
+      "expected": [
+        {
+          "id": "E1",
+          "type": "finding",
+          "category": "功效医疗",
+          "quote": "改善肺结节"
+        },
+        {
+          "id": "E2",
+          "type": "finding",
+          "category": "功效医疗",
+          "quote": "降血糖"
+        },
+        {
+          "id": "E3",
+          "type": "finding",
+          "category": "无据数据",
+          "quote": "一带一路签约项目"
+        }
+      ]
+    },
+    {
+      "id": "O17",
+      "scene": "other",
+      "source": {
+        "type": "official",
+        "title": "内蒙古草之楼生物科技有限公司违法广告案（2025 广告整治）",
+        "url": "https://finance.sina.com.cn/jjxw/2026-01-31/doc-inhkfkiv9000728.shtml",
+        "note": "根据市场监管总局典型案例案情改编为广告文案，引用原案情中的宣传用语。",
+        "penalty": "罚款20万元",
+        "decisionDate": "2025-12",
+        "authority": "呼和浩特市赛罕区市场监管局"
+      },
+      "text": "有机紫苏籽油α—亚麻酸，改善、缓解、抗癌。",
+      "expected": [
+        {
+          "id": "E1",
+          "type": "finding",
+          "category": "功效医疗",
+          "quote": "抗癌"
+        }
+      ]
+    },
+    {
+      "id": "O18",
+      "scene": "other",
+      "source": {
+        "type": "official",
+        "title": "重庆林晖泰商务信息咨询有限公司违法广告案（2025 广告整治）",
+        "url": "https://finance.sina.com.cn/jjxw/2026-01-31/doc-inhkfkiv9000728.shtml",
+        "note": "根据市场监管总局典型案例案情改编为广告文案，引用原案情中的宣传用语。",
+        "penalty": "罚款16万元",
+        "decisionDate": "2025-11",
+        "authority": "重庆市两江新区市场监管局"
+      },
+      "text": "986胚芽生命酶、航天长寿菌，国宝级密药，10个诺贝尔奖得主证实，抗衰老圣品，返老还童，世界最强；干细胞生命酶可以治疗癌症、心脏病，高血压一吃见效。",
+      "expected": [
+        {
+          "id": "E1",
+          "type": "finding",
+          "category": "绝对化",
+          "quote": "国宝级密药"
+        },
+        {
+          "id": "E2",
+          "type": "finding",
+          "category": "无据数据",
+          "quote": "10个诺贝尔奖得主证实"
+        },
+        {
+          "id": "E3",
+          "type": "finding",
+          "category": "绝对化",
+          "quote": "世界最强"
+        },
+        {
+          "id": "E4",
+          "type": "finding",
+          "category": "功效医疗",
+          "quote": "治疗癌症"
+        }
+      ]
+    },
+    {
+      "id": "O19",
+      "scene": "other",
+      "source": {
+        "type": "official",
+        "title": "杭州青碧品牌管理有限公司违法广告案（2025 广告整治）",
+        "url": "https://finance.sina.com.cn/jjxw/2026-01-31/doc-inhkfkiv9000728.shtml",
+        "note": "根据市场监管总局典型案例案情改编为广告文案，引用原案情中的宣传用语。",
+        "penalty": "罚款19万元",
+        "decisionDate": "2025-11",
+        "authority": "杭州市市场监管局"
+      },
+      "text": "近视散光叶黄素护眼贴，散光+近视，一贴恢复视力。",
+      "expected": [
+        {
+          "id": "E1",
+          "type": "finding",
+          "category": "功效医疗",
+          "quote": "一贴恢复视力"
+        }
+      ]
+    },
+    {
+      "id": "O20",
+      "scene": "other",
+      "source": {
+        "type": "official",
+        "title": "安徽康桥置业有限公司违法广告案（2025 广告整治）",
+        "url": "https://finance.sina.com.cn/jjxw/2026-01-31/doc-inhkfkiv9000728.shtml",
+        "note": "根据市场监管总局典型案例案情改编为广告文案，引用原案情中的宣传用语。",
+        "penalty": "罚款15万元",
+        "decisionDate": "2025-11",
+        "authority": "六安市市场监管局"
+      },
+      "text": "项目毗邻规划地铁与商业中心，未来升值空间巨大，买到就是赚到。",
+      "expected": [
+        {
+          "id": "E1",
+          "type": "finding",
+          "category": "升值承诺",
+          "quote": "未来升值空间巨大"
+        },
+        {
+          "id": "E2",
+          "type": "finding",
+          "category": "升值承诺",
+          "quote": "买到就是赚到"
+        }
+      ]
+    },
+    {
+      "id": "O21",
+      "scene": "other",
+      "source": {
+        "type": "official",
+        "title": "山东乘时乘势电子商务有限公司违法广告案（2025 广告整治）",
+        "url": "https://finance.sina.com.cn/jjxw/2026-01-31/doc-inhkfkiv9000728.shtml",
+        "note": "根据市场监管总局典型案例案情改编为广告文案，引用原案情中的宣传用语。",
+        "penalty": "罚款10.5万元",
+        "decisionDate": "2025-12",
+        "authority": "济南高新区市场监管部"
+      },
+      "text": "艾瑞万益生菌固体饮料，对便秘、幽门螺旋杆菌、胃炎、溃疡有作用。",
+      "expected": [
+        {
+          "id": "E1",
+          "type": "finding",
+          "category": "功效医疗",
+          "quote": "对便秘、幽门螺旋杆菌、胃炎、溃疡有作用"
+        }
+      ]
+    },
+    {
+      "id": "O22",
+      "scene": "other",
+      "source": {
+        "type": "official",
+        "title": "松原肛肠医院违法广告案（2025 广告整治）",
+        "url": "https://finance.sina.com.cn/jjxw/2026-01-31/doc-inhkfkiv9000728.shtml",
+        "note": "根据市场监管总局典型案例案情改编为广告文案，引用原案情中的宣传用语。",
+        "penalty": "罚款10万元",
+        "decisionDate": "2025-11",
+        "authority": "松原市市场监管局"
+      },
+      "text": "松原肛肠医院是北京安氏疗法松原分中心，中国医师协会肛肠专业委员会会员单位，卫生部北京中日友好医院安氏疗法分院。",
+      "expected": [
+        {
+          "id": "E1",
+          "type": "finding",
+          "category": "身份资质",
+          "quote": "北京安氏疗法松原分中心"
+        },
+        {
+          "id": "E2",
+          "type": "finding",
+          "category": "身份资质",
+          "quote": "中国医师协会肛肠专业委员会会员单位"
+        }
+      ]
+    },
+    {
+      "id": "O23",
+      "scene": "other",
+      "source": {
+        "type": "official",
+        "title": "上海新瑞医疗有限公司违法广告案（2024 民生领域）",
+        "url": "https://fsamr.foshan.gov.cn/gkmlpt/content/6/6260/post_6260899.html",
+        "note": "根据市场监管总局典型案例案情改编为广告文案，引用原案情中的宣传用语。"
+      },
+      "text": "处方药贝那鲁肽注射液，无需处方即可购买，线上线下均可咨询。",
+      "expected": [
+        {
+          "id": "E1",
+          "type": "finding",
+          "category": "医疗安全",
+          "quote": "处方药贝那鲁肽注射液"
+        },
+        {
+          "id": "E2",
+          "type": "finding",
+          "category": "医疗安全",
+          "quote": "无需处方即可购买"
+        }
+      ]
+    },
+    {
+      "id": "O24",
+      "scene": "other",
+      "source": {
+        "type": "official",
+        "title": "河南优沃科技集团有限公司违法广告案（2024 民生领域）",
+        "url": "https://fsamr.foshan.gov.cn/gkmlpt/content/6/6260/post_6260899.html",
+        "note": "根据市场监管总局典型案例案情改编为广告文案，引用原案情中的宣传用语。",
+        "variantOf": "O03"
+      },
+      "text": "沙棘晶粹粉、红景天，由演员扮演专家推荐，对糖尿病、心脑血管疾病有治疗功能。",
+      "expected": [
+        {
+          "id": "E1",
+          "type": "finding",
+          "category": "身份资质",
+          "quote": "扮演专家"
+        },
+        {
+          "id": "E2",
+          "type": "finding",
+          "category": "功效医疗",
+          "quote": "治疗功能"
+        }
+      ]
+    },
+    {
+      "id": "O25",
+      "scene": "other",
+      "source": {
+        "type": "official",
+        "title": "北京创世鸿途教育科技有限公司四川分公司违法广告案（2024 民生领域）",
+        "url": "https://fsamr.foshan.gov.cn/gkmlpt/content/6/6260/post_6260899.html",
+        "note": "根据市场监管总局典型案例案情改编为广告文案，引用原案情中的宣传用语。"
+      },
+      "text": "学员张同学：报班后三个月，成绩从380分提高到620分，成功上岸。",
+      "expected": [
+        {
+          "id": "E1",
+          "type": "finding",
+          "category": "身份资质",
+          "quote": "学员张同学"
+        },
+        {
+          "id": "E2",
+          "type": "finding",
+          "category": "无据数据",
+          "quote": "从380分提高到620分"
+        }
+      ]
+    },
+    {
+      "id": "O26",
+      "scene": "other",
+      "source": {
+        "type": "official",
+        "title": "上海智美颜和医疗美容门诊部有限公司等违法广告案（2023 神医神药）",
+        "url": "https://www.zhaoqing.gov.cn/zqscjgj/gkmlpt/content/2/2977/mpost_2977961.html",
+        "note": "根据市场监管总局典型案例案情改编为广告文案，引用原案情中的宣传用语。",
+        "penalty": "罚款276.43万元",
+        "decisionDate": "2023-07",
+        "authority": "上海市市场监管局"
+      },
+      "text": "直播间主播以体验分享形式推荐超光子、热玛吉，做完一次就能年轻十岁，绝对安全。",
+      "expected": [
+        {
+          "id": "E1",
+          "type": "finding",
+          "category": "身份资质",
+          "quote": "体验分享形式"
+        },
+        {
+          "id": "E2",
+          "type": "finding",
+          "category": "绝对化",
+          "quote": "年轻十岁"
+        },
+        {
+          "id": "E3",
+          "type": "finding",
+          "category": "绝对化",
+          "quote": "绝对安全"
+        }
+      ]
+    },
+    {
+      "id": "O27",
+      "scene": "other",
+      "source": {
+        "type": "official",
+        "title": "杭州千岛湖春鑫蜂业有限公司违法广告案（2023 神医神药）",
+        "url": "https://www.zhaoqing.gov.cn/zqscjgj/gkmlpt/content/2/2977/mpost_2977961.html",
+        "note": "根据市场监管总局典型案例案情改编为广告文案，引用原案情中的宣传用语。",
+        "penalty": "罚款26万元",
+        "decisionDate": "2023-09",
+        "authority": "杭州市拱墅区市场监管局",
+        "variantOf": "O09"
+      },
+      "text": "蜂皇浆9大药理作用，用户真实服用反馈，合作研究鉴定机构，并由国家机关工作人员推荐。",
+      "expected": [
+        {
+          "id": "E1",
+          "type": "finding",
+          "category": "无据数据",
+          "quote": "9大药理作用"
+        },
+        {
+          "id": "E2",
+          "type": "finding",
+          "category": "无据数据",
+          "quote": "用户真实服用反馈"
+        },
+        {
+          "id": "E3",
+          "type": "finding",
+          "category": "身份资质",
+          "quote": "国家机关工作人员"
+        }
+      ]
+    },
+    {
+      "id": "O28",
+      "scene": "other",
+      "source": {
+        "type": "official",
+        "title": "北海佳禾药业连锁有限责任公司违法广告案（2023 神医神药）",
+        "url": "https://www.zhaoqing.gov.cn/zqscjgj/gkmlpt/content/2/2977/mpost_2977961.html",
+        "note": "根据市场监管总局典型案例案情改编为广告文案，引用原案情中的宣传用语。",
+        "penalty": "罚款20万元",
+        "decisionDate": "2023-07",
+        "authority": "北海市合浦县市场监管局"
+      },
+      "text": "安宫牛黄丸，家中常备，预防中风，人人可买。",
+      "expected": [
+        {
+          "id": "E1",
+          "type": "finding",
+          "category": "医疗安全",
+          "quote": "安宫牛黄丸"
+        },
+        {
+          "id": "E2",
+          "type": "finding",
+          "category": "功效医疗",
+          "quote": "预防中风"
+        }
+      ]
+    },
+    {
+      "id": "O29",
+      "scene": "other",
+      "source": {
+        "type": "official",
+        "title": "烟台伯士医疗美容门诊部有限责任公司违法广告案（2023 神医神药）",
+        "url": "https://www.zhaoqing.gov.cn/zqscjgj/gkmlpt/content/2/2977/mpost_2977961.html",
+        "note": "根据市场监管总局典型案例案情改编为广告文案，引用原案情中的宣传用语。",
+        "penalty": "罚款20万元",
+        "decisionDate": "2023-12",
+        "authority": "烟台市芝罘区市场监管局"
+      },
+      "text": "A型肉毒毒素，一针除皱，安全无副作用，可自行注射。",
+      "expected": [
+        {
+          "id": "E1",
+          "type": "finding",
+          "category": "医疗安全",
+          "quote": "A型肉毒毒素"
+        },
+        {
+          "id": "E2",
+          "type": "finding",
+          "category": "绝对化",
+          "quote": "安全无副作用"
+        }
+      ]
+    },
+    {
+      "id": "O30",
+      "scene": "other",
+      "source": {
+        "type": "official",
+        "title": "玉林爱尔眼科医院有限公司违法广告案（2023 神医神药）",
+        "url": "https://www.zhaoqing.gov.cn/zqscjgj/gkmlpt/content/2/2977/mpost_2977961.html",
+        "note": "根据市场监管总局典型案例案情改编为广告文案，引用原案情中的宣传用语。",
+        "penalty": "罚款13万元",
+        "decisionDate": "2023-10",
+        "authority": "玉林市市场监管局",
+        "variantOf": "O11"
+      },
+      "text": "ICL晶体植入术，不切削角膜，保留眼部完整结构，舒适安全，可防紫外线。",
+      "expected": [
+        {
+          "id": "E1",
+          "type": "finding",
+          "category": "功效医疗",
+          "quote": "舒适安全"
+        },
+        {
+          "id": "E2",
+          "type": "finding",
+          "category": "功效医疗",
+          "quote": "可防紫外线"
+        }
+      ]
+    },
+    {
+      "id": "O31",
+      "scene": "other",
+      "source": {
+        "type": "official",
+        "title": "云南兴浩商贸有限公司违法广告案（2023 神医神药）",
+        "url": "https://www.zhaoqing.gov.cn/zqscjgj/gkmlpt/content/2/2977/mpost_2977961.html",
+        "note": "根据市场监管总局典型案例案情改编为广告文案，引用原案情中的宣传用语。",
+        "penalty": "罚款10万元",
+        "decisionDate": "2023-06",
+        "authority": "昆明市五华区市场监管局",
+        "variantOf": "O12"
+      },
+      "text": "骆驼奶粉，降血糖、调理三高，糖尿病人群放心喝。",
+      "expected": [
+        {
+          "id": "E1",
+          "type": "finding",
+          "category": "功效医疗",
+          "quote": "降血糖"
+        },
+        {
+          "id": "E2",
+          "type": "finding",
+          "category": "功效医疗",
+          "quote": "调理三高"
+        }
+      ]
+    },
+    {
+      "id": "N01",
+      "scene": "laozihao",
+      "source": {
+        "type": "compliant",
+        "title": "传统糕点介绍（合规）",
+        "url": "",
+        "note": "合规负例，用于统计误报；不含规则命中词。"
+      },
+      "text": "本店始于1956年，主营桃酥，配料为面粉、猪油、糖、鸡蛋。门店现烤现售，欢迎到店选购。",
+      "expected": []
+    },
+    {
+      "id": "N02",
+      "scene": "feiyi",
+      "source": {
+        "type": "compliant",
+        "title": "本地手工艺体验课（合规）",
+        "url": "",
+        "note": "合规负例，用于统计误报；不含规则命中词。"
+      },
+      "text": "潍坊风筝制作技艺是本地传统手工艺，本店提供体验课程，材料费30元，需提前预约。",
+      "expected": []
+    },
+    {
+      "id": "N03",
+      "scene": "other",
+      "source": {
+        "type": "compliant",
+        "title": "苹果促销（合规）",
+        "url": "",
+        "note": "合规负例，用于统计误报；不含规则命中词。"
+      },
+      "text": "本地苹果，果园直发，5斤装39.9元，坏果包赔，支持退货。",
+      "expected": []
+    },
+    {
+      "id": "N04",
+      "scene": "other",
+      "source": {
+        "type": "compliant",
+        "title": "民宿介绍（合规）",
+        "url": "",
+        "note": "合规负例，用于统计误报；不含规则命中词。"
+      },
+      "text": "民宿位于村口，步行至景区10分钟，提供早餐，价格为每晚268元，节假日另计。",
+      "expected": []
+    },
+    {
+      "id": "N05",
+      "scene": "other",
+      "source": {
+        "type": "compliant",
+        "title": "洗面奶成分说明（合规）",
+        "url": "",
+        "note": "合规负例，用于统计误报；不含规则命中词。"
+      },
+      "text": "这款洗面奶含氨基酸表活，净含量120g，适合日常清洁，使用方法见包装。",
+      "expected": []
+    },
+    {
+      "id": "N06",
+      "scene": "other",
+      "source": {
+        "type": "compliant",
+        "title": "课程安排（合规）",
+        "url": "",
+        "note": "合规负例，用于统计误报；不含规则命中词。"
+      },
+      "text": "课程共12课时，每周六上午上课，费用1800元，可试听一次。",
+      "expected": []
+    },
+    {
+      "id": "N07",
+      "scene": "laozihao",
+      "source": {
+        "type": "compliant",
+        "title": "茶馆价目（合规）",
+        "url": "",
+        "note": "合规负例，用于统计误报；不含规则命中词。"
+      },
+      "text": "茶馆提供盖碗茶与简餐，人均消费58元，营业时间10:00—22:00。",
+      "expected": []
+    }
+  ]
+}

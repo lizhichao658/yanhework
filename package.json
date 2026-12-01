@@ -1,0 +1,40 @@
+{
+  "name": "yanhe",
+  "version": "0.2.0",
+  "private": true,
+  "description": "言合 · 老字号与非遗内容检查与多平台改写助手",
+  "scripts": {
+    "dev:h5": "uni",
+    "build:h5": "uni build",
+    "dev:mp-weixin": "uni -p mp-weixin",
+    "build:mp-weixin": "uni build -p mp-weixin",
+    "test": "vitest run",
+    "test:integration": "vitest run --config vitest.integration.config.js",
+    "test:watch": "vitest",
+    "law:check": "node tools/check-laws.cjs",
+    "dev:service": "node server/index.cjs",
+    "demo": "node server/index.cjs",
+    "start": "node server/index.cjs",
+    "eval:replay": "node eval/run-eval.mjs --replay",
+    "eval:http": "node eval/run-eval.mjs --base-url",
+    "eval:rules": "node eval/run-eval.mjs --rules --out eval/report-rules.md",
+    "eval:gaps": "node eval/gaps.mjs",
+    "docs:check": "node tools/check-docs.mjs",
+    "demo:build": "node demo/build-fixtures.mjs"
+  },
+  "dependencies": {
+    "@dcloudio/uni-app": "3.0.0-5020620260917001",
+    "@dcloudio/uni-components": "3.0.0-5020620260917001",
+    "@dcloudio/uni-h5": "3.0.0-5020620260917001",
+    "vue": "3.4.21"
+  },
+  "devDependencies": {
+    "@dcloudio/types": "3.4.31",
+    "@dcloudio/uni-mp-weixin": "3.0.0-5020620260917001",
+    "@dcloudio/vite-plugin-uni": "3.0.0-5020620260917001",
+    "mongodb": "^7.9.1",
+    "mongodb-memory-server-core": "^11.4.0",
+    "vite": "5.2.8",
+    "vitest": "1.6.0"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "recall": 1,
+  "precision": 0.4166666666666667,
+  "caseDetection": 1,
+  "groupDetection": 1,
+  "cleanFpRate": 0,
+  "expectedTotal": 5,
+  "matchedTotal": 5,
+  "findingTotal": 12,
+  "correctTotal": 5,
+  "positiveCases": 1,
+  "positiveGroups": 1,
+  "detectedGroups": 1,
+  "cleanCases": 0,
+  "cleanFlagged": 0,
+  "rows": [
+    {
+      "id": "C01",
+      "error": "",
+      "detected": true,
+      "expected": 5,
+      "matched": 5,
+      "findings": 12,
+      "falsePositives": 7
+    }
+  ]
+}

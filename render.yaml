@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: yanhe-demo
+    runtime: node
+    plan: free
+    buildCommand: npm ci --omit=dev
+    startCommand: node server/index.cjs
+    healthCheckPath: /api/demo/health
+    envVars:
+      - key: NODE_VERSION
+        value: 20.19.0
+      - key: YANHE_PUBLIC_DEMO
+        value: "1"
+      - key: YANHE_DEMO_BUDGET_CNY
+        value: "3"
+      - key: YANHE_DEMO_PER_IP
+        value: "3"
+      - key: YANHE_TRUST_PROXY
+        value: "1"
+      - key: YANHE_HOST
+        value: 0.0.0.0
+      - key: YANHE_ACCESS_TOKEN
+        generateValue: true
+      - key: ARK_KEY_TYPE
+        value: payg
+      - key: ARK_API_KEY
+        sync: false

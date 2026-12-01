@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>言合 · 离线评审演示</title>
+  <meta name="description" content="言合离线评审演示：内置三组样例结果，使用本地规则与演示模板生成，不调用模型。">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <div class="seal" aria-hidden="true">言</div>
+      <div>
+        <h1>言合 <span class="sub">发布前内容自检</span></h1>
+        <p class="tagline">机器发现，人做判断，所有结论都能回到原文。</p>
+      </div>
+    </div>
+    <div class="quota" id="quota" aria-live="polite">正在读取演示额度…</div>
+  </header>
+  <div style="max-width:1240px;margin:18px auto 0;padding:10px 16px;border-left:4px solid #B4552D;background:#FBF3EA;color:#7a4a32;font-size:14px;line-height:1.7;">离线演示：内置三组样例结果，使用本地规则与演示模板生成，<strong>不调用模型、不联网</strong>。真实模型效果见在线版或小程序；本页仅用于评审现场展示交互与结果形态。</div>
+
+  <main class="layout">
+    <section class="card input-card" aria-labelledby="inputTitle">
+      <div class="card-head">
+        <h2 id="inputTitle">01 / 放入待发布文字</h2>
+        <span class="hint">文字体验版，限 1500 字</span>
+      </div>
+
+      <div class="scenes" role="tablist" aria-label="内容场景">
+        <button type="button" role="tab" class="scene is-active" data-scene="laozihao" aria-selected="true">老字号</button>
+        <button type="button" role="tab" class="scene" data-scene="feiyi" aria-selected="false">非遗</button>
+        <button type="button" role="tab" class="scene" data-scene="other" aria-selected="false">地方商家</button>
+      </div>
+
+      <label class="sr-only" for="text">待检查文字</label>
+      <textarea id="text" maxlength="1500" placeholder="粘贴产品介绍、活动条件或口播文案。言合会先跑本地规则，再由云端模型给出风险线索、需要人工核验的项和可回溯的改写建议。"></textarea>
+      <div class="meta">
+        <span id="count">0 / 1500</span>
+        <button type="button" id="clear" class="link">清空</button>
+      </div>
+
+      <div class="samples">
+        <span>试试样例：</span>
+        <button type="button" class="link" data-sample="0">非遗剪纸</button>
+        <button type="button" class="link" data-sample="1">老字号糕点</button>
+        <button type="button" class="link" data-sample="2">地方农产品</button>
+      </div>
+
+      <button type="button" id="submit" class="primary">提交检查</button>
+      <p class="footnote">离线模式：结果来自内置夹具，不会上传任何文字；样例之外的内容会匹配最接近的一组演示结果。</p>
+    </section>
+
+    <section class="card result-card" id="result" aria-live="polite" aria-busy="false">
+      <div class="empty" id="empty">
+        <div class="empty-mark" aria-hidden="true">证</div>
+        <h2>结果会显示在这里</h2>
+        <p>你会拿到四样东西：风险线索（引用原文）、人工待办、覆盖范围说明、可回溯的改写建议。</p>
+        <p class="muted">示例：提交一段非遗剪纸文案，看规则与模型的判断如何分开呈现。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>边界：</strong>言合是发布前辅助检查工具，不判断内容真伪与授权状态，不保证覆盖全部法规和平台规则，不替代律师或平台审核。模型输出可能出错，必须以人工核验为准。</p>
+    <p class="muted">AI 生成的改写建议与平台稿会标注“AI 生成”，对外发布时请保留标识。演示费用由项目方承担，请勿提交真实个人信息。</p>
+  </footer>
+
+  <script src="fixtures.js"></script><script src="demo-shim.js"></script><script src="app.js"></script>
+</body>
+</html>
+

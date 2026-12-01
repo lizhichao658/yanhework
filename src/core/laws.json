@@ -1,0 +1,258 @@
+{
+  "version": "2026-12-01",
+  "note": "规则库引用的法规与条款登记表。exact 为逐字摘录，summary 为要点转述；sourceUrl 为核对入口。更新法规或条款时先改这里，再改 dictionary.json，最后跑 npm run law:check。",
+  "laws": [
+    {
+      "id": "ad-law",
+      "name": "中华人民共和国广告法",
+      "short": "广告法",
+      "version": "2021年修正",
+      "effectiveDate": "2021-04-29",
+      "sourceUrl": "https://www.gov.cn/guoqing/2021-10/29/content_5647620.htm"
+    },
+    {
+      "id": "aucl",
+      "name": "中华人民共和国反不正当竞争法",
+      "short": "反不正当竞争法",
+      "version": "2025年修订",
+      "effectiveDate": "2025-10-15",
+      "sourceUrl": "https://paper.people.com.cn/rmrb/pad/content/202510/10/content_30108522.html",
+      "supersededArticles": {
+        "第八条": "2025年修订后，第八条为商业贿赂条款；虚假或引人误解的商业宣传移至第九条。"
+      }
+    },
+    {
+      "id": "food-safety",
+      "name": "中华人民共和国食品安全法",
+      "short": "食品安全法",
+      "version": "2021年修正",
+      "effectiveDate": "2021-04-29",
+      "sourceUrl": "https://www.gov.cn/guoqing/2021-10/29/content_5647616.htm"
+    },
+    {
+      "id": "price-law",
+      "name": "中华人民共和国价格法",
+      "short": "价格法",
+      "version": "1997年",
+      "effectiveDate": "1998-05-01",
+      "sourceUrl": "https://www.gov.cn/banshi/2005-09/01/content_68758.htm"
+    },
+    {
+      "id": "ecommerce",
+      "name": "中华人民共和国电子商务法",
+      "short": "电子商务法",
+      "version": "2018年",
+      "effectiveDate": "2019-01-01",
+      "sourceUrl": "https://www.gov.cn/xinwen/2018-08/31/content_5318238.htm"
+    },
+    {
+      "id": "ich-law",
+      "name": "中华人民共和国非物质文化遗产法",
+      "short": "非物质文化遗产法",
+      "version": "2011年",
+      "effectiveDate": "2011-06-01",
+      "sourceUrl": "https://www.shaanxi.gov.cn/zfxxgk/zfgb/2011/d10q_4151/201106/t20110603_1634690.html"
+    },
+    {
+      "id": "promotion",
+      "name": "规范促销行为暂行规定",
+      "short": "规范促销行为暂行规定",
+      "version": "2020年",
+      "effectiveDate": "2020-12-01",
+      "sourceUrl": "https://www.gov.cn/zhengce/zhengceku/2020-11/06/content_5557730.htm"
+    },
+    {
+      "id": "markup",
+      "name": "明码标价和禁止价格欺诈规定",
+      "short": "明码标价和禁止价格欺诈规定",
+      "version": "2022年",
+      "effectiveDate": "2022-07-01",
+      "sourceUrl": "https://www.gov.cn/zhengce/zhengceku/2022-05/06/content_5688718.htm"
+    },
+    {
+      "id": "trademark",
+      "name": "中华人民共和国商标法",
+      "short": "商标法",
+      "version": "2019年修正",
+      "effectiveDate": "2019-11-01",
+      "sourceUrl": "https://www.gov.cn/guoqing/2021-10/29/content_5647619.htm"
+    },
+    {
+      "id": "wechat",
+      "name": "微信外部链接内容管理规范",
+      "short": "微信外部链接内容管理规范",
+      "version": "现行",
+      "effectiveDate": "",
+      "sourceUrl": "https://weixin.qq.com/cgi-bin/readtemplate?t=weixin_external_links_content_management_specification"
+    },
+    {
+      "id": "xhs",
+      "name": "小红书社区规范",
+      "short": "小红书社区规范",
+      "version": "现行",
+      "effectiveDate": "",
+      "sourceUrl": "https://www.xiaohongshu.com/crown/community/guidelines"
+    }
+  ],
+  "articles": [
+    {
+      "id": "ad-4",
+      "lawId": "ad-law",
+      "article": "第四条",
+      "textType": "exact",
+      "text": "广告不得含有虚假或者引人误解的内容，不得欺骗、误导消费者。广告主应当对广告内容的真实性负责。"
+    },
+    {
+      "id": "ad-8",
+      "lawId": "ad-law",
+      "article": "第八条",
+      "textType": "exact",
+      "text": "广告中对商品的性能、功能、产地、用途、质量、成分、价格、生产者、有效期限、允诺等或者对服务的内容、提供者、形式、质量、价格、允诺等有表示的，应当准确、清楚、明白。广告中表明推销的商品或者服务附带赠送的，应当明示所附带赠送商品或者服务的品种、规格、数量、期限和方式。法律、行政法规规定广告中应当明示的内容，应当显著、清晰表示。"
+    },
+    {
+      "id": "ad-9",
+      "lawId": "ad-law",
+      "article": "第九条",
+      "textType": "exact",
+      "text": "广告不得有下列情形：（一）使用或者变相使用中华人民共和国的国旗、国歌、国徽，军旗、军歌、军徽；（二）使用或者变相使用国家机关、国家机关工作人员的名义或者形象；（三）使用“国家级”、“最高级”、“最佳”等用语；（四）损害国家的尊严或者利益，泄露国家秘密；（五）妨碍社会安定，损害社会公共利益；（六）危害人身、财产安全，泄露个人隐私；（七）妨碍社会公共秩序或者违背社会良好风尚；（八）含有淫秽、色情、赌博、迷信、恐怖、暴力的内容；（九）含有民族、种族、宗教、性别歧视的内容；（十）妨碍环境、自然资源或者文化遗产保护；（十一）法律、行政法规规定禁止的其他情形。",
+      "items": {
+        "（二）": "使用或者变相使用国家机关、国家机关工作人员的名义或者形象",
+        "（三）": "使用“国家级”、“最高级”、“最佳”等用语",
+        "（八）": "含有淫秽、色情、赌博、迷信、恐怖、暴力的内容",
+        "（九）": "含有民族、种族、宗教、性别歧视的内容"
+      }
+    },
+    {
+      "id": "ad-13",
+      "lawId": "ad-law",
+      "article": "第十三条",
+      "textType": "exact",
+      "text": "广告不得贬低其他生产经营者的商品或者服务。"
+    },
+    {
+      "id": "ad-17",
+      "lawId": "ad-law",
+      "article": "第十七条",
+      "textType": "exact",
+      "text": "除医疗、药品、医疗器械广告外，禁止其他任何广告涉及疾病治疗功能，并不得使用医疗用语或者易使推销的商品与药品、医疗器械相混淆的用语。"
+    },
+    {
+      "id": "ad-28",
+      "lawId": "ad-law",
+      "article": "第二十八条",
+      "textType": "exact",
+      "text": "广告以虚假或者引人误解的内容欺骗、误导消费者的，构成虚假广告。广告有下列情形之一的，为虚假广告：（一）商品或者服务不存在的；（二）商品的性能、功能、产地、用途、质量、规格、成分、价格、生产者、有效期限、销售状况、曾获荣誉等信息，或者服务的内容、提供者、形式、质量、价格、销售状况、曾获荣誉等信息，以及与商品或者服务有关的允诺等信息与实际情况不符，对购买行为有实质性影响的；（三）使用虚构、伪造或者无法验证的科研成果、统计资料、调查结果、文摘、引用语等信息作证明材料的；（四）虚构使用商品或者接受服务的效果的；（五）以虚假或者引人误解的内容欺骗、误导消费者的其他情形。"
+    },
+    {
+      "id": "aucl-8",
+      "lawId": "aucl",
+      "article": "第八条",
+      "textType": "exact",
+      "text": "经营者不得采用给予财物或者其他手段贿赂下列单位或者个人，以谋取交易机会或者竞争优势：（一）交易相对方的工作人员；（二）受交易相对方委托办理相关事务的单位或者个人；（三）利用职权或者影响力影响交易的单位或者个人。"
+    },
+    {
+      "id": "aucl-9",
+      "lawId": "aucl",
+      "article": "第九条",
+      "textType": "exact",
+      "text": "经营者不得对其商品的性能、功能、质量、销售状况、用户评价、曾获荣誉等作虚假或者引人误解的商业宣传，欺骗、误导消费者和其他经营者。经营者不得通过组织虚假交易、虚假评价等方式，帮助其他经营者进行虚假或者引人误解的商业宣传。"
+    },
+    {
+      "id": "food-73",
+      "lawId": "food-safety",
+      "article": "第七十三条",
+      "textType": "exact",
+      "text": "食品广告的内容应当真实合法，不得含有虚假内容，不得涉及疾病预防、治疗功能。食品生产经营者对食品广告内容的真实性、合法性负责。县级以上人民政府食品安全监督管理部门和其他有关部门以及食品检验机构、食品行业协会不得以广告或者其他形式向消费者推荐食品。消费者组织不得以收取费用或者其他牟取利益的方式向消费者推荐食品。"
+    },
+    {
+      "id": "price-14",
+      "lawId": "price-law",
+      "article": "第十四条",
+      "textType": "exact",
+      "text": "经营者不得有下列不正当价格行为：……（四）利用虚假的或者使人误解的价格手段，诱骗消费者或者其他经营者与其进行交易；……",
+      "note": "条文共八项，此处摘录与价格误导直接相关的第四项。"
+    },
+    {
+      "id": "ec-17",
+      "lawId": "ecommerce",
+      "article": "第十七条",
+      "textType": "exact",
+      "text": "电子商务经营者应当全面、真实、准确、及时地披露商品或者服务信息，保障消费者的知情权和选择权。电子商务经营者不得以虚构交易、编造用户评价等方式进行虚假或者引人误解的商业宣传，欺骗、误导消费者。"
+    },
+    {
+      "id": "ich-18",
+      "lawId": "ich-law",
+      "article": "第十八条",
+      "textType": "exact",
+      "text": "国务院建立国家级非物质文化遗产代表性项目名录，将体现中华民族优秀传统文化，具有重大历史、文学、艺术、科学价值的非物质文化遗产项目列入名录予以保护。省、自治区、直辖市人民政府建立地方非物质文化遗产代表性项目名录，将本行政区域内体现中华民族优秀传统文化，具有历史、文学、艺术、科学价值的非物质文化遗产项目列入名录予以保护。",
+      "note": "本条另有一款关于推荐材料的规定，此处摘录名录层级相关两款。"
+    },
+    {
+      "id": "promo-21",
+      "lawId": "promotion",
+      "article": "第二十一条",
+      "textType": "exact",
+      "text": "经营者折价、减价，应当标明或者通过其他方便消费者认知的方式表明折价、减价的基准。未标明或者表明基准的，其折价、减价应当以同一经营者在同一经营场所内，在本次促销活动前七日内最低成交价格为基准。如果前七日内没有交易的，折价、减价应当以本次促销活动前最后一次交易价格为基准。"
+    },
+    {
+      "id": "markup-19",
+      "lawId": "markup",
+      "article": "第十九条",
+      "textType": "summary",
+      "text": "经营者不得实施价格欺诈行为，包括虚构原价、虚假折价、低价诱骗高价结算、无依据的价格比较等。"
+    },
+    {
+      "id": "tm-57",
+      "lawId": "trademark",
+      "article": "第五十七条",
+      "textType": "summary",
+      "text": "侵犯注册商标专用权的行为，包括未经许可在同一种或类似商品上使用相同或近似商标、销售侵权商品等。"
+    },
+    {
+      "id": "wx-4-1",
+      "lawId": "wechat",
+      "article": "第 4.1 条",
+      "textType": "summary",
+      "text": "外部链接不得以奖励、利益诱导用户点击、点赞、分享或关注。"
+    },
+    {
+      "id": "wx-4-2",
+      "lawId": "wechat",
+      "article": "第 4.2 条",
+      "textType": "summary",
+      "text": "外部链接不得诱导用户跳转到站外或引导添加个人联系方式。"
+    },
+    {
+      "id": "xhs-diversion",
+      "lawId": "xhs",
+      "article": "导流限制",
+      "textType": "summary",
+      "text": "社区规范限制在笔记或评论中引导用户到站外交易、添加私人联系方式。"
+    }
+  ],
+  "refs": {
+    "《中华人民共和国广告法》第九条第（三）项": { "parts": [{ "lawId": "ad-law", "articleId": "ad-9", "items": ["（三）"] }] },
+    "《中华人民共和国广告法》第四条": { "parts": [{ "lawId": "ad-law", "articleId": "ad-4" }] },
+    "《中华人民共和国广告法》第十七条": { "parts": [{ "lawId": "ad-law", "articleId": "ad-17" }] },
+    "《中华人民共和国广告法》第十七条、第二十八条": { "parts": [{ "lawId": "ad-law", "articleId": "ad-17" }, { "lawId": "ad-law", "articleId": "ad-28" }] },
+    "《中华人民共和国广告法》第九条第（三）项、第二十八条": { "parts": [{ "lawId": "ad-law", "articleId": "ad-9", "items": ["（三）"] }, { "lawId": "ad-law", "articleId": "ad-28" }] },
+    "《中华人民共和国广告法》第九条第（二）项": { "parts": [{ "lawId": "ad-law", "articleId": "ad-9", "items": ["（二）"] }] },
+    "《中华人民共和国广告法》第九条第（八）项": { "parts": [{ "lawId": "ad-law", "articleId": "ad-9", "items": ["（八）"] }] },
+    "《中华人民共和国广告法》第九条第（九）项": { "parts": [{ "lawId": "ad-law", "articleId": "ad-9", "items": ["（九）"] }] },
+    "《中华人民共和国广告法》第八条": { "parts": [{ "lawId": "ad-law", "articleId": "ad-8" }] },
+    "《中华人民共和国广告法》第十三条、《中华人民共和国商标法》第五十七条": { "parts": [{ "lawId": "ad-law", "articleId": "ad-13" }, { "lawId": "trademark", "articleId": "tm-57" }] },
+    "《中华人民共和国反不正当竞争法》第九条（2025年修订）": { "parts": [{ "lawId": "aucl", "articleId": "aucl-9" }] },
+    "《中华人民共和国食品安全法》第七十三条": { "parts": [{ "lawId": "food-safety", "articleId": "food-73" }] },
+    "《中华人民共和国价格法》第十四条": { "parts": [{ "lawId": "price-law", "articleId": "price-14" }] },
+    "《中华人民共和国电子商务法》第十七条": { "parts": [{ "lawId": "ecommerce", "articleId": "ec-17" }] },
+    "《中华人民共和国非物质文化遗产法》第十八条": { "parts": [{ "lawId": "ich-law", "articleId": "ich-18" }] },
+    "《规范促销行为暂行规定》第二十一条": { "parts": [{ "lawId": "promotion", "articleId": "promo-21" }] },
+    "《明码标价和禁止价格欺诈规定》第十九条": { "parts": [{ "lawId": "markup", "articleId": "markup-19" }] },
+    "《微信外部链接内容管理规范》第 4.1 条（诱导行为）": { "parts": [{ "lawId": "wechat", "articleId": "wx-4-1" }] },
+    "《微信外部链接内容管理规范》第 4.1 条（诱导分享）": { "parts": [{ "lawId": "wechat", "articleId": "wx-4-1" }] },
+    "《微信外部链接内容管理规范》第 4.2 条、《小红书社区规范》（导流限制）": { "parts": [{ "lawId": "wechat", "articleId": "wx-4-2" }, { "lawId": "xhs", "articleId": "xhs-diversion" }] }
+  },
+  "deprecatedRefs": {
+    "《中华人民共和国反不正当竞争法》第八条": "2025年10月15日起，反不正当竞争法第八条改为商业贿赂条款；虚假宣传应引第九条。"
+  }
+}

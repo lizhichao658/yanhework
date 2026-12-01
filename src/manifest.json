@@ -1,0 +1,23 @@
+{
+  "name": "言合",
+  "appid": "",
+  "description": "老字号与非遗内容检查与多平台改写助手",
+  "versionName": "0.1.0",
+  "versionCode": "100",
+  "mp-weixin": {
+    "appid": "",
+    "setting": {
+      "urlCheck": false,
+      "es6": true,
+      "minified": true
+    },
+    "usingComponents": true
+  },
+  "h5": {
+    "router": {
+      "mode": "hash"
+    },
+    "title": "言合 · 文案检查助手"
+  },
+  "vueVersion": "3"
+}
