@@ -132,14 +132,27 @@ tx(s, 9.55, 6.35, 3.3, 0.6, "豆包 doubao-seed-2-1-lite-260915\nJSON Schema 严
 
 # 5 数据
 s = slide_base("04 / 数据与多用户")
-tx(s, 0.65, 0.95, 11.8, 0.7, "三个云端集合 + 一个本机案例库：预算与任务强一致", 27, True, INK)
-image(s, os.path.join(A, "er.png"), 0.55, 1.65, 8.7, 4.8)
-tx(s, 9.45, 1.8, 3.4, 0.35, "隔离", 12, True, GREEN)
-tx(s, 9.45, 2.15, 3.45, 1.3, "owner 由云函数上下文取，不信任端侧传入；案例 _id = owner__caseId，只有云函数能读写。", 10.5, False, INK, spacing=1.3)
-tx(s, 9.45, 3.6, 3.4, 0.35, "案例", 12, True, GREEN)
-tx(s, 9.45, 3.95, 3.45, 1.2, "本机最多 30 条；云端最多 50 条；先存本机再异步同步，失败不阻断。", 10.5, False, INK, spacing=1.3)
-tx(s, 9.45, 5.35, 3.4, 0.35, "预算", 12, True, GREEN)
-tx(s, 9.45, 5.7, 3.45, 1.2, "纯文字预扣 0.1 元、带媒体 13 元；总预算 30 元、对话子预算 5 元；失败保留占用。", 10.5, False, INK, spacing=1.3)
+tx(s, 0.65, 0.95, 11.8, 0.7, "四个云端集合 + 一个本机兜底：预算与任务强一致", 27, True, INK)
+rows = [
+    ("yanhe_meta", "预算单例：总额 30 元、已用、当前任务、对话子预算 5 元"),
+    ("yanhe_jobs", "任务全生命周期：状态机、素材、结果、用量、预留/结算"),
+    ("yanhe_uploads", "上传凭证：一次任务最多一个，1 小时有效，消费后不可复用"),
+    ("yanhe_cases", "云端案例：owner__caseId，每人 50 条，软删除，会话 ≤ 200KB"),
+]
+for i, (n, d) in enumerate(rows):
+    y = 1.6 + i * 1.0
+    r = s.shapes.add_shape(MSO_SHAPE.ROUNDED_RECTANGLE, Inches(0.65), Inches(y), Inches(8.1), Inches(0.84))
+    r.adjustments[0] = 0.08; r.fill.solid(); r.fill.fore_color.rgb = WHITE
+    r.line.color.rgb = LINE; r.line.width = Pt(0.75)
+    tx(s, 0.9, y + 0.16, 2.0, 0.35, n, 13, True, GREEN)
+    tx(s, 2.95, y + 0.1, 5.6, 0.62, d, 9.8, False, INK, spacing=1.2)
+tx(s, 0.65, 5.75, 8.2, 0.8, "关系：jobId 串起任务与凭证；案例 _id = owner__caseId；meta 单例做全局串行；端侧只留缓存，不直连数据库。", 9.8, False, GRAY, spacing=1.3)
+tx(s, 9.15, 1.65, 3.55, 0.35, "隔离", 12, True, GREEN)
+tx(s, 9.15, 2.0, 3.6, 1.2, "owner 由云函数上下文取，不信任端侧传入；只有云函数能读写。", 10.2, False, INK, spacing=1.3)
+tx(s, 9.15, 3.25, 3.55, 0.35, "案例", 12, True, GREEN)
+tx(s, 9.15, 3.6, 3.6, 1.2, "本机最多 30 条兜底；云端最多 50 条；先存本机再异步同步，失败不阻断。", 10.2, False, INK, spacing=1.3)
+tx(s, 9.15, 4.85, 3.55, 0.35, "预算", 12, True, GREEN)
+tx(s, 9.15, 5.2, 3.6, 1.2, "纯文字预扣 0.1 元、带媒体 13 元；总预算 30 元；失败保留占用不自动清零。", 10.2, False, INK, spacing=1.3)
 
 # 6 模型
 s = slide_base("05 / 大模型工程")
