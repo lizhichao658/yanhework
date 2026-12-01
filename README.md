@@ -14,7 +14,7 @@
 | `eval/README.md` | 50 例标注集、规则层基线、复现命令 |
 | `docs/competition-evidence.md` | 五项能力的证据、命令与缺口 |
 
-静态评审站（Pages）启用后：`https://lizhichao658.github.io/yanhework/`。
+静态评审站（已上线）：<https://lizhichao658.github.io/yanhework/>。
 
 ## 快速开始
 

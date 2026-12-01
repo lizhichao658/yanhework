@@ -6,7 +6,7 @@
 
 | 能力 | 可写的一句话 | 证据文件 | 一条命令 |
 |---|---|---|---|
-| 公网可体验入口 | 已完成离线演示、静态评审站与离线 zip；真实模型 H5 代码与部署文件就绪，待 Key 与托管账号。 | `docs/deploy-h5.md`、`docs/online-acceptance.md` | `npm run release:verify -- <发布包目录>` |
+| 公网可体验入口 | 已完成离线演示、静态评审站（已上线 <https://lizhichao658.github.io/yanhework/>）与离线 zip；真实模型 H5 代码与部署文件就绪，待 Render 账号。 | `docs/deploy-h5.md`、`docs/online-acceptance.md` | `npm run release:verify -- <发布包目录>` |
 | 30–50 例评测 | 50 例标注集（31 官方改编 / 12 构造 / 7 合规），规则层召回 12.7%、精确率 78.9%、检出 30.2%、负例误报 0；真实模型待跑。 | `eval/README.md`、`docs/eval-gaps.md` | `npm run eval:rules` |
 | AIGC 标识 | 显式角标 + 隐式元数据（模型 / 提示词 / 生成时间），Word/JSON 导出保留标识。 | `docs/aigc-compliance.md` | `npm test -- review-workflow report-content` |
 | 多用户与云端案例 | 云端案例按 owner 隔离，每人 50 条、软删除、单条 ≤200KB，本机先存后异步同步。 | `docs/cloud-cases.md` | `npm run test:integration` |
@@ -22,7 +22,7 @@
 
 | 能力 | 状态 | 主要证据 | 复现 |
 |---|---|---|---|
-| 1. 公网可体验入口 | 在线 H5、离线演示、Pages 评审站、离线 zip 完成；真实模型公网 URL 待账号/Key | `web/`、`demo/`、`docs/言合-评审材料-静态站.zip`、`render.yaml`、`Dockerfile`、`docs/deploy-h5.md`、`docs/online-acceptance.md`、截图 5 张 | `node tools/check-deploy.mjs <url>`（静态页加 `--static`） |
+| 1. 公网可体验入口 | 在线 H5、离线演示、Pages 评审站（<https://lizhichao658.github.io/yanhework/>）、离线 zip 完成；真实模型公网 URL 待 Render 账号 | `web/`、`demo/`、`docs/言合-评审材料-静态站.zip`、`render.yaml`、`Dockerfile`、`docs/deploy-h5.md`、`docs/online-acceptance.md`、截图 5 张 | `node tools/check-deploy.mjs <url>`（静态页加 `--static`） |
 | 2. 30–50 例评测 | 50 例标注集 + 校验器 + 规则层基线 + 按案去重；静态报告可公网/离线访问；真实模型未跑 | `eval/cases.json`、`eval/README.md`、`eval/report-rules.md`、`docs/eval-gaps.md`、`tests/eval-cases.test.js` | `node eval/run-eval.mjs --validate`；`npm run eval:rules` |
 | 3. AIGC 标识与合规 | 显式角标 + 隐式元数据 + 合规说明 | `miniprogram/utils/review-workflow.js`、`report-content.js`、`docs/aigc-compliance.md`、4 条测试 | `npm test -- review-workflow report-content` |
 | 4. 多用户与云端案例 | 代码与测试完成；控制台集合/索引与双账号真机待办 | `server/cloud-cases.cjs`、`miniprogram/utils/case-sync.js`、`docs/cloud-cases.md`、7+4+3 条测试 | `npm run test:integration` |
@@ -44,7 +44,7 @@
 ## 明确还没做的
 
 - 50 例真实模型评测（缺普通按量 ARK Key，预计 0.15 元）；
-- 公网 URL（缺仓库托管账号 + Render 账号）；
+- 公网真实模型 URL（静态站已上线；缺 Render 账号）；
 - 云开发控制台建 `yanhe_cases` 集合与索引、双账号真机验收；
 - 法规 RAG 的真实模型引用抽样与误报复盘；
 - 旧参赛 zip 未重建（源码已领先于 2026-11-12 的包）。
@@ -52,6 +52,7 @@
 ## 一句话
 
 机器负责发现和提示，人负责核实和确认，所有结论都能回到原文；现有证据足以证明“流程与工程可信”，还不足以宣称“准确率已达标”。
+
 
 
 

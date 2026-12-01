@@ -9,7 +9,7 @@
 
 | 能力 | 状态 | 主要证据 | 还缺什么 |
 | --- | --- | --- | --- |
-| 公网可体验入口 | ⚠️ 代码就绪 | `demo/` 离线站、`web/` H5、`_site/` 评审站、`render.yaml` | 真实模型 URL 需 Render 账号 + ARK Key |
+| 公网可体验入口 | ✅ 静态站已上线 | `demo/` 离线站、`web/` H5、`_site/` 评审站、`render.yaml`；<https://lizhichao658.github.io/yanhework/> | 真实模型 URL 需 Render 账号 |
 | 30–50 条评测 | ✅ 标注与规则基线 | `eval/cases.json` 50 条、`eval/report-rules.md`、`docs/eval-gaps.md` | 50 例真实模型结果需 Key |
 | AIGC 标识与合规 | ✅ | `docs/aigc-compliance.md`、结果页角标、导出注记、4 条测试 | XMP/水印未做（已在文档声明） |
 | 多用户与云端案例 | ✅ 代码/集成测试 | `server/cloud-cases.cjs`、`miniprogram/utils/case-sync.js`、7+4+2+3 条测试 | 云开发控制台建集合/索引 + 双账号真机 |
@@ -26,7 +26,7 @@
 | RAG / 知识增强 | ✅（轻量） | 26 条规则命中的 `lawRef` → 法条登记表召回（最多 4 条/1600 字）注入上下文；`server/law-context.cjs` | 不是向量库；未做语义检索 |
 | 提示词工程 | ✅ | `prompts/audit-v2.md`、`chat-v1.md`；audit-v1 “多款口味”事故后加三条硬约束（`docs/law-registry.md`） | 无 |
 | 多模态 | ✅ | 文字全文、图片视觉、音频转写、视频 1fps 抽帧；四类各跑通一轮（51/66/44/50 秒） | 视频仅为 1fps 采样 |
-| 形态：小程序 / App / Web / 桌面 | ✅ | 原生微信小程序 3 页 + H5 + 离线静态站 + 开发者工具工程 | 公网真实模型入口待部署 |
+| 形态：小程序 / App / Web / 桌面 | ✅ | 原生微信小程序 3 页 + H5 + 离线静态站 + 开发者工具工程 | 静态站已上线；真实模型入口待 Render 部署 |
 | 完整架构：前端/后端/存储 | ✅ | `miniprogram/`、`server/`（Gateway/Worker/Admin）、CloudBase 文档库 + 云存储、本机案例 | 控制台集合/索引待建 |
 | 运行稳定、交互流畅 | ⚠️ | 队列串行、180 秒租约、失败转人工、预算账本；单次 44–66 秒 | 串行约 60 单/小时；冷启动未压测 |
 | 用户体验 | ✅ | 三页信息架构、状态机、失败文案、离线演示；`docs/screenshots/h5-result.png`、`h5-offline.png` | 未做真实商家可用性测试 |
@@ -79,7 +79,7 @@
 
 **P0（阻塞参赛材料）**
 
-- 公网真实模型 URL：Render 账号 + 普通按量 ARK Key；
+- 公网真实模型 URL：Render 账号；静态站已上线 <https://lizhichao658.github.io/yanhework/>；
 - 50 例真实模型评测：同一 Key，预计约 0.15 元；
 - 云端案例：云开发控制台建 `yanhe_cases` 集合与 `owner + updatedAt` 索引，双账号真机验收。
 
@@ -108,6 +108,7 @@ node eval/run-eval.mjs --validate
 npm.cmd run eval:rules
 npm.cmd run eval:gaps
 ```
+
 
 
 
