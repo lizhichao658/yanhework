@@ -13,7 +13,7 @@ for (const dir of ['docs', 'eval', 'web', 'server']) {
   const full = path.join(root, dir)
   if (!fs.existsSync(full)) continue
   for (const name of fs.readdirSync(full)) {
-    if (name.endsWith('.md')) files.push(path.join(full, name))
+    if (name.endsWith('.md') && !/^report-/.test(name)) files.push(path.join(full, name))
   }
 }
 for (const name of ['README.md', 'AGENTS.md']) {

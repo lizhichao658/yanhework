@@ -59,7 +59,7 @@ npm.cmd run law:check        # 26 条全 ok
 node eval/run-eval.mjs --validate
 node eval/run-eval.mjs --rules
 npm.cmd run eval:gaps
-npm.cmd run docs:check      # 25 篇文档，检查链接/命令/本机路径
+npm.cmd run docs:check      # 24 篇文档，检查链接/命令/本机路径
 ```
 
 ## 交付副本同步
@@ -67,6 +67,7 @@ npm.cmd run docs:check      # 25 篇文档，检查链接/命令/本机路径
 - 已同步 `server/`、`miniprogram/`、`tests/`、`src/`、`eval/`、`web/`、`tools/`、`prompts/`、`docs/` 及根配置文件到 `07_工程与运行指引/01-完整源码`。
 - 同步后逐文件 SHA256 比对：0 处不一致；未复制 `node_modules`、`.env.local`、`assets`。
 - 交付源码无 `node_modules`，运行测试需在开发副本或先 `npm ci`。
+
 
 
 

@@ -51,7 +51,7 @@
 
 - 离线评审演示（`demo/`、静态站 zip、Pages）：四组样例含 C01 真实模型回放，`demo:check` 4/4。
 - 能力边界 PDF、8 页答辩 deck、50 例规则层评测报告。
-- 完整源码 bundle：444 项离线单测、10 项真实 MongoDB 集成、`law:check` 26 条、`docs:check` 25 篇、`docs:consistency` 16 篇。
+- 完整源码 bundle：444 项离线单测、10 项真实 MongoDB 集成、`law:check` 26 条、`docs:check` 24 篇、`docs:consistency` 17 篇。
 - 法规登记/注入/引用回验/降级；AIGC 显式与隐式标识；云端案例与同步代码。
 - 发布包一键校验：`npm run release:verify -- <发布包目录>` 6 项 PASS。
 
@@ -67,4 +67,6 @@
 - 不能写“真实模型 50 例已跑”“已有公网真实模型入口”。
 - 不能写“全面合规”“替代律师/平台审核”“覆盖全部法规”。
 - 不能把官方案例说成处罚决定书原文——目前是案情改编。
+
+
 
