@@ -4,7 +4,7 @@
 
 ## 3 分钟评审路径
 
-1. 双击 `demo/打开离线演示.cmd`：不联网、不调模型，看完整结果形态；
+1. 双击 `demo/打开离线演示.cmd`（或直接打开 `demo/index.html?sample=0`）：不联网、不调模型，先看 C01 真实模型回放（12 条线索 / 22 项待办 / 0.008 元）；
 2. 有公网 URL 时打开 `https://<服务名>.onrender.com/#sample`：真实模型审核；
 3. 看 `docs/capability-boundary.md`（2 页 PDF）：能做什么、不做什么、证据到哪一步。
 
@@ -26,6 +26,7 @@
 - 真实云端四模态：文字 51s/12 线索/22 待办/0.00805 元；图片 66s/10/18；音频 44s/1/8；视频 50s/2/14。
 - CI：`.github/workflows/ci.yml`；说明 `docs/ci.md`。
 - 部署自检：`tools/check-deploy.mjs`；清单 `docs/online-acceptance.md`。
+- 离线演示自检：`npm run demo:check` 打开四组样例（C01 回放 / 非遗 / 老字号 / 农产品），检查场景、线索数与回放角标，2026-12-01 实测 4/4 PASS；`release:build` 会自动执行（无浏览器加 `--skip-demo`）。
 
 ## 明确还没做的
 

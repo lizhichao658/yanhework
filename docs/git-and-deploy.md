@@ -32,6 +32,8 @@ npm run release:build -- --out <输出目录>
 
 输出：`yanhe-repo.bundle`（完整 Git 历史）、`言合-评审材料-静态站.zip`（离线演示+规则报告+PDF）、`言合-能力边界与评测说明.pdf`、`SHA256SUMS.txt`、`RELEASE.json`、`README-移交说明.md`。把整个目录拷给队友或上传网盘即可，对方用 `git clone yanhe-repo.bundle` 就能复现。
 
+发布前会自动跑一次离线演示冒烟：用本机 Chrome/Edge 打开四组样例（`sample=0..3`），检查场景、线索数与回放角标，4/4 通过才继续打包。没有浏览器或 CI 环境加 `--skip-demo` 跳过。
+
 ### 2.2 Render 真实模型部署
 
 1. 注册 Render，选 **New → Blueprint**，连接刚推的仓库；

@@ -47,6 +47,7 @@ node tools/check-deploy.mjs https://<服务名>.onrender.com --skip-review
 - [ ] 
 ode tools/check-deploy.mjs <url>` 全 PASS
 - [ ] 浏览器打开 `/#sample` 能看到线索、待办、参考法条、演示改写
+- [ ] 离线演示四组样例正常：`npm run demo:check` 4/4（或解压离线包后依次点四个样例）
 - [ ] 手机 4G/5G 打开同 URL，布局不溢出（可对照 `docs/screenshots/h5-mobile.png`）
 - [ ] 额度与错误文案可见（连续提交到 429 为止，确认提示不吓人）
 - [ ] 截图保存：首页、结果页、health JSON、check-deploy 输出
@@ -57,7 +58,7 @@ ode tools/check-deploy.mjs <url>` 全 PASS
 
 离线演示与规则报告可先发静态站：`node tools/check-deploy.mjs https://<用户名>.github.io/<仓库名>/ --static`。会检查落地页、`/demo/`、`/eval/`，并跳过 CSP 与接口。
 
-没有网络时用离线包：`npm run site:zip`，解压后双击 `index.html`；包内同样有演示、报告与 PDF。
+没有网络时用离线包：`npm run site:zip`，解压后双击 `index.html`；包内同样有演示、报告与 PDF。想直接看 C01 回放，打开 `demo/index.html?sample=0`，或跑 `npm run demo:check` 做四组冒烟。
 
 ## 5. 证据怎么留
 

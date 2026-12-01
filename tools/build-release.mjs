@@ -53,6 +53,14 @@ console.log(`out : ${outDir}`)
 runNode('tools/build-site.mjs')
 runNode('tools/zip-site.mjs')
 
+// 2.1 离线演示四组样例冒烟（需要本机 Chrome/Edge；可用 --skip-demo 跳过）
+let demoCheck = 'skipped'
+if (!args.includes('--skip-demo')) {
+  console.log('demo check: 四组样例（sample=0..3）')
+  execFileSync(process.execPath, [path.join(root, 'tools', 'check-demo.mjs')], { cwd: root, stdio: 'inherit' })
+  demoCheck = '4/4 pass'
+}
+
 // 3. 组装发布目录
 fs.mkdirSync(outDir, { recursive: true })
 const files = {
@@ -80,7 +88,7 @@ const readme = [
   '',
   '| 文件 | 用途 |',
   '| --- | --- |',
-  '| `言合-评审材料-静态站.zip` | 解压后双击 `index.html`：离线演示、规则评测报告、能力边界 PDF，不联网 |',
+  '| `言合-评审材料-静态站.zip` | 解压后双击 `index.html`：离线演示（含 C01 真实模型回放）、规则评测报告、能力边界 PDF，不联网 |',
   '| `yanhe-repo.bundle` | 完整 Git 历史；`git clone yanhe-repo.bundle yanhe` 即可拿到源码 |',
   '| `言合-能力边界与评测说明.pdf` | 两页说明：能做什么、不做什么、证据到哪一步 |',
   '| `言合-答辩-8页.pdf` | 8 页评审 deck：问题、方案、架构、数据、模型、证据、边界 |',
@@ -98,6 +106,7 @@ const readme = [
   'npm run law:check                 # 法条引用全部可解析',
   'npm run docs:check                # 链接/脚本/本机路径',
   'npm run docs:consistency          # 文档数字与测试规模一致',
+  'npm run demo:check                # 离线演示四组样例 4/4（需浏览器；CI 跳过）',
   'node eval/run-eval.mjs --validate # 50 例标注集校验',
   '```',
   '',
@@ -131,8 +140,9 @@ const meta = {
   branch,
   dirty: Boolean(dirty),
   builtAt,
+  demoCheck,
   files: entries.map((e) => ({ name: e.name, bytes: e.bytes, sha256: e.sha256 })),
-  checks: ['npm test', 'npm run law:check', 'npm run docs:check', 'npm run docs:consistency', 'node eval/run-eval.mjs --validate', 'npm run test:integration'],
+  checks: ['npm test', 'npm run law:check', 'npm run docs:check', 'npm run docs:consistency', 'node eval/run-eval.mjs --validate', 'npm run test:integration', 'npm run demo:check'],
 }
 fs.writeFileSync(files.meta, JSON.stringify(meta, null, 2) + '\n', 'utf8')
 
