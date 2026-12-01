@@ -62,4 +62,34 @@ store 的并发、回滚、幂等逻辑在真实事务数据库上成立；它�
 `mongodb-memory-server-core` 没有 postinstall，`npm ci` 不会下载二进制；只有运行
 `npm run test:integration` 时才惰性下载。
 
+## 从 Git bundle 冷启动复现（2026-12-01 实测）
+
+把仓库 bundle 克隆到空目录、不复制本机 `node_modules`，验证“评委/队友拿到仓库能独立跑起来”：
+
+```bash
+git clone docs/yanhe-repo.bundle yanhe-coldstart
+cd yanhe-coldstart
+npm ci --ignore-scripts --no-audit --no-fund
+npm test
+npm run law:check
+npm run docs:check
+npm run docs:consistency
+node eval/run-eval.mjs --validate
+npm run test:integration   # 需 MONGOMS_SYSTEM_BINARY 或首次下载 mongod
+```
+
+| 步骤 | 结果 |
+| --- | --- |
+| clone | HEAD `cd68bcf`，工作区干净 |
+| `npm ci` | 644 packages，17.1 s |
+| `npm test` | 444 passed / 30 files，1.19 s |
+| `law:check` | 全部 lawRef 已登记，未引用已改号条款 |
+| `docs:check` | 21 篇 ok |
+| `docs:consistency` | 16 篇 ok（444 单测 / 30 文件；10 集成 / 2 文件；50 例） |
+| `eval --validate` | 50 条通过（31 official / 12 constructed / 7 compliant） |
+| `test:integration` | 10 passed / 2 files，4.41 s（真实 mongod） |
+
+结论：仓库自包含，冷启动只依赖 npm registry 与本机 mongod（或首次下载）；没有“只在这台机器上通过”的隐式依赖。
+
+
 
