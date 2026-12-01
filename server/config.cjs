@@ -3,7 +3,7 @@ const path = require('node:path')
 
 const DEFAULT_MODEL = 'doubao-seed-2-1-lite-260915'
 
-function loadLocalEnv(env = process.env, file = path.join(__dirname, '.env.local')) {
+function loadLocalEnv(env = process.env, file = path.join(__dirname, '..', '.env.local')) {
   if (!fs.existsSync(file)) return env
   const merged = Object.assign({}, env)
   fs.readFileSync(file, 'utf8').split(/\r?\n/).forEach((line) => {

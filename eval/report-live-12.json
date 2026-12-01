@@ -1,0 +1,126 @@
+{
+  "recall": 0.8846153846153846,
+  "precision": 0.8846153846153846,
+  "caseDetection": 1,
+  "groupDetection": 1,
+  "cleanFpRate": 0,
+  "expectedTotal": 52,
+  "matchedTotal": 46,
+  "findingTotal": 52,
+  "correctTotal": 46,
+  "positiveCases": 12,
+  "positiveGroups": 12,
+  "detectedGroups": 12,
+  "cleanCases": 0,
+  "cleanFlagged": 0,
+  "rows": [
+    {
+      "id": "C01",
+      "error": "",
+      "detected": true,
+      "expected": 5,
+      "matched": 5,
+      "findings": 3,
+      "falsePositives": 0
+    },
+    {
+      "id": "C02",
+      "error": "",
+      "detected": true,
+      "expected": 5,
+      "matched": 5,
+      "findings": 8,
+      "falsePositives": 3
+    },
+    {
+      "id": "C03",
+      "error": "",
+      "detected": true,
+      "expected": 5,
+      "matched": 1,
+      "findings": 2,
+      "falsePositives": 1
+    },
+    {
+      "id": "C04",
+      "error": "",
+      "detected": true,
+      "expected": 4,
+      "matched": 4,
+      "findings": 5,
+      "falsePositives": 1
+    },
+    {
+      "id": "C05",
+      "error": "",
+      "detected": true,
+      "expected": 4,
+      "matched": 4,
+      "findings": 4,
+      "falsePositives": 0
+    },
+    {
+      "id": "C06",
+      "error": "",
+      "detected": true,
+      "expected": 4,
+      "matched": 4,
+      "findings": 5,
+      "falsePositives": 1
+    },
+    {
+      "id": "C07",
+      "error": "",
+      "detected": true,
+      "expected": 4,
+      "matched": 4,
+      "findings": 5,
+      "falsePositives": 1
+    },
+    {
+      "id": "C08",
+      "error": "",
+      "detected": true,
+      "expected": 4,
+      "matched": 4,
+      "findings": 5,
+      "falsePositives": 1
+    },
+    {
+      "id": "C09",
+      "error": "",
+      "detected": true,
+      "expected": 4,
+      "matched": 4,
+      "findings": 4,
+      "falsePositives": 0
+    },
+    {
+      "id": "C10",
+      "error": "",
+      "detected": true,
+      "expected": 4,
+      "matched": 4,
+      "findings": 4,
+      "falsePositives": 0
+    },
+    {
+      "id": "C11",
+      "error": "",
+      "detected": true,
+      "expected": 5,
+      "matched": 5,
+      "findings": 5,
+      "falsePositives": 0
+    },
+    {
+      "id": "C12",
+      "error": "",
+      "detected": true,
+      "expected": 4,
+      "matched": 2,
+      "findings": 2,
+      "falsePositives": 0
+    }
+  ]
+}
