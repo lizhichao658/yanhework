@@ -20,6 +20,7 @@ jobs:
       - run: npm test
       - run: npm run law:check
       - run: npm run docs:check
+      - run: npm run docs:consistency
       - run: node eval/run-eval.mjs --validate
       - run: node eval/run-eval.mjs --rules --out eval/report-rules.ci.md
 

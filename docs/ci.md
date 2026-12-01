@@ -9,11 +9,12 @@ npm ci --ignore-scripts
 npm test
 npm run law:check
 npm run docs:check
+npm run docs:consistency
 node eval/run-eval.mjs --validate
 node eval/run-eval.mjs --rules --out eval/report-rules.ci.md
 ```
 
-覆盖：444 项离线单测、26 条规则引用审计、19 篇文档链接、50 例评测集结构。全程不联网、不调模型、不产生费用。
+覆盖：444 项离线单测、26 条规则引用审计、21 篇文档链接、数字一致性检查、50 例评测集结构。全程不联网、不调模型、不产生费用。
 
 ## 手动任务：MongoDB 集成
 
@@ -56,5 +57,6 @@ Windows 下建议用 `npm.cmd`，避免 PowerShell 执行策略拦截 `npm.ps1`�
 | integration | mongod 下载日志 | 镜像不可达、版本变量拼错 |
 
 CI 通过不等于公网可用；公网验收用 `tools/check-deploy.mjs`，见 `docs/online-acceptance.md`。
+
 
 

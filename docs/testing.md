@@ -45,6 +45,15 @@ ticketId 或 `budget`），读出时剥离 `_id`，使返回值与内存适配�
 （11000）或 WriteConflict（112）冲突，适配器对这两类错误与 `TransientTransactionError`
 做有界重试，重跑回调后由 store 自己观察到赢家并返回业务错误。
 
+## 文档与数字一致性
+
+```bash
+npm.cmd run docs:check        # 21 篇文档的链接、脚本、本机绝对路径
+npm.cmd run docs:consistency  # 单测/集成/评测规模与文档数字是否一致
+```
+
+`docs:consistency` 会拦住过时的测试数与文件数、过期的评测规模、旧标题残留；它只查面向评审的文档，不查历史计划。
+
 ## 与生产的差异（如实说明）
 
 线上存储仍是微信云开发 CloudBase：`server/cloud-database.cjs` 用 `wx-server-sdk` 的
