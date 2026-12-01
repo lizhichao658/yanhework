@@ -48,7 +48,7 @@ ticketId 或 `budget`），读出时剥离 `_id`，使返回值与内存适配�
 ## 文档与数字一致性
 
 ```bash
-npm.cmd run docs:check        # 23 篇文档的链接、脚本、本机绝对路径
+npm.cmd run docs:check        # 24 篇文档的链接、脚本、本机绝对路径
 npm.cmd run docs:consistency  # 单测/集成/评测规模与文档数字是否一致
 ```
 
@@ -84,7 +84,7 @@ npm run test:integration   # 需 MONGOMS_SYSTEM_BINARY 或首次下载 mongod
 | `npm ci` | 644 packages，17.1 s |
 | `npm test` | 444 passed / 30 files，1.19 s |
 | `law:check` | 全部 lawRef 已登记，未引用已改号条款 |
-| `docs:check` | 23 篇 ok |
+| `docs:check` | 24 篇 ok |
 | `docs:consistency` | 16 篇 ok（444 单测 / 30 文件；10 集成 / 2 文件；50 例） |
 | `eval --validate` | 50 条通过（31 official / 12 constructed / 7 compliant） |
 | `test:integration` | 10 passed / 2 files，4.41 s（真实 mongod） |
@@ -116,8 +116,9 @@ npm run test:integration   # 需 MONGOMS_SYSTEM_BINARY 或首次下载 mongod
 | 离线演示 | `?sample=0..3` 四组场景/线索数/回放角标 | 4/4 PASS |
 | 静态站 | 首页、`/demo/`、`/eval/` | 三入口 PASS |
 | 法规 | 26 条规则 lawRef 可解析 | 全部 ok |
-| 文档 | 链接/命令/本机路径 | 23 篇 ok |
+| 文档 | 链接/命令/本机路径 | 24 篇 ok |
 | 数字 | 测试规模/用例数一致 | 16 篇 ok |
 | 评测集 | 50 条结构校验 | 通过 |
 
 无浏览器环境用 `npm run preflight -- --skip-browser`；CI 不跑浏览器部分，只跑单测/法规/文档/评测。
+

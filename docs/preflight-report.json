@@ -1,0 +1,40 @@
+{
+  "generatedAt": "2026-12-01T15:00:24.544Z",
+  "commit": "03db219",
+  "platform": "win32",
+  "node": "v24.21.0",
+  "browser": "Google Chrome 158.0.8127.37",
+  "ok": true,
+  "results": [
+    {
+      "label": "demo:check",
+      "ok": true,
+      "code": 0
+    },
+    {
+      "label": "静态站三入口",
+      "ok": true,
+      "code": 0
+    },
+    {
+      "label": "法规引用",
+      "ok": true,
+      "code": 0
+    },
+    {
+      "label": "文档链接与命令",
+      "ok": true,
+      "code": 0
+    },
+    {
+      "label": "文档数字一致性",
+      "ok": true,
+      "code": 0
+    },
+    {
+      "label": "评测集校验",
+      "ok": true,
+      "code": 0
+    }
+  ]
+}

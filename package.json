@@ -28,7 +28,8 @@
     "docs:consistency": "node tools/check-consistency.mjs",
     "release:build": "node tools/build-release.mjs",
     "demo:check": "node tools/check-demo.mjs",
-    "preflight": "node tools/preflight.mjs"
+    "preflight": "node tools/preflight.mjs",
+    "preflight:report": "node tools/preflight.mjs --report"
   },
   "dependencies": {
     "@dcloudio/uni-app": "3.0.0-5020620260917001",

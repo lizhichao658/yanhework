@@ -9,6 +9,22 @@ import path from 'node:path'
 const root = path.resolve(import.meta.dirname, '..')
 const args = process.argv.slice(2)
 const skipBrowser = args.includes('--skip-browser')
+const writeReport = args.includes('--report')
+const startedAt = new Date().toISOString()
+const commit = spawnSync('git', ['rev-parse', '--short', 'HEAD'], { cwd: root, encoding: 'utf8' }).stdout.trim()
+
+function chromeVersion() {
+  const candidates = [
+    process.env.CHROME_PATH,
+    'C:/Program Files/Google/Chrome/Application/chrome.exe',
+    'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',
+    '/usr/bin/google-chrome'
+  ].filter(Boolean)
+  const exe = candidates.find((p) => fs.existsSync(p))
+  if (!exe) return '未找到'
+  const res = spawnSync(exe, ['--version'], { encoding: 'utf8' })
+  return (res.stdout || '').trim() || '已找到（版本未知）'
+}
 
 const results = []
 function run(label, command, commandArgs) {
@@ -77,4 +93,47 @@ const failed = results.filter((r) => !r.ok)
 console.log('\n== 汇总 ==')
 for (const r of results) console.log(`${r.ok ? (r.skipped ? 'SKIP' : 'PASS') : 'FAIL'}  ${r.label}`)
 console.log(failed.length ? `\npreflight: ${failed.length} 项失败` : '\npreflight: 全部通过')
+
+if (writeReport) {
+  const rows = results.map((r) => `| ${r.label} | ${r.ok ? (r.skipped ? 'SKIP' : 'PASS') : 'FAIL'} |`).join('\n')
+  const localTime = new Date(startedAt).toLocaleString('zh-CN', { timeZone: 'Asia/Shanghai', hour12: false })
+  const md = [
+    '# 发布前自检报告',
+    '',
+    `- 生成时间：${localTime}（UTC+8）`,
+    `- 仓库：\`${commit || 'unknown'}\``,
+    `- 环境：${process.platform} / Node ${process.version}`,
+    `- 浏览器：${skipBrowser ? '已跳过（--skip-browser）' : chromeVersion()}`,
+    `- 结论：${failed.length ? `**${failed.length} 项失败**` : '**全部通过**'}`,
+    '',
+    '## 检查项',
+    '',
+    '| 检查 | 结果 |',
+    '| --- | --- |',
+    rows,
+    '',
+    '## 复现',
+    '',
+    '```bash',
+    'npm run preflight              # 含离线演示四组样例（需浏览器）',
+    'npm run preflight -- --skip-browser',
+    '```',
+    '',
+    '说明：离线演示与静态站检查不调用模型、不联网；静态站为临时本地 HTTP 服务，检查完即关闭。',
+    ''
+  ].join('\n')
+  const json = {
+    generatedAt: startedAt,
+    commit,
+    platform: process.platform,
+    node: process.version,
+    browser: skipBrowser ? 'skipped' : chromeVersion(),
+    ok: failed.length === 0,
+    results
+  }
+  fs.writeFileSync(path.join(root, 'docs', 'preflight-report.md'), md, 'utf8')
+  fs.writeFileSync(path.join(root, 'docs', 'preflight-report.json'), JSON.stringify(json, null, 2) + '\n', 'utf8')
+  console.log('report: docs/preflight-report.md / .json')
+}
+
 process.exit(failed.length ? 1 : 0)
