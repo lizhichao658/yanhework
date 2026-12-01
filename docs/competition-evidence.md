@@ -1,0 +1,40 @@
+# 参赛证据索引（言合）
+
+按常见评审维度整理“做了什么、证据在哪、怎么复现、还差什么”。所有命令在仓库根目录执行；Windows 用 `npm.cmd`。
+
+## 3 分钟评审路径
+
+1. 双击 `demo/打开离线演示.cmd`：不联网、不调模型，看完整结果形态；
+2. 有公网 URL 时打开 `https://<服务名>.onrender.com/#sample`：真实模型审核；
+3. 看 `docs/capability-boundary.md`（2 页 PDF）：能做什么、不做什么、证据到哪一步。
+
+## 五项能力
+
+| 能力 | 状态 | 主要证据 | 复现 |
+|---|---|---|---|
+| 1. 公网可体验入口 | 在线 H5 + 离线评审演示完成；公网 URL 待账号 | `web/`、`demo/`、`render.yaml`、`Dockerfile`、`docs/deploy-h5.md`、`docs/online-acceptance.md`、截图 5 张 | `node tools/check-deploy.mjs <url>` |
+| 2. 30–50 例评测 | 50 例标注集 + 校验器 + 规则层基线 + 按案去重；真实模型未跑 | `eval/cases.json`、`eval/README.md`、`eval/report-rules.md`、`docs/eval-gaps.md`、`tests/eval-cases.test.js` | `node eval/run-eval.mjs --validate`；`npm run eval:rules` |
+| 3. AIGC 标识与合规 | 显式角标 + 隐式元数据 + 合规说明 | `miniprogram/utils/review-workflow.js`、`report-content.js`、`docs/aigc-compliance.md`、4 条测试 | `npm test -- review-workflow report-content` |
+| 4. 多用户与云端案例 | 代码与测试完成；控制台集合/索引与双账号真机待办 | `server/cloud-cases.cjs`、`miniprogram/utils/case-sync.js`、`docs/cloud-cases.md`、7+4+3 条测试 | `npm run test:integration` |
+| 5. 法规 RAG | 登记、检索、注入、引用回验、降级完成；真实模型抽样待办 | `src/core/laws.json`、`server/law-registry.cjs`、`law-context.cjs`、`law-citations.cjs`、`docs/law-registry.md`、24 条法规测试 | `npm run law:check` |
+
+## 工程与可复现
+
+- 单测 444 / 30 文件；Mongo 集成 10 / 2 文件；`law:check` 26 条规则全 ok；`docs:check` 19 篇文档 ok。
+- 评测集校验：50 条 = 31 官方改编 + 12 团队构造 + 7 合规负例，119 finding + 1 manual。
+- 规则层基线：线索召回 15/118=12.7%、精确率 15/19=78.9%、案例检出 13/43=30.2%、按案去重 12/39=30.8%、合规负例误报 0/7。
+- 真实云端四模态：文字 51s/12 线索/22 待办/0.00805 元；图片 66s/10/18；音频 44s/1/8；视频 50s/2/14。
+- CI：`.github/workflows/ci.yml`；说明 `docs/ci.md`。
+- 部署自检：`tools/check-deploy.mjs`；清单 `docs/online-acceptance.md`。
+
+## 明确还没做的
+
+- 50 例真实模型评测（缺普通按量 ARK Key，预计 0.15 元）；
+- 公网 URL（缺仓库托管账号 + Render 账号）；
+- 云开发控制台建 `yanhe_cases` 集合与索引、双账号真机验收；
+- 法规 RAG 的真实模型引用抽样与误报复盘；
+- 旧参赛 zip 未重建（源码已领先于 2026-11-12 的包）。
+
+## 一句话
+
+机器负责发现和提示，人负责核实和确认，所有结论都能回到原文；现有证据足以证明“流程与工程可信”，还不足以宣称“准确率已达标”。
