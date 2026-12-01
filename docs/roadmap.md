@@ -1,16 +1,16 @@
 # 言合完善路线图（2026-12）
 
-目标：把「实训作品」提升为可参加其他竞赛、可对外演示、可复核的产品。开发分支以本仓库为准；交付副本 `01-完整源码` 暂不动，待五项稳定后统一同步。
+目标：把「实训作品」提升为可参加其他竞赛、可对外演示、可复核的产品。开发以本仓库为准；交付副本 `01-完整源码` 在里程碑同步（最近一次见 `docs/improvement-log.md`）。三项竞赛要求的逐条对照见 `docs/competition-matrix.md`。
 
 ## 状态总览
 
 | 工作流 | 状态 | 证据 | 还缺什么 |
 | --- | --- | --- | --- |
-| 1. AIGC 显式标识 | 显式 + 隐式元数据完成 | 角标、导出注记、`provider.aiMetadata`；`docs/aigc-compliance.md`；`npm test` 含 6 条标识用例 | 真机目视验收；同步到交付副本 |
+| 1. AIGC 显式标识 | 显式 + 隐式元数据完成 | 角标、导出注记、`provider.aiMetadata`；`docs/aigc-compliance.md`；`npm test` 含 6 条标识用例 | 真机目视验收 |
 | 2. 准确率与漏检率评测 | 50 例标注集 + 校验器 + 规则层基线 | `eval/cases.json`、`eval/run-eval.mjs`（`--validate/--rules/--estimate/--limit`）、`docs/eval-runbook.md` | ARK Key 跑真实模型；官方案例换决定书原文 |
 | 3. 公网可体验入口 | H5 页面、演示接口、部署文件、离线评审演示、Pages 评审站（演示+规则报告+PDF）完成 | `web/`、`demo/`、`render.yaml`、`Dockerfile`、`docs/deploy-h5.md`、`docs/git-and-deploy.md`、截图、4 条接口测试 | 仓库 + Render 账号 + ARK Key；上线后真实端到端 |
 | 4. 多用户与云端案例 | 云端案例库与同步完成（待控制台建集合/索引） | `server/cloud-cases.cjs`、`miniprogram/utils/case-sync.js`、`docs/cloud-cases.md`、13 条单测 + 3 条 Mongo 集成 | 真机双账号验收、控制台建集合与索引 |
-| 5. 规则库升级为法规 RAG | 检索、注入、引用回验与降级完成；待模型实测 | `src/core/laws.json`、`server/law-registry.cjs`、`server/law-context.cjs`、`server/law-citations.cjs`、24 条法规测试、H5/小程序「参考法条」区、离线演示 \| 真实模型输出抽样与误报复盘 |
+| 5. 规则库升级为法规 RAG | 检索、注入、引用回验与降级完成；待模型实测 | `src/core/laws.json`、`server/law-registry.cjs`、`server/law-context.cjs`、`server/law-citations.cjs`、24 条法规测试、H5/小程序「参考法条」区、离线演示 | 真实模型输出抽样与误报复盘 |
 
 ## 1. AIGC 显式标识
 
@@ -82,6 +82,7 @@ node eval/run-eval.mjs --rules --out eval/report-rules.md
 node eval/run-eval.mjs --replay "<C01 的 02-输出目录>" --only C01 --out eval/report-c01.md
 node tools/preview-demo.cjs 8013   # 打开 http://127.0.0.1:8013/#sample
 ```
+
 
 
 
