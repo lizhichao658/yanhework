@@ -106,3 +106,18 @@ npm run test:integration   # 需 MONGOMS_SYSTEM_BINARY 或首次下载 mongod
 - sample=3：地方农产品，0 条线索（合规样例）。
 
 该脚本依赖本机浏览器，不进 CI；发布前在 Windows 上跑一次即可。
+
+## 发布前 preflight（2026-12-01 实测）
+
+`npm run preflight` 一条命令串起发布前检查：
+
+| 检查 | 内容 | 结果 |
+| --- | --- | --- |
+| 离线演示 | `?sample=0..3` 四组场景/线索数/回放角标 | 4/4 PASS |
+| 静态站 | 首页、`/demo/`、`/eval/` | 三入口 PASS |
+| 法规 | 26 条规则 lawRef 可解析 | 全部 ok |
+| 文档 | 链接/命令/本机路径 | 23 篇 ok |
+| 数字 | 测试规模/用例数一致 | 16 篇 ok |
+| 评测集 | 50 条结构校验 | 通过 |
+
+无浏览器环境用 `npm run preflight -- --skip-browser`；CI 不跑浏览器部分，只跑单测/法规/文档/评测。

@@ -27,6 +27,7 @@
 - CI：`.github/workflows/ci.yml`；说明 `docs/ci.md`。
 - 部署自检：`tools/check-deploy.mjs`；清单 `docs/online-acceptance.md`。
 - 离线演示自检：`npm run demo:check` 打开四组样例（C01 回放 / 非遗 / 老字号 / 农产品），检查场景、线索数与回放角标，2026-12-01 实测 4/4 PASS；`release:build` 会自动执行（无浏览器加 `--skip-demo`）。
+- 发布前一条命令：`npm run preflight`（四组演示 + 静态站三入口 + 法规 + 文档 + 评测集；无浏览器加 `--skip-browser`）；2026-12-01 实测全部通过。
 
 ## 明确还没做的
 

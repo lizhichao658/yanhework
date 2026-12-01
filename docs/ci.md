@@ -16,6 +16,15 @@ node eval/run-eval.mjs --rules --out eval/report-rules.ci.md
 
 覆盖：444 项离线单测、26 条规则引用审计、23 篇文档链接、数字一致性检查、50 例评测集结构。全程不联网、不调模型、不产生费用。
 
+## 本地发布前：一条命令
+
+```bash
+npm run preflight                 # 需要本机 Chrome/Edge
+npm run preflight -- --skip-browser   # 无浏览器环境，跳过 UI 冒烟
+```
+
+依次检查：离线演示四组样例（`?sample=0..3`）、静态站三入口（首页 / `/demo/` / `/eval/`）、`law:check`、`docs:check`、`docs:consistency`、`eval --validate`。任一失败退出码为 1；CI 没有浏览器，所以只在本地发布前跑。
+
 ## 手动任务：MongoDB 集成
 
 在 Actions 页面点 **Run workflow** 才会执行，避免每次 PR 都下载约 100 MB 的 mongod：
