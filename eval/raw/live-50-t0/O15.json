@@ -1,0 +1,140 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "珍悦目儿童叶黄素，促进眼角膜修复，有效预防近视，去检查视力已经4.9了！适合过敏性鼻炎，过敏体质得到全面改善。",
+  "summary": "待审文本为珍悦目儿童叶黄素的宣传内容，涉及促进眼角膜修复、预防近视、改善过敏体质等功效表述，需核验产品属性及相关功效依据。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "普通食品/保健食品宣称医疗功效",
+      "reason": "叶黄素类产品通常属于普通食品或保健食品，不具备促进眼角膜修复、预防近视的医疗功效，该表述涉嫌超出产品许可范围进行医疗功效宣传。",
+      "riskLevel": "high",
+      "quote": "促进眼角膜修复，有效预防近视",
+      "locationHint": "文本前半部分",
+      "suggestion": "删除该医疗功效表述，仅可宣传经备案的保健功能或普通食品属性。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 9,
+        "end": 23,
+        "label": "原文第 10 位起"
+      }
+    },
+    {
+      "title": "以个人案例暗示产品功效",
+      "reason": "以个人检查视力达到4.9的案例，暗示产品具有改善视力的效果，属于利用消费者形象作功效证明，缺乏普遍适用性。",
+      "riskLevel": "medium",
+      "quote": "去检查视力已经4.9了！",
+      "locationHint": "文本中部",
+      "suggestion": "删除该个人案例表述，避免以个别案例暗示产品功效。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 24,
+        "end": 36,
+        "label": "原文第 25 位起"
+      }
+    },
+    {
+      "title": "宣称改善过敏体质的医疗功效",
+      "reason": "叶黄素产品不具备治疗过敏性鼻炎、改善过敏体质的医疗功效，该表述涉嫌超出产品许可范围进行医疗功效宣传。",
+      "riskLevel": "high",
+      "quote": "适合过敏性鼻炎，过敏体质得到全面改善。",
+      "locationHint": "文本后半部分",
+      "suggestion": "删除该医疗功效表述，不得宣称产品可改善过敏相关症状。",
+      "id": "AI-F3",
+      "location": {
+        "type": "textRange",
+        "start": 36,
+        "end": 55,
+        "label": "原文第 37 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "核验产品属性及功效备案",
+      "reason": "需确认珍悦目儿童叶黄素是普通食品、保健食品还是药品，以及其获批的保健功能范围，判断上述功效表述是否在许可范围内。",
+      "action": "要求商家提供产品资质证明、保健食品备案凭证或药品批准文件，核实产品可宣传的功效范围。",
+      "locationHint": "全文功效表述部分",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "AI-S-INVALID0",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "AI-S-INVALID1",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "AI-S-INVALID2",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "珍悦目儿童叶黄素。",
+  "platforms": {
+    "xhs": "珍悦目儿童叶黄素，如需了解产品详情可查看官方说明。",
+    "douyin": "珍悦目儿童叶黄素，产品相关信息请以官方备案内容为准。",
+    "wechat": "珍悦目儿童叶黄素，欢迎咨询了解产品详情。"
+  },
+  "usage": {
+    "promptTokens": 1299,
+    "completionTokens": 707,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.457594,
+    "remainingCny": 29.542406,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

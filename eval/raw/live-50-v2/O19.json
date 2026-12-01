@@ -1,0 +1,89 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "近视散光叶黄素护眼贴，散光+近视，一贴恢复视力。",
+  "summary": "待审文本为近视散光叶黄素护眼贴的宣传语，原文无提供该产品可恢复视力的相关有效证明，未匹配具体规则条目。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "宣传医疗功效无有效依据",
+      "reason": "原文声称该护眼贴可针对散光、近视，一贴即可恢复视力，属于明确的医疗功效承诺，现有材料未提供该产品具备对应医疗功效的有效证明，该表述夸大产品作用，可能对消费者产生误导。",
+      "riskLevel": "high",
+      "quote": "散光+近视，一贴恢复视力。",
+      "locationHint": "待审文本末尾",
+      "suggestion": "建议删除该无依据的功效承诺表述，补充相关功效证明材料后再根据合规要求调整宣传内容。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 11,
+        "end": 24,
+        "label": "原文第 12 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "护眼贴恢复视力功效需提供证明材料",
+      "reason": "待审文本称护眼贴可针对散光、近视一贴恢复视力，该医疗功效主张无对应有效证明支撑。",
+      "action": "请提供该护眼贴的医疗器械注册资质、针对近视散光的功效检测报告及相关审批文件，核验宣传内容是否符合医疗用品广告规范。",
+      "locationHint": "待审文本整句",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "RIGHTS_OR_IDENTITY",
+      "title": "产品资质需核验",
+      "reason": "待审文本未提供该护眼贴的生产资质、正规审批文号，无法确认产品本身的合规性。",
+      "action": "请提供产品的生产许可证、正规注册备案信息，确认产品为合规上市商品后再评估宣传内容。",
+      "locationHint": "待审文本整句",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "叶黄素护眼贴。",
+  "platforms": {
+    "xhs": "叶黄素护眼贴，欢迎了解。",
+    "douyin": "叶黄素护眼贴，日常眼部护理使用。",
+    "wechat": "叶黄素护眼贴，如有需求可咨询了解。"
+  },
+  "usage": {
+    "promptTokens": 1280,
+    "completionTokens": 457,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.320127,
+    "remainingCny": 29.679873,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

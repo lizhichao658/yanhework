@@ -1,0 +1,131 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "One day apple即刻种植传承人，台湾中国医药学院学士，亲自坐诊。",
+  "summary": "文案宣传某机构或医生为即刻种植传承人、拥有台湾中国医药学院学士学历并亲自坐诊，相关身份与资质均无证据支撑，存在资质宣传事实不清的风险。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "即刻种植传承人身份无依据",
+      "reason": "原文宣称相关方为即刻种植传承人，未提供任何传承资质、师承关系证明材料，属于无法证实的身份宣传。",
+      "riskLevel": "high",
+      "quote": "One day apple即刻种植传承人",
+      "locationHint": "文案开头",
+      "suggestion": "需提供官方认可的传承人资质证明或相关师承文件，否则不应在宣传中使用该身份表述。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 0,
+        "end": 20,
+        "label": "原文第 1 位起"
+      }
+    },
+    {
+      "title": "台湾中国医药学院学士学历无核验材料",
+      "reason": "原文宣称相关方拥有台湾中国医药学院学士学位，未提供学历证书、学位证明等核验材料，无法确认学历真实性。",
+      "riskLevel": "medium",
+      "quote": "台湾中国医药学院学士",
+      "locationHint": "文案中部",
+      "suggestion": "需提供学历学位证书或可核验的学历证明，否则不应在宣传中披露该学历信息。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 21,
+        "end": 31,
+        "label": "原文第 22 位起"
+      }
+    },
+    {
+      "title": "亲自坐诊表述需确认实际安排",
+      "reason": "原文称相关方亲自坐诊，需确认该人员是否确实在该机构提供坐诊服务，避免与实际情况不符。",
+      "riskLevel": "low",
+      "quote": "亲自坐诊",
+      "locationHint": "文案结尾",
+      "suggestion": "需确认人员坐诊安排属实后方可保留该表述，否则不应使用。",
+      "id": "AI-F3",
+      "location": {
+        "type": "textRange",
+        "start": 32,
+        "end": 36,
+        "label": "原文第 33 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "即刻种植传承人资质待核验",
+      "reason": "当前无材料证明相关方为经官方认可的即刻种植传承人，无法确认该身份真实性。",
+      "action": "要求商家提供官方传承人资质认定文件、师承关系证明等材料。",
+      "locationHint": "文案开头",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "台湾中国医药学院学士学位待核验",
+      "reason": "当前无材料证明相关方拥有台湾中国医药学院学士学位，无法确认学历真实性。",
+      "action": "要求商家提供学历学位证书或可公开核验的学历证明材料。",
+      "locationHint": "文案中部",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "亲自坐诊安排待核验",
+      "reason": "当前无材料证明相关方确实在该机构提供坐诊服务，无法确认该表述与实际情况一致。",
+      "action": "要求商家提供坐诊排班表或相关服务安排证明材料。",
+      "locationHint": "文案结尾",
+      "id": "AI-M3",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "One day apple相关服务信息详见门店公示。",
+  "platforms": {
+    "xhs": "One day apple服务详情可到店咨询，相关人员资质与坐诊安排以门店公示为准。",
+    "douyin": "One day apple即刻种植相关问题，可到店咨询了解。",
+    "wechat": "One day apple即刻种植服务详情，可留言或到店咨询。"
+  },
+  "usage": {
+    "promptTokens": 1282,
+    "completionTokens": 701,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.300871,
+    "remainingCny": 29.699129,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

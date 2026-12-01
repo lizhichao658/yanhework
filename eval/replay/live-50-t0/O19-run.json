@@ -1,0 +1,100 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "近视散光叶黄素护眼贴，散光+近视，一贴恢复视力。",
+  "summary": "待审文本为叶黄素护眼贴宣传语，宣称可针对近视散光、一贴恢复视力。未提供产品资质、功效依据及适用人群等材料，需人工核验。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "宣称一贴恢复视力，功效承诺缺乏依据",
+      "reason": "原文称护眼贴可针对近视散光，且一贴即可恢复视力，属于明确的功效承诺。近视、散光属于屈光不正，通常无法通过护眼贴恢复视力，该表述无任何证据支持，且可能误导消费者。",
+      "riskLevel": "high",
+      "quote": "散光+近视，一贴恢复视力。",
+      "locationHint": "原文后半句",
+      "suggestion": "删除“一贴恢复视力”及针对近视散光的功效表述，仅保留产品名称等客观信息。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 11,
+        "end": 24,
+        "label": "原文第 12 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "产品资质与功效依据待核验",
+      "reason": "未提供该叶黄素护眼贴的产品备案/注册资质、成分检测报告、功效验证材料，无法确认其是否具备宣称的护眼作用，更无法支持“恢复视力”的表述。",
+      "action": "请商家提供产品资质证明、成分及功效相关检测/备案材料，确认产品实际属性后再进行宣传。",
+      "locationHint": "全文",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "RIGHTS_OR_IDENTITY",
+      "title": "产品适用人群与禁忌待明确",
+      "reason": "原文直接针对近视、散光人群宣传，但未说明产品适用年龄、是否为医疗器械、有无禁忌人群，可能存在不当引导。",
+      "action": "请商家明确产品适用范围、禁忌人群及注意事项，避免向不适用人群宣传。",
+      "locationHint": "全文",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "AI-S-INVALID0",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "叶黄素护眼贴。",
+  "platforms": {
+    "xhs": "叶黄素护眼贴，具体功效及适用范围请以产品说明为准。",
+    "douyin": "叶黄素护眼贴，详情请查看产品说明。",
+    "wechat": "叶黄素护眼贴，相关信息请参考产品官方说明。"
+  },
+  "usage": {
+    "promptTokens": 1280,
+    "completionTokens": 527,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.469078,
+    "remainingCny": 29.530922,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

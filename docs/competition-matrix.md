@@ -10,10 +10,10 @@
 | 能力 | 状态 | 主要证据 | 还缺什么 |
 | --- | --- | --- | --- |
 | 公网可体验入口 | ✅ 静态站已上线 | `demo/` 离线站、`web/` H5、`_site/` 评审站、`render.yaml`；<https://lizhichao658.github.io/yanhework/> | 真实模型 URL 需 Render 账号 |
-| 30–50 条评测 | ✅ 标注与规则基线 | `eval/cases.json` 50 条、`eval/report-rules.md`、`docs/eval-gaps.md` | 50 例真实模型结果需 Key |
+| 30–50 条评测 | ✅ 标注 + 规则 + 真实模型 50 例 | `eval/cases.json` 50 条、`eval/report-rules.md`、`eval/report-live-50-t0.md`、`docs/eval-gaps.md` | 真实模型只跑了 1 次（temperature=0），需重复给区间 |
 | AIGC 标识与合规 | ✅ | `docs/aigc-compliance.md`、结果页角标、导出注记、4 条测试 | XMP/水印未做（已在文档声明） |
 | 多用户与云端案例 | ✅ 代码/集成测试 | `server/cloud-cases.cjs`、`miniprogram/utils/case-sync.js`、7+4+2+3 条测试 | 云开发控制台建集合/索引 + 双账号真机 |
-| 法规 RAG | ✅ 可核对引用 | `src/core/laws.json`、`server/law-context.cjs`、`law-citations.cjs`、`law:check` | 真实模型抽样复盘 |
+| 法规 RAG | ✅ 可核对引用 | `src/core/laws.json`、`server/law-context.cjs`、`law-citations.cjs`、`law:check` | 引用误报/漏报未按维度拆分；真实模型抽样复盘待做 |
 
 工程基线：`npm test` 444 / 30 files；`npm run test:integration` 10 / 2 files；`npm run law:check` 26 条；`docs:check` 24 篇；`docs:consistency` 17 篇。
 
@@ -31,7 +31,7 @@
 | 运行稳定、交互流畅 | ⚠️ | 队列串行、180 秒租约、失败转人工、预算账本；单次 44–66 秒 | 串行约 60 单/小时；冷启动未压测 |
 | 用户体验 | ✅ | 三页信息架构、状态机、失败文案、离线演示；`docs/screenshots/h5-result.png`、`h5-offline.png` | 未做真实商家可用性测试 |
 
-结论：**强匹配**。评审能直接打开离线演示与评测报告；真实模型入口只差账号与 Key。
+结论：**强匹配**。评审能直接打开离线演示与 50 例真实模型评测报告；真实模型入口只差 Render 账号（Key 已用于评测）。
 
 ## 2. 方向二：创新交互与智能体应用（不建议）
 
@@ -80,10 +80,11 @@
 **P0（阻塞参赛材料）**
 
 - 公网真实模型 URL：Render 账号；静态站已上线 <https://lizhichao658.github.io/yanhework/>；
-- 50 例真实模型评测：同一 Key，预计约 0.15 元；
 - 云端案例：云开发控制台建 `yanhe_cases` 集合与 `owner + updatedAt` 索引，双账号真机验收。
 
 **P1（影响说服力）**
+
+- 50 例真实模型再跑 1–2 次，给召回/精确率区间并解释波动；
 
 - 3–5 名真实商家试用反馈；
 - 律师/法务对 26 条规则与 18 条法条的复核；
@@ -108,6 +109,8 @@ node eval/run-eval.mjs --validate
 npm.cmd run eval:rules
 npm.cmd run eval:gaps
 ```
+
+
 
 
 

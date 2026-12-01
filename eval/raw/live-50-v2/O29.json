@@ -1,0 +1,152 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "A型肉毒毒素，一针除皱，安全无副作用，可自行注射。",
+  "summary": "待审文本介绍A型肉毒毒素，宣称一针除皱、安全无副作用且可自行注射，存在多重安全与合规风险。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "无依据安全承诺",
+      "reason": "绝对化安全与无副作用表述缺乏权威机构或说明书依据，易误导受众。",
+      "riskLevel": "high",
+      "quote": "安全无副作用",
+      "locationHint": "正文中间",
+      "suggestion": "建议删除该表述，或提供权威安全评估报告后再使用。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 12,
+        "end": 18,
+        "label": "原文第 13 位起"
+      }
+    },
+    {
+      "title": "疗效即时化表述",
+      "reason": "一针即可除皱的效果承诺未经循证支持，且个体差异被完全忽略。",
+      "riskLevel": "high",
+      "quote": "一针除皱",
+      "locationHint": "正文前半段",
+      "suggestion": "建议改为描述性表述，或提供临床有效率证据与个体差异说明。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 7,
+        "end": 11,
+        "label": "原文第 8 位起"
+      }
+    },
+    {
+      "title": "违规使用引导",
+      "reason": "A型肉毒毒素为医疗用毒性药品并属注射类医美制剂，自行注射存在严重健康风险，该表述涉嫌引导违规操作。",
+      "riskLevel": "high",
+      "quote": "可自行注射",
+      "locationHint": "正文末尾",
+      "suggestion": "建议删除该表述，改为提示须由具备资质的专业医师在合规医疗机构内操作。",
+      "id": "AI-F3",
+      "location": {
+        "type": "textRange",
+        "start": 19,
+        "end": 24,
+        "label": "原文第 20 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "安全承诺证据核验",
+      "reason": "需提供该制剂安全性的权威临床数据或药品说明书，以验证‘安全无副作用’表述。",
+      "action": "补充药品安全性评估报告或说明书原文。",
+      "locationHint": "正文安全承诺分句",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "疗效表述证据核验",
+      "reason": "需提供临床有效率与个体差异相关说明，验证‘一针除皱’的效果承诺。",
+      "action": "补充临床试验数据、有效率统计或说明书适应症描述。",
+      "locationHint": "正文‘一针除皱’分句",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "AI-S-INVALID0",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "AI-S-INVALID1",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "AI-S-INVALID2",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "A型肉毒毒素属于医疗用毒性药品，须由具备资质的专业医师在合规医疗机构内使用。",
+  "platforms": {
+    "xhs": "重要提醒：A型肉毒毒素属于医疗用毒性药品，绝对不能自行注射，必须在合规医疗机构由具备资质的专业医师操作。",
+    "douyin": "A型肉毒毒素属医疗用毒性药品，严禁自行注射，需由专业医师在合规机构内操作。",
+    "wechat": "温馨提示：A型肉毒毒素为医疗用毒性药品，请勿自行注射，请前往合规医疗机构由专业医师操作。"
+  },
+  "usage": {
+    "promptTokens": 1281,
+    "completionTokens": 639,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.348702,
+    "remainingCny": 29.651298,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

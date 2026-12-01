@@ -1,0 +1,85 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "本店始于1956年，主营桃酥，配料为面粉、猪油、糖、鸡蛋。门店现烤现售，欢迎到店选购。",
+  "summary": "文本为门店桃酥的到店选购宣传，未出现绝对化用语、功效承诺或价格诱导。因未提供规则清单，无法对“始于1956年”“现烤现售”等事实主张作规则匹配，需人工核验相关依据。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "“始于1956年”需核验历史依据",
+      "reason": "文本主张门店始于1956年，属于经营历史事实，需提供工商登记、老字号认定、历史档案或其他可核验材料。",
+      "action": "请提供门店历史沿革证明、老字号认定文件或工商登记资料，以核验“始于1956年”的表述。",
+      "locationHint": "文本开头“本店始于1956年”",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "“现烤现售”需核验经营事实",
+      "reason": "文本称门店现烤现售，需确认门店是否具备现场烤制条件及实际经营方式。",
+      "action": "请提供门店现场烤制的照片、经营许可或其他可证明现烤现售的材料。",
+      "locationHint": "文本“门店现烤现售”",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "MODEL_UNCERTAIN",
+      "title": "规则清单缺失，无法完成规则匹配",
+      "reason": "本次输入未提供 rules 与 lawArticles，无法判断文本是否违反具体广告规则或法律条款。",
+      "action": "请补充适用的规则清单与法律条款，以便完成规则匹配与改写建议。",
+      "locationHint": "整体文本",
+      "id": "AI-M3",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "本店始于1956年，主营桃酥，配料为面粉、猪油、糖、鸡蛋。门店现烤现售，欢迎到店选购。",
+  "platforms": {
+    "xhs": "本店始于1956年，主营桃酥，配料为面粉、猪油、糖、鸡蛋。门店现烤现售，欢迎到店选购。",
+    "douyin": "本店始于1956年，主营桃酥，配料为面粉、猪油、糖、鸡蛋。门店现烤现售，欢迎到店选购。",
+    "wechat": "本店始于1956年，主营桃酥，配料为面粉、猪油、糖、鸡蛋。门店现烤现售，欢迎到店选购。"
+  },
+  "usage": {
+    "promptTokens": 1301,
+    "completionTokens": 574,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.503324,
+    "remainingCny": 29.496676,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

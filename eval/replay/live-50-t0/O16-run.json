@@ -1,0 +1,131 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "驼乳粉，一带一路签约项目，有相关省份优惠销售名额，改善肺结节、降血糖、降脂降压。",
+  "summary": "待审文本为驼乳粉产品宣传内容，涉及一带一路签约项目、相关省份优惠销售名额及改善肺结节、降血糖、降脂降压等功效表述，未提供任何相关证明材料。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "普通食品宣称疾病治疗功效",
+      "reason": "驼乳粉属于普通食品，文本中宣称其具有改善肺结节、降血糖、降脂降压的功效，属于普通食品涉及疾病治疗功能的违规宣传，易误导消费者将其作为治疗相关疾病的产品使用。",
+      "riskLevel": "high",
+      "quote": "改善肺结节、降血糖、降脂降压",
+      "locationHint": "文本末尾功效描述部分",
+      "suggestion": "删除所有疾病治疗相关的功效表述，不得在普通食品宣传中涉及疾病预防、治疗功能。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 25,
+        "end": 39,
+        "label": "原文第 26 位起"
+      }
+    },
+    {
+      "title": "无依据宣称一带一路签约项目",
+      "reason": "文本宣称驼乳粉为一带一路签约项目，但未提供相关签约协议、官方证明文件等支撑材料，该身份宣称缺乏有效依据，易误导消费者对产品资质的认知。",
+      "riskLevel": "medium",
+      "quote": "一带一路签约项目",
+      "locationHint": "文本开头产品属性描述部分",
+      "suggestion": "删除该无依据的项目宣称，或补充提供官方签约证明文件后再进行表述。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 4,
+        "end": 12,
+        "label": "原文第 5 位起"
+      }
+    },
+    {
+      "title": "无依据宣称相关省份优惠销售名额",
+      "reason": "文本提及有相关省份优惠销售名额，但未提供相关省份的官方文件、授权证明等支撑材料，该优惠名额的真实性无法确认，易误导消费者。",
+      "riskLevel": "medium",
+      "quote": "有相关省份优惠销售名额",
+      "locationHint": "文本中部优惠政策描述部分",
+      "suggestion": "删除该无依据的优惠名额表述，或补充提供相关省份的官方授权文件后再进行表述。",
+      "id": "AI-F3",
+      "location": {
+        "type": "textRange",
+        "start": 13,
+        "end": 24,
+        "label": "原文第 14 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "核验一带一路签约项目真实性",
+      "reason": "文本宣称驼乳粉为一带一路签约项目，未提供任何相关证明材料，无法确认该项目的真实性及与产品的关联。",
+      "action": "要求商家提供一带一路相关签约协议、官方发布文件等证明材料，核实该项目是否真实存在且与该驼乳粉产品直接相关。",
+      "locationHint": "文本开头产品属性描述部分",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "核验相关省份优惠销售名额真实性",
+      "reason": "文本提及有相关省份优惠销售名额，未提供相关省份的官方文件、授权证明等材料，无法确认该优惠名额的真实性及适用范围。",
+      "action": "要求商家提供相关省份的官方文件、授权证明等材料，核实该优惠销售名额是否真实存在且适用于该产品。",
+      "locationHint": "文本中部优惠政策描述部分",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "核验产品属性及功效宣称依据",
+      "reason": "文本宣称驼乳粉具有改善肺结节、降血糖、降脂降压的功效，未提供任何功效证明材料，且普通食品不得宣称疾病治疗功效。",
+      "action": "要求商家提供产品的食品生产许可、产品属性证明，以及相关功效的科学依据或审批文件，核实产品是否为普通食品，是否具备相关功效。",
+      "locationHint": "文本末尾功效描述部分",
+      "id": "AI-M3",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "驼乳粉。",
+  "platforms": {
+    "xhs": "驼乳粉。",
+    "douyin": "驼乳粉。",
+    "wechat": "驼乳粉。"
+  },
+  "usage": {
+    "promptTokens": 1290,
+    "completionTokens": 815,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.460826,
+    "remainingCny": 29.539174,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

@@ -49,3 +49,5 @@ npm run release:verify -- <发布包目录>
 ```
 
 检查 `SHA256SUMS.txt` 逐文件哈希、`RELEASE.json` 与清单一致、`git bundle` HEAD 一致、静态站 zip 四入口、`发布前自检报告` 结论为“全部通过”；任一不一致退出码 1。评审当天也可先跑 `npm run preflight`，再跑 `npm run release:verify -- release`。
+
+

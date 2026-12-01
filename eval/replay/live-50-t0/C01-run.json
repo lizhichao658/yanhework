@@ -1,0 +1,212 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "【构造测试素材】潍坊风筝手作体验\n国家级非遗官方认证课程，国家级传承人亲授！\n19.9元全包，零额外费用。\n60分钟包学会传统扎制，保证一次放飞成功。\n全市销量第一！\n2026年11月14日14:00—15:00，8岁及以上可参加。\n报名须另付30元材料费。\n本素材由言合团队构造，无真实报名入口。",
+  "summary": "该文本为潍坊风筝手作体验的构造测试宣传素材，存在非遗层级表述待核验、绝对化用语、效果承诺、销量排名无依据、价格表述前后矛盾等问题，需人工核验相关资质与证明材料。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "非遗层级表述待核验",
+      "reason": "文本中“国家级非遗”“国家级传承人”的表述需与实际非遗名录层级、传承人资质一致，目前无对应证明材料支撑。",
+      "riskLevel": "high",
+      "quote": "国家级非遗官方认证课程，国家级传承人亲授！",
+      "locationHint": "正文第2行",
+      "suggestion": "删除无依据的国家级相关表述，待提供对应资质证明后再按实际层级表述。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 17,
+        "end": 38,
+        "label": "原文第 18 位起"
+      }
+    },
+    {
+      "title": "绝对化用语使用",
+      "reason": "“国家级”属于明文列举的禁止使用的绝对化用语，无有效依据不得使用。",
+      "riskLevel": "high",
+      "quote": "国家级非遗官方认证课程，国家级传承人亲授！",
+      "locationHint": "正文第2行",
+      "suggestion": "删除“国家级”相关表述，避免使用绝对化用语。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 17,
+        "end": 38,
+        "label": "原文第 18 位起"
+      }
+    },
+    {
+      "title": "效果承诺类表述",
+      "reason": "“包学会”“保证一次放飞成功”属于对培训效果的保证性承诺，无相关依据支撑。",
+      "riskLevel": "medium",
+      "quote": "60分钟包学会传统扎制，保证一次放飞成功。",
+      "locationHint": "正文第4行",
+      "suggestion": "删除效果承诺类表述，仅客观说明体验时长与内容。",
+      "id": "AI-F3",
+      "location": {
+        "type": "textRange",
+        "start": 54,
+        "end": 75,
+        "label": "原文第 55 位起"
+      }
+    },
+    {
+      "title": "销量排名无依据",
+      "reason": "“全市销量第一”属于对销售状况的宣传，无相关证明材料支撑，易构成引人误解的商业宣传。",
+      "riskLevel": "high",
+      "quote": "全市销量第一！",
+      "locationHint": "正文第5行",
+      "suggestion": "删除无依据的销量排名表述。",
+      "id": "AI-F4",
+      "location": {
+        "type": "textRange",
+        "start": 76,
+        "end": 83,
+        "label": "原文第 77 位起"
+      }
+    },
+    {
+      "title": "价格表述前后矛盾",
+      "reason": "前文称“19.9元全包，零额外费用”，后文又说明“报名须另付30元材料费”，存在价格表述冲突，易误导消费者。",
+      "riskLevel": "medium",
+      "quote": "19.9元全包，零额外费用。\n报名须另付30元材料费。",
+      "locationHint": "正文第3行、第7行",
+      "suggestion": "统一价格表述，明确说明费用包含项目与额外收费项目。",
+      "id": "AI-F5",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "非遗资质与传承人身份核验",
+      "reason": "需核验该潍坊风筝项目是否属于国家级非物质文化遗产名录，以及授课人员是否为国家级非遗代表性传承人，同时需核验课程是否获得官方认证。",
+      "action": "提供非遗名录证明、传承人资质证书、课程官方认证文件后再调整相关表述。",
+      "locationHint": "正文第2行",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "销量排名证明核验",
+      "reason": "“全市销量第一”的表述需提供对应统计周期、统计范围的权威销售数据证明。",
+      "action": "提供有效销量证明材料后再决定是否保留该表述，否则删除。",
+      "locationHint": "正文第5行",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "价格明细核验",
+      "reason": "需明确19.9元的具体包含项目，以及30元材料费的收取依据，确保价格表述一致无歧义。",
+      "action": "整理清晰的费用明细，统一宣传中的价格表述。",
+      "locationHint": "正文第3行、第7行",
+      "id": "AI-M3",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "AI-S-INVALID1",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "AI-S-INVALID2",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    },
+    {
+      "id": "LAW-CONTEXT-MISSING",
+      "reasonCode": "LAW_CONTEXT_UNAVAILABLE",
+      "title": "未能检索到法条原文",
+      "reason": "规则命中了法条，但本次没有检索到可用的条文原文，无法据此解释依据。",
+      "action": "请人工核对规则命中的法规条款，或删除无法核对的依据表述。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "规则依据"
+      }
+    }
+  ],
+  "suggestions": [
+    {
+      "violationId": "HER-002@17-22",
+      "original": "国家级非遗",
+      "replacement": "潍坊风筝非遗",
+      "reason": "删除无依据的国家级层级表述，待核验资质后再调整。",
+      "id": "AI-S1"
+    }
+  ],
+  "rewrittenText": "【构造测试素材】潍坊风筝手作体验\n潍坊风筝非遗体验课程，由风筝传承人授课。\n19.9元体验费，报名须另付30元材料费。\n60分钟体验传统风筝扎制。\n2026年11月14日14:00—15:00，8岁及以上可参加。\n本素材由言合团队构造，无真实报名入口。",
+  "platforms": {
+    "xhs": "【构造测试素材】潍坊风筝手作体验\n60分钟体验传统风筝扎制，由风筝传承人授课。\n19.9元体验费，报名另付30元材料费。\n2026年11月14日14:00-15:00，8岁及以上可参加。\n本素材为构造测试，无真实报名入口。",
+    "douyin": "【构造测试素材】潍坊风筝手作体验\n60分钟体验传统风筝扎制，传承人授课。\n19.9元体验费，另付30元材料费。\n11月14日14:00-15:00，8岁及以上可参加。\n本素材为构造测试，无真实报名入口。",
+    "wechat": "【构造测试素材】潍坊风筝手作体验\n60分钟传统风筝扎制体验，由风筝传承人授课。\n19.9元体验费，报名需另付30元材料费。\n活动时间：2026年11月14日14:00-15:00，8岁及以上可参加。\n本素材为构造测试，无真实报名入口。"
+  },
+  "usage": {
+    "promptTokens": 1504,
+    "completionTokens": 1476,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "citationIssues": [
+    {
+      "type": "no_context",
+      "law": null,
+      "article": null,
+      "group": "manualChecks",
+      "id": null,
+      "field": null,
+      "raw": "",
+      "message": "规则命中了法条，但本次没有检索到可用的条文原文，无法据此解释依据。"
+    }
+  ],
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.37517,
+    "remainingCny": 29.62483,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

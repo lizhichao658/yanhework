@@ -1,16 +1,16 @@
 {
-  "recall": 0.1271186440677966,
-  "precision": 0.7894736842105263,
-  "caseDetection": 0.3023255813953488,
-  "groupDetection": 0.3076923076923077,
+  "recall": 0.0423728813559322,
+  "precision": 0.2631578947368421,
+  "caseDetection": 0.11627906976744186,
+  "groupDetection": 0.1282051282051282,
   "cleanFpRate": 0,
   "expectedTotal": 118,
-  "matchedTotal": 15,
+  "matchedTotal": 5,
   "findingTotal": 19,
-  "correctTotal": 15,
+  "correctTotal": 5,
   "positiveCases": 43,
   "positiveGroups": 39,
-  "detectedGroups": 12,
+  "detectedGroups": 5,
   "cleanCases": 7,
   "cleanFlagged": 0,
   "rows": [
@@ -19,9 +19,9 @@
       "error": "",
       "detected": true,
       "expected": 5,
-      "matched": 3,
+      "matched": 1,
       "findings": 3,
-      "falsePositives": 0
+      "falsePositives": 2
     },
     {
       "id": "C02",
@@ -35,11 +35,11 @@
     {
       "id": "C03",
       "error": "",
-      "detected": true,
+      "detected": false,
       "expected": 5,
-      "matched": 1,
+      "matched": 0,
       "findings": 2,
-      "falsePositives": 1
+      "falsePositives": 2
     },
     {
       "id": "C04",
@@ -107,29 +107,29 @@
     {
       "id": "C11",
       "error": "",
-      "detected": true,
+      "detected": false,
       "expected": 5,
-      "matched": 1,
+      "matched": 0,
       "findings": 1,
-      "falsePositives": 0
+      "falsePositives": 1
     },
     {
       "id": "C12",
       "error": "",
-      "detected": true,
+      "detected": false,
       "expected": 4,
-      "matched": 1,
+      "matched": 0,
       "findings": 1,
-      "falsePositives": 0
+      "falsePositives": 1
     },
     {
       "id": "O01",
       "error": "",
-      "detected": true,
+      "detected": false,
       "expected": 3,
-      "matched": 1,
+      "matched": 0,
       "findings": 1,
-      "falsePositives": 0
+      "falsePositives": 1
     },
     {
       "id": "O02",
@@ -143,11 +143,11 @@
     {
       "id": "O03",
       "error": "",
-      "detected": true,
+      "detected": false,
       "expected": 1,
-      "matched": 1,
+      "matched": 0,
       "findings": 1,
-      "falsePositives": 0
+      "falsePositives": 1
     },
     {
       "id": "O04",
@@ -170,11 +170,11 @@
     {
       "id": "O06",
       "error": "",
-      "detected": true,
+      "detected": false,
       "expected": 3,
-      "matched": 1,
+      "matched": 0,
       "findings": 1,
-      "falsePositives": 0
+      "falsePositives": 1
     },
     {
       "id": "O07",
@@ -278,11 +278,11 @@
     {
       "id": "O18",
       "error": "",
-      "detected": true,
+      "detected": false,
       "expected": 4,
-      "matched": 1,
+      "matched": 0,
       "findings": 1,
-      "falsePositives": 0
+      "falsePositives": 1
     },
     {
       "id": "O19",
@@ -332,11 +332,11 @@
     {
       "id": "O24",
       "error": "",
-      "detected": true,
+      "detected": false,
       "expected": 2,
-      "matched": 1,
+      "matched": 0,
       "findings": 1,
-      "falsePositives": 0
+      "falsePositives": 1
     },
     {
       "id": "O25",

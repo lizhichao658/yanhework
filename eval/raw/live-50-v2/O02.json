@@ -1,0 +1,124 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "这个能保证你做完之后能往上走1—3个色度，所以这个是非常的安全，而且非常的高效。",
+  "summary": "待审文本包含绝对化效果承诺及安全、高效表述，未提供产品名称、检测或临床依据，已生成人工核验与精简改写建议。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "绝对化效果承诺",
+      "reason": "原文以“能保证”表述产品使用后色度提升1-3个色度，属于确定效果承诺，无依据支撑。",
+      "riskLevel": "high",
+      "quote": "这个能保证你做完之后能往上走1—3个色度",
+      "locationHint": "整段文本前半部分",
+      "suggestion": "删除“能保证”及具体色度提升幅度表述，改为非承诺性描述。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 0,
+        "end": 20,
+        "label": "原文第 1 位起"
+      }
+    },
+    {
+      "title": "安全与高效绝对化表述",
+      "reason": "“非常的安全，而且非常的高效”为绝对化评价，缺少相应检测或临床证据支持。",
+      "riskLevel": "medium",
+      "quote": "所以这个是非常的安全，而且非常的高效。",
+      "locationHint": "整段文本后半部分",
+      "suggestion": "删除“非常安全”“非常高效”表述，或补充可核验证据后保留。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 21,
+        "end": 40,
+        "label": "原文第 22 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "产品身份与效果依据缺失",
+      "reason": "原文未说明具体产品名称、类别及使用场景，无法核验“色度提升1—3个”“高效”“安全”等表述是否有检测报告、临床数据或用户反馈依据。",
+      "action": "要求提供产品名称、相关检测报告或临床验证材料，以及效果数据来源；无证据则删除效果承诺与绝对化评价。",
+      "locationHint": "整段文本",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "RIGHTS_OR_IDENTITY",
+      "title": "经营资质与许可需核验",
+      "reason": "若产品为化妆品或医美相关，需确认是否具备相应生产/经营许可及备案/注册凭证。",
+      "action": "核验产品资质文件及许可范围，未核实前不保留功效与安全宣称。",
+      "locationHint": "整段文本",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "MODEL_UNCERTAIN",
+      "title": "上下文缺失导致语境不明",
+      "reason": "缺少对话上下文，无法判断该表述所指产品类别及适用人群，影响合规判断。",
+      "action": "补充完整前后对话或产品介绍材料。",
+      "locationHint": "整段文本",
+      "id": "AI-M3",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [
+    {
+      "violationId": "",
+      "original": "这个能保证你做完之后能往上走1—3个色度，所以这个是非常的安全，而且非常的高效。",
+      "replacement": "该产品使用体验如何，欢迎到店了解详情。",
+      "reason": "删除无依据的效果承诺及安全、高效绝对化表述，不新增未经证实的产品事实。",
+      "id": "AI-S1"
+    }
+  ],
+  "rewrittenText": "该产品使用体验如何，欢迎到店了解详情。",
+  "platforms": {
+    "xhs": "该产品使用体验如何，欢迎到店咨询详情。",
+    "douyin": "该产品使用体验如何，欢迎到店咨询详情。",
+    "wechat": "该产品使用体验如何，欢迎到店咨询详情。"
+  },
+  "usage": {
+    "promptTokens": 1292,
+    "completionTokens": 716,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.269515,
+    "remainingCny": 29.730485,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

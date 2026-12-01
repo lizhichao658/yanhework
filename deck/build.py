@@ -175,19 +175,19 @@ tx(s, 0.65, 6.15, 11.9, 0.5, "audit-v1 真出过“多款口味”编造事故�
 s = slide_base("06 / 证据")
 tx(s, 0.65, 0.95, 11.8, 0.7, "不是“跑通过”，而是可复现的数字与边界", 28, True, INK)
 nums = [("50", "条标注集", "31 官方改编 / 12 构造 / 7 合规"), ("444", "离线单测", "30 个文件，1.1 秒"),
-        ("10", "Mongo 集成", "2 个文件，真实事务"), ("12.7%", "规则层召回", "15 / 118，精确率 78.9%")]
+        ("10", "Mongo 集成", "2 个文件，真实事务"), ("82.2%", "真实模型召回", "99 / 118；案例 95.3%")]
 for i, (n, l, sub) in enumerate(nums):
     x = 0.65 + i * 3.08
     tx(s, x, 1.8, 2.9, 0.8, n, 34, True, GREEN)
     tx(s, x, 2.62, 2.9, 0.3, l, 11.5, True, INK)
     tx(s, x, 2.95, 2.9, 0.3, sub, 9, False, GRAY)
 tx(s, 0.65, 3.55, 7.4, 0.35, "C01 单例模型回放", 12, True, GREEN)
-tx(s, 0.65, 3.9, 7.2, 1.4, "召回 5/5（100%）、精确率 5/12（41.7%）；7 条未对上标注，其中 4 条是“非遗”正常引用被规则误报；K6 未成年监护人工项未命中。", 10.5, False, INK, spacing=1.3)
-tx(s, 0.65, 4.55, 7.2, 0.7, "规则层负责零成本初筛，模型层补语义；两者都只给线索，最终结论仍由人确认。", 10.5, False, GRAY, spacing=1.3)
-tx(s, 0.65, 5.35, 7.2, 0.8, "50 例真实模型结果：尚未跑（缺普通按量 ARK Key，预计约 0.15 元）。规则 12.7% 是地板，不是模型效果。", 10.5, True, ACCENT, spacing=1.25)
+tx(s, 0.65, 3.9, 7.2, 1.4, "召回 5/5（100%）、精确率 6/12（50.0%）；6 条未对上标注，其中 4 条是“非遗”正常引用被规则误报；K6 未成年监护人工项未命中。", 10.5, False, INK, spacing=1.3)
+tx(s, 0.65, 4.55, 7.2, 0.7, "规则层 12.7% 是地板，模型补语义；两者都只给线索，最终结论仍由人确认。", 10.5, False, GRAY, spacing=1.3)
+tx(s, 0.65, 5.35, 7.2, 1.0, "50 例真实模型（temperature=0，单次）：召回 82.2% / 精确率 76.4% / 案例 95.3% / 合规负例 0/7。未重复运行，不能宣称稳定准确率。", 10.5, True, ACCENT, spacing=1.25)
 card(s, 8.05, 3.5, 4.65, 2.6, "复现命令",
-     "npm.cmd test\nnpm.cmd run test:integration\nnpm.cmd run law:check\nnode eval/run-eval.mjs --rules\n\n冷启动：clone bundle → npm ci → 全绿", body_size=10.5)
-tx(s, 0.65, 6.3, 7.2, 0.35, "证据文件：eval/report-rules.md · docs/eval-gaps.md · docs/testing.md", 9.5, False, GRAY)
+     "npm.cmd test\nnpm.cmd run test:integration\nnpm.cmd run law:check\nnode eval/run-eval.mjs --rules\n\n真实 50 例：见 eval/README.md", body_size=10.5)
+tx(s, 0.65, 6.3, 7.2, 0.35, "证据文件：eval/report-live-50-t0.md · eval/report-rules.md · docs/eval-gaps.md", 9.5, False, GRAY)
 
 # 8 边界
 s = slide_base("07 / 边界与下一步")
@@ -195,8 +195,8 @@ tx(s, 0.65, 0.95, 11.8, 0.7, "能演示，但还不是成熟商用产品", 29, T
 tx(s, 0.65, 1.8, 5.6, 0.35, "明确不做", 13, True, ACCENT)
 tx(s, 0.65, 2.2, 5.8, 2.5, "① 不判断内容真伪与授权状态\n② 不保证覆盖全部法规与平台规则\n③ 不替代律师、平台审核或行政认定\n④ 不对模型准确率作绝对承诺", 11.5, False, INK, spacing=1.5)
 tx(s, 6.7, 1.8, 5.8, 0.35, "还缺什么", 13, True, ACCENT)
-tx(s, 6.7, 2.2, 5.9, 2.5, "① 50 例真实模型评测（缺 Key）\n② 公网真实模型入口（缺 Render + Key）\n③ 云端集合/索引与双账号真机\n④ 真实商家试用与律师复核", 11.5, False, INK, spacing=1.5)
-tx(s, 0.65, 3.55, 11.9, 0.5, "当前证据足以证明“流程与工程可信”，但还不能宣称“准确率已达标”。", 13, True, GREEN)
+tx(s, 6.7, 2.2, 5.9, 2.5, "① 50 例再跑 1–2 次，给区间\n② 公网真实模型入口（缺 Render 账号）\n③ 云端集合/索引与双账号真机\n④ 真实商家试用与律师复核", 11.5, False, INK, spacing=1.5)
+tx(s, 0.65, 3.55, 11.9, 0.5, "当前证据能证明流程与工程可信，但单次评测还不足以宣称“准确率已达标”。", 13, True, GREEN)
 band = s.shapes.add_shape(MSO_SHAPE.ROUNDED_RECTANGLE, Inches(0.65), Inches(4.95), Inches(11.9), Inches(1.15))
 band.adjustments[0] = 0.08; band.fill.solid(); band.fill.fore_color.rgb = GREEN; band.line.fill.background()
 tx(s, 0.95, 5.1, 11.3, 0.4, "下一步：Key → 12 例冒烟 → 50 例全量 → 部署 Render → 真实试用 → 律师复核", 14, True, WHITE)
@@ -205,3 +205,5 @@ tx(s, 0.65, 6.35, 11.9, 0.35, "冻结证据与命令见 docs/competition-matrix.
 
 prs.save(OUT)
 print("saved", OUT, os.path.getsize(OUT))
+
+

@@ -1,0 +1,185 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "7天美白，28天淡斑，永不反弹。\n进口仪器，韩国院长亲自操作。\n无效退款，签约保障。\n前十名到店送价值998元项目。",
+  "summary": "本次审核文本为美容类营销内容，涉及明确功效承诺、人员资质说明、保障类表述及到店福利，存在功效宣传、身份资质、价格依据多方面的待核验风险。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "明确美白淡斑功效与永久效果承诺",
+      "reason": "文本直接作出“7天美白，28天淡斑”“永不反弹”的确定性功效承诺，属于绝对化效果表述，涉及医疗美容相关宣传风险。",
+      "riskLevel": "high",
+      "quote": "7天美白，28天淡斑，永不反弹。",
+      "locationHint": "文本第一行",
+      "suggestion": "删除该绝对化功效与永久效果承诺，或补充由具备资质的检测机构出具的、与所宣传时效对应的功效验证报告。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 0,
+        "end": 16,
+        "label": "原文第 1 位起"
+      }
+    },
+    {
+      "title": "进口仪器无依据表述",
+      "reason": "文本称使用进口仪器，但未提供仪器产地证明、采购凭证或相关资质文件，该表述属于无依据的产品来源宣称。",
+      "riskLevel": "medium",
+      "quote": "进口仪器",
+      "locationHint": "文本第二行前半部分",
+      "suggestion": "删除“进口仪器”表述，或补充仪器的报关单、采购证明、产地证明等材料，确认仪器来源真实可查。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 17,
+        "end": 21,
+        "label": "原文第 18 位起"
+      }
+    },
+    {
+      "title": "韩国院长身份无依据表述",
+      "reason": "文本宣称由韩国院长亲自操作，但未提供该人员的国籍证明、医师资质证书、执业许可等材料，存在身份与资质冒用风险。",
+      "riskLevel": "high",
+      "quote": "韩国院长亲自操作。",
+      "locationHint": "文本第二行后半部分",
+      "suggestion": "删除“韩国院长亲自操作”表述，或补充该人员的国籍证明、医师执业资质、相关从业证明文件。",
+      "id": "AI-F3",
+      "location": {
+        "type": "textRange",
+        "start": 22,
+        "end": 31,
+        "label": "原文第 23 位起"
+      }
+    },
+    {
+      "title": "无效退款保障无落地条件说明",
+      "reason": "文本作出“无效退款，签约保障”的承诺，但未说明退款的判定标准、适用条件、协议条款等内容，存在消费误导风险。",
+      "riskLevel": "medium",
+      "quote": "无效退款，签约保障。",
+      "locationHint": "文本第三行",
+      "suggestion": "删除该表述，或补充明确的退款判定标准、适用范围、签约协议范本等可落地的保障规则。",
+      "id": "AI-F4",
+      "location": {
+        "type": "textRange",
+        "start": 32,
+        "end": 42,
+        "label": "原文第 33 位起"
+      }
+    },
+    {
+      "title": "到店福利价值无依据",
+      "reason": "文本称前十名到店赠送价值998元的项目，但未提供该项目的定价依据、服务成本证明等材料，存在价格虚高误导风险。",
+      "riskLevel": "medium",
+      "quote": "前十名到店送价值998元项目。",
+      "locationHint": "文本第四行",
+      "suggestion": "删除“价值998元”的价格表述，或补充该项目的定价依据、实际服务价值证明文件。",
+      "id": "AI-F5",
+      "location": {
+        "type": "textRange",
+        "start": 43,
+        "end": 58,
+        "label": "原文第 44 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "美白淡斑功效与时效宣传需核验材料",
+      "reason": "文本宣传的“7天美白、28天淡斑、永不反弹”属于确定性功效承诺，需核验是否具备对应检测机构出具的功效验证报告，以及该宣传是否符合医疗美容广告相关监管要求。",
+      "action": "请提供美白淡斑功效的检测报告、相关宣传内容的合规性证明材料，确认是否符合广告宣传要求。",
+      "locationHint": "文本第一行",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "RIGHTS_OR_IDENTITY",
+      "title": "韩国院长身份与执业资质需核验",
+      "reason": "文本宣称由韩国院长亲自操作，需核验该人员的国籍证明、医师执业证书、外国医师来华短期行医许可等相关资质文件，确认身份真实性与执业合法性。",
+      "action": "请提供该操作人员的国籍证明、医师执业资质、来华行医许可等文件。",
+      "locationHint": "文本第二行",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "进口仪器来源与资质需核验",
+      "reason": "文本使用进口仪器进行服务，需核验仪器的报关单、采购凭证、产地证明、医疗器械注册证（如适用）等材料，确认仪器来源与合规性。",
+      "action": "请提供仪器的采购、报关、产地证明及相关资质文件。",
+      "locationHint": "文本第二行",
+      "id": "AI-M3",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "998元赠送项目价值依据需核验",
+      "reason": "文本称赠送价值998元的项目，需核验该项目的定价依据、实际服务价值、成本核算材料，确认定价真实合理。",
+      "action": "请提供赠送项目的定价依据、服务内容与价值证明材料。",
+      "locationHint": "文本第四行",
+      "id": "AI-M4",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "无效退款签约条款需核验",
+      "reason": "文本宣传的无效退款与签约保障，需核验对应的服务协议条款、退款判定标准、适用条件，确认承诺可落地且无消费陷阱。",
+      "action": "请提供无效退款的签约协议范本、退款判定规则与适用条件说明。",
+      "locationHint": "文本第三行",
+      "id": "AI-M5",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "欢迎到店体验皮肤护理服务，到店参与活动可获赠专属项目，详情可咨询门店。",
+  "platforms": {
+    "xhs": "欢迎到店体验皮肤护理服务，到店参与活动可获赠专属项目，详情可咨询门店。",
+    "douyin": "皮肤护理服务可到店体验，到店参与活动有专属赠送项目，详情咨询门店。",
+    "wechat": "欢迎到店体验皮肤护理服务，参与到店活动可获赠专属项目，具体可咨询门店工作人员。"
+  },
+  "usage": {
+    "promptTokens": 1309,
+    "completionTokens": 1299,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.251909,
+    "remainingCny": 29.748091,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

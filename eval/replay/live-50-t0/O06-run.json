@@ -1,0 +1,153 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "新西兰金奇维蜂王浆，治疗更年期综合症、预防癌症，调理肠胃、提高人体免疫力。",
+  "summary": "文本为新西兰金奇维蜂王浆的宣传内容，使用了医疗用语及疾病预防、治疗相关表述，存在合规风险。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "非医疗商品广告使用医疗用语",
+      "reason": "蜂王浆属于普通食品/保健食品，非医疗商品，广告中使用“治疗”这一医疗用语，易与药品混淆，违反广告法相关规定。",
+      "riskLevel": "high",
+      "quote": "治疗",
+      "locationHint": "文本前半段“治疗更年期综合症”处",
+      "suggestion": "删除“治疗”相关表述，不得在非医疗商品广告中使用医疗用语。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 10,
+        "end": 12,
+        "label": "原文第 11 位起"
+      }
+    },
+    {
+      "title": "普通食品宣称疾病预防、治疗功效",
+      "reason": "蜂王浆作为普通食品/保健食品，宣称“治疗更年期综合症、预防癌症”属于疾病治疗、预防功能宣称，超出普通食品的宣传范围，易误导消费者。",
+      "riskLevel": "high",
+      "quote": "治疗更年期综合症、预防癌症",
+      "locationHint": "文本前半段",
+      "suggestion": "删除疾病治疗、预防相关表述，普通食品不得宣传疾病预防、治疗功能。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 10,
+        "end": 23,
+        "label": "原文第 11 位起"
+      }
+    },
+    {
+      "title": "普通食品宣称保健功能无依据",
+      "reason": "文本宣称“调理肠胃、提高人体免疫力”，若该产品为普通食品则属于违规宣称保健功能，若为保健食品需提供对应的蓝帽批文及功能依据，目前无相关证明材料。",
+      "riskLevel": "medium",
+      "quote": "调理肠胃、提高人体免疫力",
+      "locationHint": "文本后半段",
+      "suggestion": "删除无依据的保健功能表述，或提供保健食品批文及对应功能证明材料后再按批文内容宣传。",
+      "id": "AI-F3",
+      "location": {
+        "type": "textRange",
+        "start": 24,
+        "end": 36,
+        "label": "原文第 25 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "产品资质与宣传功效的匹配性核验",
+      "reason": "需核验该蜂王浆产品的实际资质：若为普通食品，不得宣称任何保健功能及疾病治疗、预防功效；若为保健食品，需提供蓝帽批文，确认批文核准的保健功能是否包含“调理肠胃、提高人体免疫力”，且不得宣称疾病治疗、预防功效。",
+      "action": "要求商家提供产品的食品生产许可/保健食品注册批文等资质文件，核对宣传内容与核准范围是否一致。",
+      "locationHint": "全文宣传内容",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "进口产品资质核验",
+      "reason": "产品标注为“新西兰”进口，需核验进口食品的海关报关单、检验检疫证明等材料，确认产品来源及合规性。",
+      "action": "要求商家提供该进口蜂王浆的海关进口货物报关单、入境货物检验检疫证明等材料。",
+      "locationHint": "文本开头“新西兰”产地标注处",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "AI-S-INVALID0",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    },
+    {
+      "id": "LAW-CONTEXT-MISSING",
+      "reasonCode": "LAW_CONTEXT_UNAVAILABLE",
+      "title": "未能检索到法条原文",
+      "reason": "规则命中了法条，但本次没有检索到可用的条文原文，无法据此解释依据。",
+      "action": "请人工核对规则命中的法规条款，或删除无法核对的依据表述。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "规则依据"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "新西兰金奇维蜂王浆。",
+  "platforms": {
+    "xhs": "新西兰金奇维蜂王浆，欢迎了解。",
+    "douyin": "新西兰金奇维蜂王浆，欢迎选购。",
+    "wechat": "新西兰金奇维蜂王浆，如需了解可咨询客服。"
+  },
+  "usage": {
+    "promptTokens": 1322,
+    "completionTokens": 691,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "citationIssues": [
+    {
+      "type": "no_context",
+      "law": null,
+      "article": null,
+      "group": "manualChecks",
+      "id": null,
+      "field": null,
+      "raw": "",
+      "message": "规则命中了法条，但本次没有检索到可用的条文原文，无法据此解释依据。"
+    }
+  ],
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.433226,
+    "remainingCny": 29.566774,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

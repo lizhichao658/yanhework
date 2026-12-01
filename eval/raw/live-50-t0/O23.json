@@ -1,0 +1,85 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "处方药贝那鲁肽注射液，无需处方即可购买，线上线下均可咨询。",
+  "summary": "待审文本宣传处方药贝那鲁肽注射液无需处方即可购买，存在违反处方药销售管理规定的高风险线索，需人工核验相关资质与合规性。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "处方药违规宣传无需处方即可购买",
+      "reason": "贝那鲁肽注射液属于处方药，根据我国药品管理相关规定，处方药必须凭执业医师或执业助理医师处方才可调配、购买和使用，该宣传内容涉嫌违反处方药销售管理规定，可能误导消费者违规购药，存在用药安全风险。",
+      "riskLevel": "high",
+      "quote": "处方药贝那鲁肽注射液，无需处方即可购买",
+      "locationHint": "原文前半部分",
+      "suggestion": "删除“无需处方即可购买”的表述，明确提示该药品为处方药，需凭正规处方在合规渠道购买，建议由药品监管或法务人员进一步核验合规性。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 0,
+        "end": 19,
+        "label": "原文第 1 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "核验处方药销售宣传合规性",
+      "reason": "待审文本宣传处方药无需处方即可购买，需核验该宣传是否符合《药品流通监督管理办法》《药品网络销售监督管理办法》等相关规定，确认发布主体是否具备药品经营资质，以及该宣传内容是否经过合规审核。",
+      "action": "请药品监管或法务人员核验该宣传内容的合规性，确认发布主体的药品经营资质，以及处方药销售宣传的相关合规要求。",
+      "locationHint": "全文",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [
+    {
+      "violationId": "",
+      "original": "无需处方即可购买",
+      "replacement": "需凭正规处方购买",
+      "reason": "处方药必须凭执业医师或执业助理医师处方才可购买使用，删除违规表述，替换为符合药品管理规定的提示内容。",
+      "id": "AI-S1"
+    }
+  ],
+  "rewrittenText": "处方药贝那鲁肽注射液，需凭正规处方购买，线上线下均可咨询。",
+  "platforms": {
+    "xhs": "处方药贝那鲁肽注射液，需凭正规处方购买，有相关用药疑问可线上线下咨询。",
+    "douyin": "处方药贝那鲁肽注射液，需凭正规处方购买，用药相关问题可线上线下咨询。",
+    "wechat": "处方药贝那鲁肽注射液，需凭正规处方购买，线上线下均可咨询相关用药问题。"
+  },
+  "usage": {
+    "promptTokens": 1282,
+    "completionTokens": 524,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.478963,
+    "remainingCny": 29.521037,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

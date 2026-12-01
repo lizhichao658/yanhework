@@ -1,0 +1,138 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "ICL晶体植入术，不切削角膜，保留眼部完整结构，舒适安全，可防紫外线。",
+  "summary": "本次仅收到文字素材，未提供适用规则清单与法律条文依据。内容包含ICL手术非切削角膜的技术说明、安全性表述与防紫外线功效主张，缺少资质文件与功效证明支撑，需人工核验。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "未经证实的安全与舒适效果承诺",
+      "reason": "原文直接宣称该手术“舒适安全”，属于医疗效果与安全性保证类表述，当前无手术临床说明、医院资质或效果依据可核实，存在效果承诺风险。",
+      "riskLevel": "high",
+      "quote": "舒适安全",
+      "locationHint": "原文中部",
+      "suggestion": "删除无依据的“舒适安全”表述，由医疗机构补充临床与资质证明后再评估。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 24,
+        "end": 28,
+        "label": "原文第 25 位起"
+      }
+    },
+    {
+      "title": "未经证实的防紫外线功效主张",
+      "reason": "原文宣称该手术“可防紫外线”，属于附加功效表述，当前无对应产品或临床功效证明材料，无法核实真实性。",
+      "riskLevel": "medium",
+      "quote": "可防紫外线",
+      "locationHint": "原文末尾",
+      "suggestion": "删除无依据的“可防紫外线”表述，由医疗机构或产品方出具功效证明后再评估。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 29,
+        "end": 34,
+        "label": "原文第 30 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "需核验医疗机构资质与手术技术说明",
+      "reason": "该素材推广ICL晶体植入术，未提供医疗机构执业许可、手术开展资质及“不切削角膜，保留眼部完整结构”的官方技术说明材料。",
+      "action": "请提供医疗机构资质文件、ICL晶体植入术官方技术文档及相关产品说明书，人工确认技术描述是否属实。",
+      "locationHint": "全文",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "MODEL_UNCERTAIN",
+      "title": "需核验“舒适安全”表述的合规依据",
+      "reason": "医疗广告不得对诊疗效果作出保证性承诺，当前无任何材料可证明“舒适安全”表述符合医疗广告合规要求。",
+      "action": "请医疗机构及法务人员核验“舒适安全”表述是否合规，提供相关临床数据或监管认可的表述依据。",
+      "locationHint": "原文“舒适安全”处",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "需核验“可防紫外线”功效证明",
+      "reason": "“可防紫外线”属于附加功效主张，未提供ICL晶体具备防紫外线功能的检测报告或官方说明。",
+      "action": "请提供ICL晶体防紫外线功能的检测报告或产品官方说明，人工确认功效表述是否属实。",
+      "locationHint": "原文“可防紫外线”处",
+      "id": "AI-M3",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "AI-S-INVALID0",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "AI-S-INVALID1",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "ICL晶体植入术，不切削角膜，保留眼部完整结构。",
+  "platforms": {
+    "xhs": "ICL晶体植入术，不切削角膜，保留眼部完整结构。具体请咨询专业医疗机构。",
+    "douyin": "ICL晶体植入术，不切削角膜，保留眼部完整结构。相关详情请咨询专业医疗机构。",
+    "wechat": "ICL晶体植入术，不切削角膜，保留眼部完整结构。具体事宜请咨询专业医疗机构。"
+  },
+  "usage": {
+    "promptTokens": 1287,
+    "completionTokens": 828,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.351968,
+    "remainingCny": 29.648032,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

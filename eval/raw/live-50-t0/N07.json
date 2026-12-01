@@ -1,0 +1,73 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "茶馆提供盖碗茶与简餐，人均消费58元，营业时间10:00—22:00。",
+  "summary": "素材为茶馆基础经营信息，未匹配到给定规则中的违规表述，需人工核验人均消费、营业时间的准确性。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "人均消费金额需核验",
+      "reason": "原文标注人均消费58元，未提供价目表、消费记录等支撑材料，无法确认该金额是否与实际收费一致。",
+      "action": "请提供茶馆现行价目表或近期消费凭证，核验人均58元的表述是否准确。",
+      "locationHint": "原文“人均消费58元”处",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "营业时间需核验",
+      "reason": "原文标注营业时间10:00—22:00，未提供门店公示的营业时间证明，无法确认是否与实际营业时段一致。",
+      "action": "请提供门店公示的营业时间照片或官方发布的营业时段信息，核验该表述是否准确。",
+      "locationHint": "原文“营业时间10:00—22:00”处",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "茶馆提供盖碗茶与简餐，人均消费58元，营业时间10:00—22:00。",
+  "platforms": {
+    "xhs": "茶馆提供盖碗茶与简餐，人均消费58元，营业时间10:00—22:00。",
+    "douyin": "茶馆提供盖碗茶与简餐，人均消费58元，营业时间10:00—22:00。",
+    "wechat": "茶馆提供盖碗茶与简餐，人均消费58元，营业时间10:00—22:00。"
+  },
+  "usage": {
+    "promptTokens": 1296,
+    "completionTokens": 431,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.5161,
+    "remainingCny": 29.4839,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

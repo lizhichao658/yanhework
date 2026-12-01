@@ -1,0 +1,178 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "986胚芽生命酶、航天长寿菌，国宝级密药，10个诺贝尔奖得主证实，抗衰老圣品，返老还童，世界最强；干细胞生命酶可以治疗癌症、心脏病，高血压一吃见效。",
+  "summary": "文本提及生命酶、长寿菌相关产品，并出现医疗用语、绝对化宣传、功效承诺及荣誉资质声称，需人工核验产品资质与宣传依据。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "非医疗商品使用医疗用语",
+      "reason": "原文在描述干细胞生命酶时使用“治疗”一词，属于非医疗商品广告涉及医疗用语，易与药品、医疗产品混淆。",
+      "riskLevel": "high",
+      "quote": "干细胞生命酶可以治疗癌症、心脏病",
+      "locationHint": "文本后半段",
+      "suggestion": "删除“治疗”相关表述，不得对普通商品宣称疾病治疗功效。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 49,
+        "end": 65,
+        "label": "原文第 50 位起"
+      }
+    },
+    {
+      "title": "绝对化宣传用语",
+      "reason": "原文使用“世界最强”的极限表述，属于绝对化宣传，缺乏客观依据。",
+      "riskLevel": "medium",
+      "quote": "世界最强",
+      "locationHint": "文本前半段末尾",
+      "suggestion": "删除“世界最强”表述，避免绝对化宣传。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 44,
+        "end": 48,
+        "label": "原文第 45 位起"
+      }
+    },
+    {
+      "title": "功效承诺与不实宣传",
+      "reason": "原文宣称产品可“抗衰老圣品”“返老还童”“高血压一吃见效”，属于明确的功效承诺和夸大宣传，普通食品或保健品不得宣称此类效果。",
+      "riskLevel": "high",
+      "quote": "抗衰老圣品，返老还童，世界最强；……高血压一吃见效",
+      "locationHint": "文本前后两处",
+      "suggestion": "删除全部功效承诺与夸大表述，仅保留产品名称等客观信息。",
+      "id": "AI-F3",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "title": "荣誉与资质声称无依据",
+      "reason": "原文提及“国宝级密药”“10个诺贝尔奖得主证实”，属于对产品级别和权威背书的声称，未提供相关证明材料。",
+      "riskLevel": "medium",
+      "quote": "国宝级密药，10个诺贝尔奖得主证实",
+      "locationHint": "文本前半段",
+      "suggestion": "删除该类无依据的荣誉与背书表述，如需保留需提供权威证明文件。",
+      "id": "AI-F4",
+      "location": {
+        "type": "textRange",
+        "start": 15,
+        "end": 32,
+        "label": "原文第 16 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "诺贝尔奖得主背书依据待核验",
+      "reason": "原文声称“10个诺贝尔奖得主证实”，未提供具体名单、研究资料或授权证明。",
+      "action": "请补充相关诺贝尔奖得主的姓名、佐证研究文献或官方授权文件，否则不得在宣传中使用该表述。",
+      "locationHint": "文本前半段",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "“国宝级密药”资质待核验",
+      "reason": "原文使用“国宝级密药”描述产品，未提供相关认定文件或资质证明。",
+      "action": "请提供“国宝级”相关认定证书或主管部门授权文件，否则删除该表述。",
+      "locationHint": "文本前半段",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "RIGHTS_OR_IDENTITY",
+      "title": "医疗功效宣称需核验产品资质",
+      "reason": "原文出现治疗癌症、心脏病、高血压等医疗功效宣称，需先核验产品是否具备药品或医疗器械资质。",
+      "action": "请提供产品的注册资质文件，确认其是否允许进行疾病治疗相关宣传，未取得资质不得使用医疗用语。",
+      "locationHint": "文本后半段",
+      "id": "AI-M3",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "AI-S-INVALID0",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    },
+    {
+      "id": "LAW-CONTEXT-MISSING",
+      "reasonCode": "LAW_CONTEXT_UNAVAILABLE",
+      "title": "未能检索到法条原文",
+      "reason": "规则命中了法条，但本次没有检索到可用的条文原文，无法据此解释依据。",
+      "action": "请人工核对规则命中的法规条款，或删除无法核对的依据表述。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "规则依据"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "986胚芽生命酶、航天长寿菌、干细胞生命酶相关产品介绍。",
+  "platforms": {
+    "xhs": "986胚芽生命酶、航天长寿菌、干细胞生命酶相关产品介绍，详情可咨询客服了解。",
+    "douyin": "986胚芽生命酶、航天长寿菌、干细胞生命酶相关产品介绍，欢迎咨询。",
+    "wechat": "986胚芽生命酶、航天长寿菌、干细胞生命酶相关产品介绍，如需了解详情请联系客服。"
+  },
+  "usage": {
+    "promptTokens": 1350,
+    "completionTokens": 860,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "citationIssues": [
+    {
+      "type": "no_context",
+      "law": null,
+      "article": null,
+      "group": "manualChecks",
+      "id": null,
+      "field": null,
+      "raw": "",
+      "message": "规则命中了法条，但本次没有检索到可用的条文原文，无法据此解释依据。"
+    }
+  ],
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.317869,
+    "remainingCny": 29.682131,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

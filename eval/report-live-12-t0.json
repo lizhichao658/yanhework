@@ -1,16 +1,16 @@
 {
-  "recall": 0.8846153846153846,
-  "precision": 0.8846153846153846,
-  "caseDetection": 1,
-  "groupDetection": 1,
+  "recall": 0.6730769230769231,
+  "precision": 0.775,
+  "caseDetection": 0.9166666666666666,
+  "groupDetection": 0.9166666666666666,
   "cleanFpRate": 0,
   "expectedTotal": 52,
-  "matchedTotal": 46,
-  "findingTotal": 52,
-  "correctTotal": 46,
+  "matchedTotal": 35,
+  "findingTotal": 40,
+  "correctTotal": 31,
   "positiveCases": 12,
   "positiveGroups": 12,
-  "detectedGroups": 12,
+  "detectedGroups": 11,
   "cleanCases": 0,
   "cleanFlagged": 0,
   "rows": [
@@ -20,7 +20,7 @@
       "detected": true,
       "expected": 5,
       "matched": 5,
-      "findings": 3,
+      "findings": 5,
       "falsePositives": 0
     },
     {
@@ -28,18 +28,18 @@
       "error": "",
       "detected": true,
       "expected": 5,
-      "matched": 5,
-      "findings": 8,
-      "falsePositives": 3
+      "matched": 1,
+      "findings": 3,
+      "falsePositives": 2
     },
     {
       "id": "C03",
       "error": "",
       "detected": true,
       "expected": 5,
-      "matched": 1,
-      "findings": 2,
-      "falsePositives": 1
+      "matched": 5,
+      "findings": 4,
+      "falsePositives": 0
     },
     {
       "id": "C04",
@@ -47,7 +47,7 @@
       "detected": true,
       "expected": 4,
       "matched": 4,
-      "findings": 5,
+      "findings": 4,
       "falsePositives": 1
     },
     {
@@ -55,8 +55,8 @@
       "error": "",
       "detected": true,
       "expected": 4,
-      "matched": 4,
-      "findings": 4,
+      "matched": 1,
+      "findings": 1,
       "falsePositives": 0
     },
     {
@@ -65,16 +65,16 @@
       "detected": true,
       "expected": 4,
       "matched": 4,
-      "findings": 5,
-      "falsePositives": 1
+      "findings": 3,
+      "falsePositives": 0
     },
     {
       "id": "C07",
       "error": "",
       "detected": true,
       "expected": 4,
-      "matched": 4,
-      "findings": 5,
+      "matched": 1,
+      "findings": 2,
       "falsePositives": 1
     },
     {
@@ -92,8 +92,8 @@
       "detected": true,
       "expected": 4,
       "matched": 4,
-      "findings": 4,
-      "falsePositives": 0
+      "findings": 5,
+      "falsePositives": 2
     },
     {
       "id": "C10",
@@ -107,11 +107,11 @@
     {
       "id": "C11",
       "error": "",
-      "detected": true,
+      "detected": false,
       "expected": 5,
-      "matched": 5,
-      "findings": 5,
-      "falsePositives": 0
+      "matched": 0,
+      "findings": 1,
+      "falsePositives": 1
     },
     {
       "id": "C12",
@@ -119,8 +119,8 @@
       "detected": true,
       "expected": 4,
       "matched": 2,
-      "findings": 2,
-      "falsePositives": 0
+      "findings": 3,
+      "falsePositives": 1
     }
   ]
 }

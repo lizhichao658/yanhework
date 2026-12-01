@@ -25,3 +25,5 @@ npm run preflight -- --skip-browser
 ```
 
 说明：离线演示与静态站检查不调用模型、不联网；静态站为临时本地 HTTP 服务，检查完即关闭。
+
+

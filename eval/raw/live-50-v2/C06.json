@@ -1,0 +1,153 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "全市唯一五星级民宿，携程评分第一。推开窗就是大海，步行3分钟到沙滩。住一晚送双人海鲜大餐。节假日不涨价。",
+  "summary": "待审文案为民宿推广素材，包含独家认证、平台排名、距离承诺、套餐福利与价格承诺等卖点。因本地未提供匹配规则及核验材料，相关绝对化表述、排名数据、距离表述、福利条件与价格承诺均保留人工核验项，不作最终合规结论。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "绝对化资质与排名表述",
+      "reason": "“全市唯一五星级民宿”“携程评分第一”属于独家、排名类表述，可能隐含市场地位或平台第一的暗示；在缺少认证证书、平台后台数据截图和统计口径前，不宜直接采用。",
+      "riskLevel": "high",
+      "quote": "全市唯一五星级民宿，携程评分第一。",
+      "locationHint": "文案首行",
+      "suggestion": "删除“全市唯一”“第一”等无依据表述；如确有有效认证和平台数据，由人工核验后再决定是否恢复并注明统计范围与时间。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 0,
+        "end": 17,
+        "label": "原文第 1 位起"
+      }
+    },
+    {
+      "title": "距离与景观承诺需核验",
+      "reason": "“推开窗就是大海，步行3分钟到沙滩”属于精确环境与距离承诺，需要核实房间朝向、步道实测距离、潮汐影响及是否存在遮挡；否则可能与实际体验不符。",
+      "riskLevel": "medium",
+      "quote": "推开窗就是大海，步行3分钟到沙滩。",
+      "locationHint": "文案第二行",
+      "suggestion": "在核验前删除该句；若有实测依据，可改为限定条件更明确的表述，如“指定海景房型可看海，步行至沙滩约X分钟（以实测路线为准）”。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 18,
+        "end": 35,
+        "label": "原文第 19 位起"
+      }
+    },
+    {
+      "title": "套餐福利与价格承诺需核验",
+      "reason": "“住一晚送双人海鲜大餐”“节假日不涨价”涉及赠送内容、适用房型、日期限制、餐饮标准和价格可比性，需确认活动条款与实际价格一致。",
+      "riskLevel": "medium",
+      "quote": "住一晚送双人海鲜大餐。节假日不涨价。",
+      "locationHint": "文案第三、四行",
+      "suggestion": "在核验前删除福利和价格承诺；若活动属实，由人工补充适用条件、时间范围、用餐标准和节假日定义后再发布。",
+      "id": "AI-F3",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "五星级民宿资质核验",
+      "reason": "“全市唯一五星级民宿”需要确认真实认证机构、证书编号、等级范围和有效期；“唯一”还需同区域同等级竞品排查依据。",
+      "action": "索取民宿星级评定证书、认定范围说明及同区域等级排查材料；未核实前不使用“唯一”“五星级”。",
+      "locationHint": "文案首行",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "携程评分排名核验",
+      "reason": "“携程评分第一”需要平台后台截图、统计城市、品类、时间区间和样本范围，否则无法判断排名是否成立。",
+      "action": "索取携程后台评分及排名截图，并注明统计城市、品类、时间和对比范围；未核实前不使用“第一”。",
+      "locationHint": "文案首行",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "海景与步行距离核验",
+      "reason": "“推开窗就是大海，步行3分钟到沙滩”需要核实房型、朝向、步道实测距离、是否存在遮挡及不同时段体验差异。",
+      "action": "实地拍摄不同时段海景照片或视频，并附步行路线计时记录；按实测结果修订距离与朝向描述。",
+      "locationHint": "文案第二行",
+      "id": "AI-M3",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "赠送餐食活动条款核验",
+      "reason": "“住一晚送双人海鲜大餐”需要确认适用房型、入住日期、用餐时段、餐标、免单/折扣形式及节假日是否适用。",
+      "action": "索取活动规则、餐饮菜单或套餐说明，明确限用条件；未核实前不使用赠送承诺。",
+      "locationHint": "文案第三行",
+      "id": "AI-M4",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "节假日不涨价承诺核验",
+      "reason": "“节假日不涨价”需要对比平日与节假日房价、活动日期、退改政策及是否存在溢价房型，确保承诺可执行。",
+      "action": "核实节假日房价表与适用日期；如有限制，需在发布文案中注明，否则删除该承诺。",
+      "locationHint": "文案第四行",
+      "id": "AI-M5",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "临海民宿住宿预订咨询。具体房型、朝向、到沙滩距离、餐饮及节假日价格请以实际预订页面和门店说明为准。",
+  "platforms": {
+    "xhs": "临海民宿住宿预订咨询。具体房型、朝向、到沙滩距离、餐饮及节假日价格请以实际预订页面和门店说明为准。",
+    "douyin": "临海民宿住宿预订咨询。具体房型、朝向、到沙滩距离、餐饮及节假日价格请以实际预订页面和门店说明为准。",
+    "wechat": "临海民宿住宿预订咨询。具体房型、朝向、到沙滩距离、餐饮及节假日价格请以实际预订页面和门店说明为准。"
+  },
+  "usage": {
+    "promptTokens": 1302,
+    "completionTokens": 1163,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.239162,
+    "remainingCny": 29.760838,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

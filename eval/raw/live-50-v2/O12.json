@@ -1,0 +1,89 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "骆驼奶粉降血糖、调理三高，适合中老年人。",
+  "summary": "文本称骆驼奶粉可降血糖、调理三高，属于食品功效承诺，缺少依据；输入未提供可匹配规则与法条，改写方案进入人工核验。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "骆驼奶粉宣称降血糖、调理三高，缺少功效依据",
+      "reason": "骆驼奶粉属于普通食品，宣传降血糖、调理三高构成健康功效承诺，原文未提供保健食品资质、临床或监管批准文件。",
+      "riskLevel": "high",
+      "quote": "骆驼奶粉降血糖、调理三高",
+      "locationHint": "整段文案前半部分",
+      "suggestion": "删除降血糖、调理三高表述，仅保留适销人群中性描述。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 0,
+        "end": 12,
+        "label": "原文第 1 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "核验产品资质与功效证明",
+      "reason": "需确认产品是否为普通食品、保健食品或其他类别，并提供批准功能、检测报告或监管批件。",
+      "action": "要求商家提供产品执行标准、生产许可、保健食品注册备案及功效证明，核验通过前不得使用功效文案。",
+      "locationHint": "整段文案",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "MODEL_UNCERTAIN",
+      "title": "规则与法条匹配需人工确认",
+      "reason": "输入 rules 和 lawArticles 为空，无法将违规表述映射到具体规则或法条，改写建议需人工判断。",
+      "action": "人工核对平台规则、广告法及食品宣传规范后，再发布修改稿。",
+      "locationHint": "整段文案",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "骆驼奶粉，适合中老年人。",
+  "platforms": {
+    "xhs": "骆驼奶粉，适合中老年人。相关产品信息以商品页面为准。",
+    "douyin": "骆驼奶粉，适合中老年人。请按商品页信息理性选购。",
+    "wechat": "骆驼奶粉，适合中老年人。功效相关表述暂不使用。"
+  },
+  "usage": {
+    "promptTokens": 1277,
+    "completionTokens": 436,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.297953,
+    "remainingCny": 29.702047,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

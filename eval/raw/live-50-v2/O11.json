@@ -1,0 +1,77 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "ICL晶体植入术就是在眼内给眼睛戴上隐形眼镜来矫正视力，它不切削角膜，保留眼部完整结构，舒适安全，可防紫外线。",
+  "summary": "文本说明ICL晶体植入术的矫正原理，提及不切削角膜、保留眼部结构、舒适安全、可防紫外线等特点。因未提供适用规则及医疗机构、医师资质材料，相关医疗效果表述的合规性需人工核验。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "医疗效果表述依据待补",
+      "reason": "“舒适安全”属于效果与安全性承诺，“可防紫外线”属于功效表述，需由医疗机构及医师执业资质、ICL晶体产品说明书、临床适应症文件作为依据；未提供相关材料，且未匹配到本次传入的具体规则ID。",
+      "riskLevel": "medium",
+      "quote": "舒适安全，可防紫外线",
+      "locationHint": "正文末尾",
+      "suggestion": "提供开展该项目的医疗机构执业许可、对应医师资质、ICL晶体产品说明书及临床适应症材料；在材料核验前，建议删除无依据的效果与安全性表述。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 44,
+        "end": 54,
+        "label": "原文第 45 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "医疗资质与产品功效依据缺失",
+      "reason": "该文本涉及近视矫正医疗服务宣传，但未提供医疗机构执业许可、医师资质、ICL晶体产品说明书及临床适应症材料，“舒适安全”“可防紫外线”等表述无法核验。",
+      "action": "补充开展ICL晶体植入术的医疗机构资质、医师执业资质、ICL晶体产品说明书及临床适应症文件，由人工核验医疗宣传合规性。",
+      "locationHint": "全文",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "ICL晶体植入术是一种矫正视力的方式，不切削角膜，保留眼部完整结构。",
+  "platforms": {
+    "xhs": "ICL晶体植入术是一种矫正视力的方式，不切削角膜，保留眼部完整结构。具体情况可咨询专业医疗机构。",
+    "douyin": "ICL晶体植入术可矫正视力，不切削角膜，保留眼部完整结构，适合的人群可咨询专业医疗机构了解详情。",
+    "wechat": "ICL晶体植入术是一种矫正视力的方式，不切削角膜，保留眼部完整结构，有相关需求可前往正规医疗机构咨询。"
+  },
+  "usage": {
+    "promptTokens": 1300,
+    "completionTokens": 510,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.295754,
+    "remainingCny": 29.704246,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

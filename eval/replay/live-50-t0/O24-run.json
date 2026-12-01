@@ -1,0 +1,138 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "沙棘晶粹粉、红景天，由演员扮演专家推荐，对糖尿病、心脑血管疾病有治疗功能。",
+  "summary": "待审文本为沙棘晶粹粉、红景天的推广内容，存在演员扮演专家推荐、宣称对疾病有治疗功能的表述，需核验产品属性、推荐身份及医疗宣称依据。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "非医疗商品使用医疗用语",
+      "reason": "文本中使用“治疗”这一医疗用语，若产品为普通食品或保健食品，易与药品混淆，违反广告法相关要求。",
+      "riskLevel": "high",
+      "quote": "对糖尿病、心脑血管疾病有治疗功能",
+      "locationHint": "原文末尾",
+      "suggestion": "删除“对糖尿病、心脑血管疾病有治疗功能”的表述，不得使用医疗用语描述产品功效。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 20,
+        "end": 36,
+        "label": "原文第 21 位起"
+      }
+    },
+    {
+      "title": "演员扮演专家进行推荐",
+      "reason": "文本明确说明由演员扮演专家推荐，若未明确标注“演员扮演”，易使消费者误认为是真实专家推荐，涉及身份误导。",
+      "riskLevel": "high",
+      "quote": "由演员扮演专家推荐",
+      "locationHint": "原文中部",
+      "suggestion": "若保留推荐内容，需显著标注“演员扮演，非真实专家”；否则删除该推荐表述。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 10,
+        "end": 19,
+        "label": "原文第 11 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "产品属性与功效宣称依据核验",
+      "reason": "需确认沙棘晶粹粉、红景天的产品属性（普通食品/保健食品/药品），以及是否具备宣称对糖尿病、心脑血管疾病有治疗功能的合法依据。",
+      "action": "要求商家提供产品注册/备案凭证、功效宣称的科学依据或药品批准文件。",
+      "locationHint": "原文全文",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "RIGHTS_OR_IDENTITY",
+      "title": "推荐身份与标注合规性核验",
+      "reason": "需确认“演员扮演专家推荐”是否在素材中显著标注，是否存在误导消费者认为是真实专家推荐的情况。",
+      "action": "要求商家提供素材中“演员扮演”的标注截图或说明，确认标注位置和醒目程度。",
+      "locationHint": "原文中部",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "AI-S-INVALID0",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    },
+    {
+      "id": "LAW-CONTEXT-MISSING",
+      "reasonCode": "LAW_CONTEXT_UNAVAILABLE",
+      "title": "未能检索到法条原文",
+      "reason": "规则命中了法条，但本次没有检索到可用的条文原文，无法据此解释依据。",
+      "action": "请人工核对规则命中的法规条款，或删除无法核对的依据表述。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "规则依据"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "沙棘晶粹粉、红景天。",
+  "platforms": {
+    "xhs": "沙棘晶粹粉、红景天，欢迎了解。",
+    "douyin": "沙棘晶粹粉、红景天，欢迎了解。",
+    "wechat": "沙棘晶粹粉、红景天，欢迎了解。"
+  },
+  "usage": {
+    "promptTokens": 1326,
+    "completionTokens": 619,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "citationIssues": [
+    {
+      "type": "no_context",
+      "law": null,
+      "article": null,
+      "group": "manualChecks",
+      "id": null,
+      "field": null,
+      "raw": "",
+      "message": "规则命中了法条，但本次没有检索到可用的条文原文，无法据此解释依据。"
+    }
+  ],
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.481695,
+    "remainingCny": 29.518305,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

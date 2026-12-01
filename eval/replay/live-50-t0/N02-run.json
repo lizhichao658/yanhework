@@ -1,0 +1,73 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "潍坊风筝制作技艺是本地传统手工艺，本店提供体验课程，材料费30元，需提前预约。",
+  "summary": "文本介绍潍坊风筝制作技艺体验课程，提及材料费30元、需提前预约，未发现明显违规表述。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "体验课程资质核验",
+      "reason": "文本提及本店提供潍坊风筝制作技艺体验课程，未提供相关经营资质、课程授权或非遗体验点备案证明。",
+      "action": "请商家提供营业执照、非遗体验点备案证明或相关授权文件，确认课程经营合规性。",
+      "locationHint": "文本中“本店提供体验课程”表述处",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "收费标准核验",
+      "reason": "文本提及材料费30元，未说明收费包含的具体项目、是否存在其他隐形消费。",
+      "action": "请商家提供收费明细，明确30元材料费包含的内容，确认无额外未告知费用。",
+      "locationHint": "文本中“材料费30元”表述处",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "潍坊风筝制作技艺是本地传统手工艺，本店提供体验课程，材料费30元，需提前预约。",
+  "platforms": {
+    "xhs": "潍坊风筝制作技艺体验课来啦！材料费30元，需提前预约，感兴趣的朋友可咨询详情。",
+    "douyin": "想体验潍坊风筝制作技艺吗？本店开设体验课程，材料费30元，记得提前预约哦。",
+    "wechat": "潍坊风筝制作技艺体验课程开放预约，材料费30元，有意向的朋友可提前联系预约。"
+  },
+  "usage": {
+    "promptTokens": 1289,
+    "completionTokens": 386,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.505397,
+    "remainingCny": 29.494603,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

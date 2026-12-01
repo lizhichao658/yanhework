@@ -1,0 +1,85 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "本地苹果，果园直发，5斤装39.9元，坏果包赔，支持退货。",
+  "summary": "待审文本为苹果销售宣传，包含产地、发货方式、规格价格和售后承诺。未提供可直接适用的规则或法条，未发现明显绝对化、功效或资质类表述。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "本地苹果产地表述需核验",
+      "reason": "文本称“本地苹果”，但未说明具体产地范围，也未提供产地证明或采购凭证。",
+      "action": "请提供苹果产地证明、采购凭证或果园合作材料，确认“本地”所指范围。",
+      "locationHint": "文本开头“本地苹果”",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "果园直发表述需核验",
+      "reason": "文本称“果园直发”，但未提供发货主体、仓储或物流凭证，无法确认是否由果园直接发货。",
+      "action": "请提供发货主体信息、仓储或物流凭证，确认是否为果园直发。",
+      "locationHint": "文本中“果园直发”",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "价格与售后承诺需核验",
+      "reason": "文本称“5斤装39.9元”“坏果包赔，支持退货”，但未提供价格依据、售后规则或退换货政策。",
+      "action": "请提供价格依据、售后规则或退换货政策，确认承诺可执行。",
+      "locationHint": "文本中“5斤装39.9元，坏果包赔，支持退货”",
+      "id": "AI-M3",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "苹果，5斤装39.9元，坏果包赔，支持退货。",
+  "platforms": {
+    "xhs": "苹果5斤装39.9元，坏果包赔，支持退货。",
+    "douyin": "苹果5斤装39.9元，坏果包赔，支持退货。",
+    "wechat": "苹果5斤装39.9元，坏果包赔，支持退货。"
+  },
+  "usage": {
+    "promptTokens": 1288,
+    "completionTokens": 488,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.507745,
+    "remainingCny": 29.492255,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

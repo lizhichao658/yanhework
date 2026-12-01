@@ -1,0 +1,153 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "驼乳粉，一带一路签约项目，有相关省份优惠销售名额，改善肺结节、降血糖、降脂降压。",
+  "summary": "文本为驼乳粉宣传内容，宣称其为一带一路签约项目、有省份优惠名额，并声称可改善肺结节、降血糖、降脂降压；疗效表述缺乏证据支撑，项目与优惠信息真实性待核验。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "驼乳粉宣称疾病治疗相关功效",
+      "reason": "文本明确声称驼乳粉可改善肺结节、降血糖、降脂降压，属于普通食品宣称疾病治疗功效，无相关依据支撑。",
+      "riskLevel": "high",
+      "quote": "改善肺结节、降血糖、降脂降压。",
+      "locationHint": "文本后半句",
+      "suggestion": "删除疾病功效表述，仅保留有依据的基础产品信息。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 25,
+        "end": 40,
+        "label": "原文第 26 位起"
+      }
+    },
+    {
+      "title": "宣称一带一路签约项目身份",
+      "reason": "文本称驼乳粉为一带一路签约项目，需提供官方签约证明文件核验真实性。",
+      "riskLevel": "medium",
+      "quote": "一带一路签约项目",
+      "locationHint": "文本开头后段",
+      "suggestion": "未提供证明前删除该表述。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 4,
+        "end": 12,
+        "label": "原文第 5 位起"
+      }
+    },
+    {
+      "title": "声称有相关省份优惠销售名额",
+      "reason": "文本提及有相关省份优惠销售名额，需核验是否存在真实的省份相关优惠政策文件。",
+      "riskLevel": "medium",
+      "quote": "有相关省份优惠销售名额",
+      "locationHint": "文本中段",
+      "suggestion": "未提供政策文件前删除该表述。",
+      "id": "AI-F3",
+      "location": {
+        "type": "textRange",
+        "start": 13,
+        "end": 24,
+        "label": "原文第 14 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "一带一路签约项目真实性核验",
+      "reason": "需核实该驼乳粉是否真为一带一路签约项目，需提供官方签约合同、证书或主办部门证明。",
+      "action": "向商家索取一带一路项目相关官方证明材料，核验通过后方可保留该表述。",
+      "locationHint": "文本中一带一路签约项目相关表述",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "相关省份优惠销售名额政策核验",
+      "reason": "需核实是否存在相关省份针对该产品的真实优惠销售名额政策，需提供官方政策文件。",
+      "action": "向商家索取省份优惠政策相关文件，核验通过后方可保留该表述。",
+      "locationHint": "文本中有相关省份优惠销售名额相关表述",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "驼乳粉功效宣称依据核验",
+      "reason": "文本声称驼乳粉可改善肺结节、降血糖、降脂降压，需提供相关医学或功效检测证明材料。",
+      "action": "向商家索取产品功效检测报告或相关医学证明，无有效证明前不得宣称相关功效。",
+      "locationHint": "文本中改善肺结节、降血糖、降脂降压相关表述",
+      "id": "AI-M3",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "AI-S-INVALID0",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "AI-S-INVALID1",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "驼乳粉。",
+  "platforms": {
+    "xhs": "驼乳粉，日常可选购。",
+    "douyin": "驼乳粉。",
+    "wechat": "驼乳粉产品介绍。"
+  },
+  "usage": {
+    "promptTokens": 1290,
+    "completionTokens": 774,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.310978,
+    "remainingCny": 29.689021,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

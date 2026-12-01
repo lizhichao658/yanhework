@@ -1,0 +1,88 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "C咖牌氨基酸+白泥温和干净不紧绷双管洗面奶，销售第一，全国全网。",
+  "summary": "待审文本为C咖牌双管洗面奶的宣传语，核心风险为无依据的“销售第一，全国全网”绝对化排名表述，未提供对应数据来源、统计范围与时间区间证明。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "无依据的绝对化销售排名表述",
+      "reason": "原文宣称“销售第一，全国全网”，属于绝对化排名类表述，未提供对应的权威数据来源、统计范围、时间区间等证明材料，无法核实其真实性。",
+      "riskLevel": "high",
+      "quote": "销售第一，全国全网",
+      "locationHint": "文本末尾",
+      "suggestion": "删除该无依据的排名表述，仅保留产品基础属性描述。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 22,
+        "end": 31,
+        "label": "原文第 23 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "销售排名数据依据核验",
+      "reason": "“销售第一，全国全网”的表述需要提供对应的权威第三方统计报告、销售数据证明，明确统计的时间范围、地域范围、品类范围、数据来源机构，否则无法确认该表述的真实性。",
+      "action": "请商家提供该销售排名的完整证明材料，包括数据来源、统计周期、统计范围、出具机构资质，若无法提供则需删除该表述。",
+      "locationHint": "文本末尾",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "AI-S-INVALID0",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "C咖牌氨基酸+白泥温和干净不紧绷双管洗面奶。",
+  "platforms": {
+    "xhs": "C咖牌氨基酸+白泥双管洗面奶，温和清洁，洗完不紧绷。",
+    "douyin": "C咖氨基酸+白泥双管洗面奶，温和干净不紧绷。",
+    "wechat": "C咖牌氨基酸+白泥双管洗面奶，温和清洁，使用后不紧绷。"
+  },
+  "usage": {
+    "promptTokens": 1286,
+    "completionTokens": 458,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.437839,
+    "remainingCny": 29.562161,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

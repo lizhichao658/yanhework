@@ -7,7 +7,7 @@
 | 能力 | 状态 | 证据 |
 | --- | --- | --- |
 | AIGC 显式/隐式标识 | 代码与测试完成 | 4 条 UI 测试、`docs/aigc-compliance.md` |
-| 30–50 条案例评测 | 50 条标注集 + 基线完成，真实模型待 Key | `eval/cases.json` v1.1.0、`eval/report-rules.md`、C01 回放 |
+| 30–50 条案例评测 | 50 条标注集 + 规则基线 + 真实模型 50 例（temp=0，单次） | `eval/cases.json` v1.1.0、`eval/report-rules.md`、`eval/report-live-50-t0.md`、C01 回放 |
 | 公网 H5 入口 | 代码、截图、部署文件、离线评审演示（含 C01 真实模型回放）完成，公网 URL 待账号 | `web/`、`render.yaml`、`docs/deploy-h5.md` |
 | 多用户/云端案例 | 代码与 Mongo 集成测试完成，云开发控制台待建集合 | `server/cloud-cases.cjs`、`docs/cloud-cases.md` |
 | 法规 RAG | 登记、检索、注入、引用回验与降级完成 | `src/core/laws.json`、`server/law-*.cjs`、24 条相关测试 |
@@ -24,7 +24,7 @@
 - 50 条：31 条官方案例改编（2023 神医神药 12、2024 民生 11、2025 广告整治 8）+ 12 条构造 + 7 条合规负例；119 条 finding 标注 + 1 条 manual 标注。
 - 校验：`node eval/run-eval.mjs --validate`（id/场景/URL/标注句/负例）。
 - 规则层地板（不调模型）：召回 15/118=12.7%、精确率 15/19=78.9%、案例检出 13/43=30.2%、按案件去重 12/39=30.8%、合规负例误报 0/7。
-- C01 回放（真实云端结果）：召回 5/5=100%、精确率 5/12=41.7%、案例检出 1/1、K6 人工项未命中。
+- C01 回放（真实云端结果）：召回 5/5=100%、精确率 6/12=50.0%、案例检出 1/1、K6 人工项未命中。
 - 规则漏检清单：`docs/eval-gaps.md`（`npm run eval:gaps`），列出规则完全未覆盖的 30 个案例与类别，用于检查模型补充情况。
 - 真实 50 例：`node eval/run-eval.mjs --base-url ... --estimate` 预估约 0.15 元；需普通按量 ARK Key。
 - 说明：官方案例为案情改编，不是处罚决定书原文；2023/2025 案例已补 `penalty/decisionDate/authority`，4 组同一案件的不同宣传片段用 `source.variantOf` 标记；报告同时给“按用例”和“按案件去重”两种口径。
@@ -67,6 +67,8 @@ npm.cmd run docs:check      # 24 篇文档，检查链接/命令/本机路径
 - 已同步 `server/`、`miniprogram/`、`tests/`、`src/`、`eval/`、`web/`、`tools/`、`prompts/`、`docs/` 及根配置文件到 `07_工程与运行指引/01-完整源码`。
 - 同步后逐文件 SHA256 比对：0 处不一致；未复制 `node_modules`、`.env.local`、`assets`。
 - 交付源码无 `node_modules`，运行测试需在开发副本或先 `npm ci`。
+
+
 
 
 

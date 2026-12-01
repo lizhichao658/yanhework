@@ -1,0 +1,187 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "中考保过班，不过全额退费。\n命题组老师授课，内部资料。\n一对一辅导，提分30分以上。\n名额有限，今天报名立减2000。",
+  "summary": "文本宣传中考保过及全额退费，宣称命题组老师授课、内部资料、一对一辅导提分30分以上，并以名额有限、当天立减2000元促进报名。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "升学保过承诺与退费宣传",
+      "reason": "使用“保过”“不过全额退费”等承诺性表述，涉及教育培训效果保证，存在效果承诺风险。",
+      "riskLevel": "high",
+      "quote": "中考保过班，不过全额退费。",
+      "locationHint": "文本开头第一行",
+      "suggestion": "删除保过、退费承诺，改为中性服务介绍；如需说明收费规则，另行提供真实合同依据。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 0,
+        "end": 13,
+        "label": "原文第 1 位起"
+      }
+    },
+    {
+      "title": "师资与资料身份依据不足",
+      "reason": "宣称“命题组老师授课”“内部资料”，涉及特殊身份和未公开资料来源，当前没有授权或任职证明。",
+      "riskLevel": "high",
+      "quote": "命题组老师授课，内部资料。",
+      "locationHint": "文本第二行",
+      "suggestion": "删除该句，或在核验提供教师资质、来源授权、考试公开范围等材料后再决定是否保留。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 14,
+        "end": 27,
+        "label": "原文第 15 位起"
+      }
+    },
+    {
+      "title": "提分幅度宣传缺少依据",
+      "reason": "“提分30分以上”属于具体效果承诺，未见样本、统计口径或可验证依据。",
+      "riskLevel": "high",
+      "quote": "提分30分以上。",
+      "locationHint": "文本第三行后半段",
+      "suggestion": "删除该幅度承诺，仅保留已验证的辅导形式或服务内容。",
+      "id": "AI-F3",
+      "location": {
+        "type": "textRange",
+        "start": 34,
+        "end": 42,
+        "label": "原文第 35 位起"
+      }
+    },
+    {
+      "title": "优惠条件需核实真实性",
+      "reason": "“今天报名立减2000”涉及价格优惠，当前未见适用期限、对象、原价及核销规则。",
+      "riskLevel": "medium",
+      "quote": "名额有限，今天报名立减2000。",
+      "locationHint": "文本第四行",
+      "suggestion": "删除催促性表述；如需保留优惠，应补充真实有效期、适用范围和减免规则。",
+      "id": "AI-F4",
+      "location": {
+        "type": "textRange",
+        "start": 43,
+        "end": 59,
+        "label": "原文第 44 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "保过与退费承诺是否具备合同依据",
+      "reason": "文本中的“保过”“不过全额退费”需要真实服务合同、适用条件和退费规则支撑。",
+      "action": "要求提供课程合同样本、退费触发条件、已履行案例及资金保障说明，由人工判断是否可保留。",
+      "locationHint": "文本第一行",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "RIGHTS_OR_IDENTITY",
+      "title": "命题组老师与内部资料来源核实",
+      "reason": "“命题组老师”“内部资料”涉及教师身份、命题关联和资料来源授权。",
+      "action": "要求提供教师资质证明、单位授权或公开资料来源说明，未核验前不作事实背书。",
+      "locationHint": "文本第二行",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "提分幅度数据依据核验",
+      "reason": "“提分30分以上”需要历史样本、统计口径、时间范围和可溯源数据。",
+      "action": "要求提供统计报告或案例明细，未提供前删除该效果承诺。",
+      "locationHint": "文本第三行",
+      "id": "AI-M3",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "优惠活动真实性与期限核验",
+      "reason": "“名额有限”“今天报名立减2000”需核实名额数量、优惠起止时间、适用对象和核销条件。",
+      "action": "要求提供活动方案及价格依据，人工确认后再决定是否改写保留。",
+      "locationHint": "文本第四行",
+      "id": "AI-M4",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [
+    {
+      "violationId": "",
+      "original": "中考保过班，不过全额退费。",
+      "replacement": "中考辅导课程。",
+      "reason": "删除保过与退费承诺，仅保留经核验的课程品类。",
+      "id": "AI-S1"
+    },
+    {
+      "violationId": "",
+      "original": "命题组老师授课，内部资料。",
+      "replacement": "授课师资及资料使用以实际课程安排为准。",
+      "reason": "在资质与来源未核验前，不作命题组或内部资料的事实表述。",
+      "id": "AI-S2"
+    },
+    {
+      "violationId": "",
+      "original": "一对一辅导，提分30分以上。",
+      "replacement": "提供一对一辅导服务。",
+      "reason": "删除具体提分幅度承诺，仅保留辅导形式。",
+      "id": "AI-S3"
+    },
+    {
+      "violationId": "",
+      "original": "名额有限，今天报名立减2000。",
+      "replacement": "报名相关安排以课程说明为准。",
+      "reason": "删除未经核实的限时优惠和催促报名表述。",
+      "id": "AI-S4"
+    }
+  ],
+  "rewrittenText": "中考辅导课程\n提供一对一辅导服务\n授课师资及资料使用以实际课程安排为准\n报名相关安排以课程说明为准",
+  "platforms": {
+    "xhs": "中考辅导课程，提供一对一辅导服务，师资与资料使用以实际安排为准，报名安排以课程说明为准。",
+    "douyin": "中考辅导课程，提供一对一辅导服务；师资、资料与报名安排均以课程说明为准。",
+    "wechat": "中考辅导课程提供一对一辅导服务，具体师资、资料及报名安排以课程说明为准。"
+  },
+  "usage": {
+    "promptTokens": 1310,
+    "completionTokens": 1077,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.255865,
+    "remainingCny": 29.744135,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

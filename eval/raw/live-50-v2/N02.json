@@ -1,0 +1,61 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "潍坊风筝制作技艺是本地传统手工艺，本店提供体验课程，材料费30元，需提前预约。",
+  "summary": "待审文本介绍潍坊风筝制作技艺体验课程，标注材料费30元并提示需提前预约。文本未提供店家与该技艺的具体关联材料。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [],
+  "manualChecks": [
+    {
+      "reasonCode": "RIGHTS_OR_IDENTITY",
+      "title": "需核验店家与潍坊风筝制作技艺的关联资质",
+      "reason": "文本提到该技艺为本地传统手工艺，但未说明店家是否为该非遗项目的保护单位、传承点或获授权的体验机构，目前无对应证明材料。",
+      "action": "请提供店家与潍坊风筝制作技艺相关的授权文件、传承资质证明或官方背书材料，确认后再发布相关体验宣传。",
+      "locationHint": "全文",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "潍坊风筝制作技艺是本地传统手工艺。本店提供相关体验课程，材料费30元，需提前预约。相关资质信息待核验后可补充展示。",
+  "platforms": {
+    "xhs": "潍坊风筝制作技艺体验来啦✨ 材料费30元，需要提前预约哦~ 具体资质可咨询店家了解。",
+    "douyin": "想体验潍坊风筝制作？本店开设相关体验课程，材料费30元，记得提前预约~",
+    "wechat": "【体验通知】潍坊风筝制作技艺体验课接受预约啦，材料费30元，有需要的朋友请提前联系预约。"
+  },
+  "usage": {
+    "promptTokens": 1289,
+    "completionTokens": 333,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.359297,
+    "remainingCny": 29.640703,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

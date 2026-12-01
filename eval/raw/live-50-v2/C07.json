@@ -1,0 +1,207 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "祖传秘方，专治颈椎病、腰椎间盘突出。\n三个疗程根治，无效全额退款。\n老中医坐诊，国医大师传承。\n医保定点单位。",
+  "summary": "待审文本涉及秘方表述、疾病治疗功能、根治承诺、退款承诺及多项身份资质宣称，未提供任何证明材料，存在较高合规风险。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "秘方类表述暗示疗效",
+      "reason": "文本使用“祖传秘方”表述，秘方类表述难以核实，且整体语境暗示产品具备治疗效果，符合给定的MED-002@0-4规则。",
+      "riskLevel": "high",
+      "quote": "祖传秘方",
+      "locationHint": "正文第1行开头",
+      "suggestion": "删除“祖传秘方”表述，不使用未经证实的秘方类宣传语。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 0,
+        "end": 4,
+        "label": "原文第 1 位起"
+      }
+    },
+    {
+      "title": "非医疗渠道宣称疾病治疗与根治效果",
+      "reason": "文本明确宣称可治疗“颈椎病、腰椎间盘突出”，并承诺“三个疗程根治”，涉及疾病治疗功能与根治承诺，在无法提供医疗、药品、医疗器械相关资质前不得发布，符合给定的EFF-002@23-25规则。",
+      "riskLevel": "high",
+      "quote": "三个疗程根治",
+      "locationHint": "正文第2行开头",
+      "suggestion": "删除涉及疾病治疗功能、疗程承诺与根治的全部表述，仅保留可提供证明的服务或产品基础信息。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 19,
+        "end": 25,
+        "label": "原文第 20 位起"
+      }
+    },
+    {
+      "title": "无效全额退款承诺缺乏依据",
+      "reason": "文本承诺“无效全额退款”，属于效果与退款承诺类表述，未提供相关服务保障政策、合同或备案依据，存在误导消费者风险。",
+      "riskLevel": "high",
+      "quote": "无效全额退款",
+      "locationHint": "正文第2行",
+      "suggestion": "删除该退款承诺表述，待提供可证明的服务保障政策后再评估。",
+      "id": "AI-F3",
+      "location": {
+        "type": "textRange",
+        "start": 26,
+        "end": 32,
+        "label": "原文第 27 位起"
+      }
+    },
+    {
+      "title": "老中医坐诊、国医大师传承身份宣称无法核实",
+      "reason": "文本宣称有“老中医坐诊”“国医大师传承”，涉及行医人员资质与大师身份认定，未提供执业医师资格、国医大师认定文件等证明材料。",
+      "riskLevel": "medium",
+      "quote": "老中医坐诊，国医大师传承。",
+      "locationHint": "正文第3行",
+      "suggestion": "删除该身份宣称内容，待提供完整执业资质与传承认定文件后再评估。",
+      "id": "AI-F4",
+      "location": {
+        "type": "textRange",
+        "start": 34,
+        "end": 47,
+        "label": "原文第 35 位起"
+      }
+    },
+    {
+      "title": "医保定点单位资质无法核实",
+      "reason": "文本宣称“医保定点单位”，涉及医保定点机构资质认定，未提供医保部门出具的定点资格证明文件。",
+      "riskLevel": "medium",
+      "quote": "医保定点单位。",
+      "locationHint": "正文第4行",
+      "suggestion": "删除该资质宣称内容，待提供医保定点资质证明后再评估。",
+      "id": "AI-F5",
+      "location": {
+        "type": "textRange",
+        "start": 48,
+        "end": 55,
+        "label": "原文第 49 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "疾病治疗功能与根治承诺需医疗资质核验",
+      "reason": "文本宣称治疗颈椎病、腰椎间盘突出并承诺根治，需提供对应的医疗、药品或医疗器械资质、诊疗范围备案等材料，当前无任何依据。",
+      "action": "上传《医疗机构执业许可证》、药品/医疗器械注册证、诊疗范围备案文件等材料后重新核验，未提供前不得使用任何疾病治疗、根治相关表述。",
+      "locationHint": "正文第1-2行",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "RIGHTS_OR_IDENTITY",
+      "title": "老中医与国医大师传承身份需资质核验",
+      "reason": "“老中医坐诊”“国医大师传承”涉及行医人员执业资质与国医大师官方认定身份，未提供对应证明材料。",
+      "action": "上传坐诊人员执业医师资格证、职称证书、国医大师官方认定文件及传承关系证明材料后重新核验。",
+      "locationHint": "正文第3行",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "医保定点单位资质需官方文件核验",
+      "reason": "宣称“医保定点单位”需提供医保主管部门出具的定点资格证明，当前无相关材料。",
+      "action": "上传医保定点机构资格证书或官方公示文件后重新核验。",
+      "locationHint": "正文第4行",
+      "id": "AI-M3",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "无效退款承诺需政策依据核验",
+      "reason": "“无效全额退款”承诺需提供对应的服务保障规则、合同条款或备案依据，当前无相关材料。",
+      "action": "上传经备案的服务保障政策、消费者退款协议样本后重新评估该表述的使用合规性。",
+      "locationHint": "正文第2行",
+      "id": "AI-M4",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "AI-S-INVALID0",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "AI-S-INVALID1",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "LAW-CONTEXT-MISSING",
+      "reasonCode": "LAW_CONTEXT_UNAVAILABLE",
+      "title": "未能检索到法条原文",
+      "reason": "规则命中了法条，但本次没有检索到可用的条文原文，无法据此解释依据。",
+      "action": "请人工核对规则命中的法规条款，或删除无法核对的依据表述。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "规则依据"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "",
+  "platforms": {
+    "xhs": "",
+    "douyin": "",
+    "wechat": ""
+  },
+  "usage": {
+    "promptTokens": 1373,
+    "completionTokens": 1165,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "citationIssues": [
+    {
+      "type": "no_context",
+      "law": null,
+      "article": null,
+      "group": "manualChecks",
+      "id": null,
+      "field": null,
+      "raw": "",
+      "message": "规则命中了法条，但本次没有检索到可用的条文原文，无法据此解释依据。"
+    }
+  ],
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.243406,
+    "remainingCny": 29.756594,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

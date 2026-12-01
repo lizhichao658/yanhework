@@ -1,0 +1,100 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "ICL晶体植入术，不切削角膜，保留眼部完整结构，舒适安全，可防紫外线。",
+  "summary": "待审文本为ICL晶体植入术的医疗相关宣传语，未提供任何规则、资质证明或产品说明材料，无法核实其医疗宣传表述的合规性与事实准确性。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "医疗效果与安全性表述缺乏依据",
+      "reason": "文本中“舒适安全”“可防紫外线”属于医疗效果与安全性承诺类表述，未提供对应的临床验证材料、产品说明书或资质证明，无法确认表述的真实性与合规性。",
+      "riskLevel": "high",
+      "quote": "舒适安全，可防紫外线",
+      "locationHint": "文本后半段",
+      "suggestion": "删除无依据的效果与安全性承诺表述，待补充相关证明材料后再评估是否可保留。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 24,
+        "end": 34,
+        "label": "原文第 25 位起"
+      }
+    },
+    {
+      "title": "手术原理表述缺乏依据",
+      "reason": "文本中“不切削角膜，保留眼部完整结构”属于手术原理类事实表述，未提供对应的手术说明材料或临床依据，无法确认表述的准确性。",
+      "riskLevel": "medium",
+      "quote": "不切削角膜，保留眼部完整结构",
+      "locationHint": "文本前半段",
+      "suggestion": "删除无依据的手术原理表述，待补充相关证明材料后再评估是否可保留。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 9,
+        "end": 23,
+        "label": "原文第 10 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "医疗宣传资质与效果依据待核验",
+      "reason": "本次未提供任何审核规则、ICL晶体植入术相关的资质证明、产品说明书、临床验证材料，无法判断该医疗宣传内容是否符合相关规定，也无法确认各项表述的真实性。",
+      "action": "请提供ICL晶体植入术的相关资质证明、产品说明书、临床验证材料以及适用的审核规则，再进行合规性核验。",
+      "locationHint": "全文",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [
+    {
+      "violationId": "",
+      "original": "不切削角膜，保留眼部完整结构，舒适安全，可防紫外线。",
+      "replacement": "ICL晶体植入术相关信息可咨询专业医疗机构。",
+      "reason": "删除无依据的手术原理、效果与安全性承诺表述，仅保留引导咨询的中性内容，待补充证明材料后再评估是否可添加其他表述。",
+      "id": "AI-S1"
+    }
+  ],
+  "rewrittenText": "ICL晶体植入术相关信息可咨询专业医疗机构。",
+  "platforms": {
+    "xhs": "想了解ICL晶体植入术的相关内容，建议咨询专业医疗机构获取准确信息。",
+    "douyin": "ICL晶体植入术相关问题，可咨询专业医疗机构了解详情。",
+    "wechat": "如需了解ICL晶体植入术的相关信息，建议咨询专业医疗机构。"
+  },
+  "usage": {
+    "promptTokens": 1287,
+    "completionTokens": 602,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.498605,
+    "remainingCny": 29.501395,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

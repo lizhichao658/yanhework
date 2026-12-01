@@ -36,3 +36,5 @@ release/
 
 deck/_pages/
 
+eval/_*.md
+eval/_*.json

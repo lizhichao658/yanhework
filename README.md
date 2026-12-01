@@ -11,7 +11,7 @@
 | `demo/index.html` | 离线评审演示，四组样例（含 C01 真实模型回放），双击即可，不联网、不调用模型 |
 | `docs/capability-boundary.pdf` | 两页能力边界：能做什么、不做什么、证据到哪一步 |
 | `deck/言合-答辩-8页.pdf` | 8 页评审 deck |
-| `eval/README.md` | 50 例标注集、规则层基线、复现命令 |
+| `eval/README.md` | 50 例标注集、规则层基线、真实模型 50 例（temperature=0）结果与口径 |
 | `docs/competition-evidence.md` | 五项能力的证据、命令与缺口 |
 
 静态评审站（已上线）：<https://lizhichao658.github.io/yanhework/>。
@@ -45,7 +45,7 @@ node eval/run-eval.mjs --base-url http://127.0.0.1:8009 --limit 12
 
 ## 边界（必读）
 
-- 50 例真实模型评测尚未运行，规则层 12.7% 召回是地板，不是模型效果；
+- 50 例真实模型已跑一次（temperature=0）：召回 82.2%、案例检出 95.3%，但只有单次结果，不能当稳定区间；规则层 12.7% 召回是地板；
 - 真实模型公网 H5 需 Render + ARK Key，仓库内有 `render.yaml` / `Dockerfile`；
 - 云端案例需在云开发控制台创建 `yanhe_cases` 集合与 `owner + updatedAt` 索引；
 - 官方案例为监管公开案例的案情改编，不是处罚决定书原文。
@@ -59,3 +59,5 @@ node eval/run-eval.mjs --base-url http://127.0.0.1:8009 --limit 12
 - `docs/cloud-cases.md`：云端案例数据模型与接口
 - `docs/testing.md`：测试与冷启动复现
 - `docs/roadmap.md`：五项能力状态与下一步
+
+

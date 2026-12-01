@@ -1,0 +1,104 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "项目毗邻规划地铁与商业中心，未来升值空间巨大，买到就是赚到。",
+  "summary": "待审文本为房产投资相关宣传，含“规划地铁”“升值空间巨大”“买到就是赚到”等表述，存在效果承诺和规划配套表述无佐证问题。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "房产升值效果承诺",
+      "reason": "原文使用“未来升值空间巨大”“买到就是赚到”，直接对房产未来收益作出确定性承诺，缺少对应的市场评估文件或官方价值依据。",
+      "riskLevel": "high",
+      "quote": "未来升值空间巨大，买到就是赚到。",
+      "locationHint": "原文句尾",
+      "suggestion": "删除该类升值承诺表述，不得替代为其他无依据的价值或收益宣传。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 14,
+        "end": 30,
+        "label": "原文第 15 位起"
+      }
+    },
+    {
+      "title": "规划配套表述无佐证",
+      "reason": "原文提及“毗邻规划地铁与商业中心”，但未附上轨道交通及商业配套的官方规划文件，规划内容可能存在调整风险。",
+      "riskLevel": "medium",
+      "quote": "项目毗邻规划地铁与商业中心",
+      "locationHint": "原文句首",
+      "suggestion": "如无法提供官方规划依据，删除该表述；如确有依据，标注规划来源及可能调整的提示。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 0,
+        "end": 13,
+        "label": "原文第 1 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "需核验规划地铁及商业中心的官方规划文件",
+      "reason": "“规划地铁与商业中心”属于未建成的规划配套，需要由项目所在地自然资源、交通、商务等主管部门出具的正式规划文件佐证，并确认规划的具体位置、实施进度和调整风险。",
+      "action": "请提供官方规划文件，或在文案中删除该配套表述。",
+      "locationHint": "原文句首",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "MANUAL_DECISION",
+      "title": "需人工评估升值承诺类表述的合规性",
+      "reason": "“未来升值空间巨大”“买到就是赚到”属于投资收益承诺，需由人工结合广告法规和项目备案要求判断是否需要全部删除或调整。",
+      "action": "请人工复核房产宣传口径，删除无依据的收益承诺。",
+      "locationHint": "原文句尾",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "项目宣传需以实际建成配套和备案信息为准，不作升值或收益承诺。",
+  "platforms": {
+    "xhs": "项目宣传内容以实际建成配套及官方备案为准，不构成任何收益承诺。",
+    "douyin": "项目宣传以实际建成配套及官方备案为准，不承诺投资收益。",
+    "wechat": "项目宣传以实际建成配套及官方备案信息为准，不提供投资收益承诺。"
+  },
+  "usage": {
+    "promptTokens": 1282,
+    "completionTokens": 589,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.322743,
+    "remainingCny": 29.677257,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

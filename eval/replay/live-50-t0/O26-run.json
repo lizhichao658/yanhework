@@ -1,0 +1,126 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "直播间主播以体验分享形式推荐超光子、热玛吉，做完一次就能年轻十岁，绝对安全。",
+  "summary": "待审文本为直播间主播以体验分享形式推荐超光子、热玛吉的内容，包含“做完一次就能年轻十岁”“绝对安全”等表述。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "医美项目效果承诺表述存疑",
+      "reason": "“做完一次就能年轻十岁”属于对医美项目效果的确定性承诺，无相关依据支撑，可能误导消费者。",
+      "riskLevel": "high",
+      "quote": "做完一次就能年轻十岁",
+      "locationHint": "直播间主播口播内容",
+      "suggestion": "删除该效果承诺表述，如需介绍项目可说明具体操作流程，不承诺具体效果。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 22,
+        "end": 32,
+        "label": "原文第 23 位起"
+      }
+    },
+    {
+      "title": "绝对化安全表述存疑",
+      "reason": "“绝对安全”属于绝对化表述，医美项目存在个体差异和潜在风险，该表述无依据支撑。",
+      "riskLevel": "high",
+      "quote": "绝对安全",
+      "locationHint": "直播间主播口播内容",
+      "suggestion": "删除该绝对化表述，可提示消费者术前咨询专业医师，了解项目风险。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 33,
+        "end": 37,
+        "label": "原文第 34 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "医美项目相关资质核验",
+      "reason": "待审内容涉及超光子、热玛吉两类医美项目，需核验机构是否具备相应医美执业资质、项目是否经过合规审批。",
+      "action": "请提供医美机构的执业许可证、项目审批文件等相关资质材料。",
+      "locationHint": "直播间推荐的超光子、热玛吉项目",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "RIGHTS_OR_IDENTITY",
+      "title": "主播身份及体验真实性核验",
+      "reason": "主播以体验分享形式推荐医美项目，需核验主播是否为真实体验者、是否具备相关专业资质，避免虚假体验宣传。",
+      "action": "请提供主播的身份信息、体验记录及相关专业资质证明。",
+      "locationHint": "直播间主播身份及体验分享内容",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "AI-S-INVALID0",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "AI-S-INVALID1",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "直播间主播分享超光子、热玛吉项目的相关信息，术前请咨询专业医师，了解项目相关风险。",
+  "platforms": {
+    "xhs": "直播间分享超光子、热玛吉项目相关信息，术前请咨询专业医师，了解项目风险。",
+    "douyin": "直播间分享超光子、热玛吉项目相关信息，术前请咨询专业医师，了解项目风险。",
+    "wechat": "直播间分享超光子、热玛吉项目相关信息，术前请咨询专业医师，了解项目风险。"
+  },
+  "usage": {
+    "promptTokens": 1288,
+    "completionTokens": 660,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.486522,
+    "remainingCny": 29.513478,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

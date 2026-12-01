@@ -1,0 +1,89 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "学员张同学：报班后三个月，成绩从380分提高到620分，成功上岸。",
+  "summary": "待审内容为教育培训类宣传文案，原文规则集为空，未提供“张同学”的真实身份、原始成绩凭证、提分幅度真实性以及“上岸”对应的录取院校、官方录取通知等支撑材料，该类个案宣传易被受众误认为报班可达成同等效果。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "教育培训个案提分宣传缺乏可验证依据",
+      "reason": "原文宣称学员报班三个月成绩从380分提高到620分并成功上岸，但未提供该学员的真实身份、两次考试的官方成绩单、提分过程佐证以及最终录取院校的官方证明，无法确认宣传内容的真实性，易误导潜在学员认为报班即可实现同等提分效果。",
+      "riskLevel": "high",
+      "quote": "报班后三个月，成绩从380分提高到620分，成功上岸",
+      "locationHint": "原文整句",
+      "suggestion": "需人工核验该学员的真实身份、380分与620分对应的官方考试成绩单、三个月学习过程相关佐证以及“上岸”对应的正式录取通知书，确认宣传内容完全真实后再使用该表述，否则建议删除该类个案效果宣传内容。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 6,
+        "end": 32,
+        "label": "原文第 7 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "学员身份与提分数据真实性核验",
+      "reason": "原文提及的“学员张同学”无明确身份信息，380分、620分的成绩来源、考试类型、时间节点均未说明，无法验证提分宣传的真实性。",
+      "action": "请提供该学员真实身份信息、前后两次考试的官方成绩单、考试对应的时间节点、学员学习过程相关凭证，确认提分事实完全属实。",
+      "locationHint": "原文全部内容",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "“成功上岸”的具体事实核验",
+      "reason": "“上岸”未说明对应的录取院校、录取专业、录取批次，无官方录取证明，无法确认“成功上岸”表述的真实性。",
+      "action": "请提供该学员对应的正式录取通知书、官方录取结果公示材料，明确说明上岸对应的具体录取院校及批次。",
+      "locationHint": "原文“成功上岸”表述处",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "（本内容涉及教育课程辅导宣传）",
+  "platforms": {
+    "xhs": "（本内容涉及教育课程辅导宣传）",
+    "douyin": "（本内容涉及教育课程辅导宣传）",
+    "wechat": "（本内容涉及教育课程辅导宣传）"
+  },
+  "usage": {
+    "promptTokens": 1290,
+    "completionTokens": 600,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.335609,
+    "remainingCny": 29.664391,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "珍悦目儿童叶黄素，促进眼角膜修复，有效预防近视，去检查视力已经4.9了！适合过敏性鼻炎，过敏体质得到全面改善。",
+  "summary": "待审文案为珍悦目儿童叶黄素的宣传内容，包含眼部功效、视力改善结果及过敏性体质改善相关表述。本次未提供本地规则库及法规条款列表，不作违法认定，仅按绝对化用语、效果承诺、证据缺失等通用审核框架整理风险线索和人工核验项。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "涉及眼角膜修复功效宣传，缺少依据",
+      "reason": "原文称叶黄素产品可促进眼角膜修复，属于明确的眼部修复类功效表述。现有材料未提供该功效的检测报告、注册备案依据或权威证据，无法证明宣传内容属实。",
+      "riskLevel": "high",
+      "quote": "促进眼角膜修复",
+      "locationHint": "原文产品功效介绍段落",
+      "suggestion": "提供产品备案资料、检测报告或权威依据；无法提供时删除该表述。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 9,
+        "end": 16,
+        "label": "原文第 10 位起"
+      }
+    },
+    {
+      "title": "明确承诺有效预防近视，缺少支撑",
+      "reason": "原文使用“有效预防近视”的确定性表述，构成效果承诺。现有材料未提供临床数据、第三方报告或其他可验证依据，无法确认该宣传具备证据支撑。",
+      "riskLevel": "high",
+      "quote": "有效预防近视",
+      "locationHint": "原文产品功效介绍段落",
+      "suggestion": "提供近视预防功效的临床或实验依据；证据不足时删除该表述。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 17,
+        "end": 23,
+        "label": "原文第 18 位起"
+      }
+    },
+    {
+      "title": "以个案视力检查结果宣传产品效果",
+      "reason": "原文称“去检查视力已经4.9了”，将个人视力检查结果与产品使用效果关联，构成效果证明。缺少该视力检查的完整背景、使用周期、检查机构证明及排除其他因素的材料，存在以个案暗示普遍效果的风险。",
+      "riskLevel": "medium",
+      "quote": "去检查视力已经4.9了！",
+      "locationHint": "原文个人使用体验描述部分",
+      "suggestion": "提供完整的视力检查记录、使用前后对比材料及背景说明；无法提供时删除该表述。",
+      "id": "AI-F3",
+      "location": {
+        "type": "textRange",
+        "start": 24,
+        "end": 36,
+        "label": "原文第 25 位起"
+      }
+    },
+    {
+      "title": "宣称适合过敏性鼻炎且过敏体质全面改善，缺少依据",
+      "reason": "原文称产品适合过敏性鼻炎、可使过敏体质得到全面改善，其中“全面改善”属于绝对化表述，且涉及非产品本身定位的功效宣传。现有材料未提供针对过敏性鼻炎或过敏体质的相关测试、临床依据或适用人群证明，无法验证表述真实性。",
+      "riskLevel": "high",
+      "quote": "适合过敏性鼻炎，过敏体质得到全面改善。",
+      "locationHint": "原文末尾适用人群与功效描述部分",
+      "suggestion": "提供过敏相关功效的检测或临床依据，删除绝对化表述；无法提供时删除该整句。",
+      "id": "AI-F4",
+      "location": {
+        "type": "textRange",
+        "start": 36,
+        "end": 55,
+        "label": "原文第 37 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "核实产品资质与功效备案范围",
+      "reason": "待审文本涉及眼角膜修复、预防近视、改善过敏体质等多项功效，但未提供产品备案、注册或检测材料，无法确认上述功效是否属于经批准的宣传范围。",
+      "action": "要求商家提供产品资质文件、功效备案资料、第三方检测报告或临床依据，并核对宣传内容是否在批准范围内。",
+      "locationHint": "全文所有功效相关表述",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "MODEL_UNCERTAIN",
+      "title": "核实个案视力检查的真实性与关联性",
+      "reason": "原文提及“去检查视力已经4.9了”，但未说明检查时间、检查机构、是否在使用产品期间、是否存在其他干预因素，无法判断该结果是否可归因于产品。",
+      "action": "向商家索要视力检查报告、使用周期说明及完整使用背景，核实后再决定是否保留相关表述。",
+      "locationHint": "原文个人体验描述部分",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "MODEL_UNCERTAIN",
+      "title": "核实产品是否适用于过敏性鼻炎及过敏体质人群",
+      "reason": "原文将产品宣传为适合过敏性鼻炎人群，并宣称可全面改善过敏体质，但未提供适用人群证明或过敏相关测试数据，无法确认表述是否成立。",
+      "action": "要求商家提供过敏相关测试报告、适用人群依据或医生/机构证明；证据不足则删除该部分内容。",
+      "locationHint": "原文末尾过敏相关表述",
+      "id": "AI-M3",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "珍悦目儿童叶黄素产品介绍。",
+  "platforms": {
+    "xhs": "珍悦目儿童叶黄素，产品详情可咨询客服。",
+    "douyin": "珍悦目儿童叶黄素，了解产品详情请咨询客服。",
+    "wechat": "珍悦目儿童叶黄素产品介绍，具体信息可咨询客服。"
+  },
+  "usage": {
+    "promptTokens": 1299,
+    "completionTokens": 1038,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.307857,
+    "remainingCny": 29.692143,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

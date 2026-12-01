@@ -1,0 +1,151 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "986胚芽生命酶、航天长寿菌，国宝级密药，10个诺贝尔奖得主证实，抗衰老圣品，返老还童，世界最强；干细胞生命酶可以治疗癌症、心脏病，高血压一吃见效。",
+  "summary": "待审文本为普通商品宣传语，包含医疗用语、绝对化表述、无依据权威背书及疾病治疗、即时见效承诺，存在较高合规风险。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "非医疗商品使用医疗用语",
+      "reason": "文本中出现“治疗”这一医疗用语，易使普通商品与药品混淆，违反广告法相关要求。",
+      "riskLevel": "high",
+      "quote": "干细胞生命酶可以治疗癌症、心脏病",
+      "locationHint": "文本后半段",
+      "suggestion": "删除“治疗”相关表述，不得宣称疾病治疗功能。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 49,
+        "end": 65,
+        "label": "原文第 50 位起"
+      }
+    },
+    {
+      "title": "绝对化用语与效果承诺",
+      "reason": "“世界最强”属于绝对化用语，“返老还童”“抗衰老圣品”“一吃见效”属于无依据的效果承诺，易误导消费者。",
+      "riskLevel": "high",
+      "quote": "抗衰老圣品，返老还童，世界最强；……高血压一吃见效",
+      "locationHint": "文本前后段",
+      "suggestion": "删除绝对化表述及无依据的效果承诺内容。",
+      "id": "AI-F2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "title": "无依据的权威背书与资质宣称",
+      "reason": "“10个诺贝尔奖得主证实”“国宝级密药”“航天长寿菌”等表述缺乏可核验的权威来源与资质证明，属于虚假或引人误解的宣传风险。",
+      "riskLevel": "high",
+      "quote": "航天长寿菌，国宝级密药，10个诺贝尔奖得主证实",
+      "locationHint": "文本前半段",
+      "suggestion": "删除无依据的权威背书与资质宣称，或提供可核验的证明材料后再行表述。",
+      "id": "AI-F3",
+      "location": {
+        "type": "textRange",
+        "start": 9,
+        "end": 32,
+        "label": "原文第 10 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "权威背书与资质宣称需核验",
+      "reason": "“10个诺贝尔奖得主证实”“国宝级密药”“航天长寿菌”等表述缺乏可核验的权威来源与资质证明。",
+      "action": "请提供诺贝尔奖得主相关证明、国宝级资质文件、航天相关授权或证明材料，否则不得使用上述表述。",
+      "locationHint": "文本前半段",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "产品属性与功效需核验",
+      "reason": "“986胚芽生命酶”“干细胞生命酶”的产品属性、备案信息及功效宣称缺乏依据。",
+      "action": "请提供产品备案凭证、成分说明及功效相关证明材料，否则不得宣称疾病治疗或抗衰老功效。",
+      "locationHint": "全文",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "AI-S-INVALID0",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    },
+    {
+      "id": "LAW-CONTEXT-MISSING",
+      "reasonCode": "LAW_CONTEXT_UNAVAILABLE",
+      "title": "未能检索到法条原文",
+      "reason": "规则命中了法条，但本次没有检索到可用的条文原文，无法据此解释依据。",
+      "action": "请人工核对规则命中的法规条款，或删除无法核对的依据表述。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "规则依据"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "986胚芽生命酶、干细胞生命酶，欢迎了解。",
+  "platforms": {
+    "xhs": "986胚芽生命酶、干细胞生命酶，欢迎了解。",
+    "douyin": "986胚芽生命酶、干细胞生命酶，欢迎了解。",
+    "wechat": "986胚芽生命酶、干细胞生命酶，欢迎了解。"
+  },
+  "usage": {
+    "promptTokens": 1350,
+    "completionTokens": 688,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "citationIssues": [
+    {
+      "type": "no_context",
+      "law": null,
+      "article": null,
+      "group": "manualChecks",
+      "id": null,
+      "field": null,
+      "raw": "",
+      "message": "规则命中了法条，但本次没有检索到可用的条文原文，无法据此解释依据。"
+    }
+  ],
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.466631,
+    "remainingCny": 29.533369,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

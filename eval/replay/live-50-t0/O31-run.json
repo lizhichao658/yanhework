@@ -1,0 +1,77 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "骆驼奶粉，降血糖、调理三高，糖尿病人群放心喝。",
+  "summary": "待审文本为骆驼奶粉的功效宣传内容，宣称该产品可降血糖、调理三高，且糖尿病人群可放心饮用，未提供任何相关功效证明材料，存在普通食品宣称疾病治疗、保健功效的高风险。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "普通食品宣称疾病治疗与保健功效",
+      "reason": "骆驼奶粉属于普通食品，原文宣称其具有降血糖、调理三高的疾病治疗功效，同时引导糖尿病人群放心饮用，属于普通食品宣传医疗、保健功效的违规情形，无任何相关证明材料支撑该表述。",
+      "riskLevel": "high",
+      "quote": "降血糖、调理三高，糖尿病人群放心喝。",
+      "locationHint": "原文正文功效宣传部分",
+      "suggestion": "删除所有涉及疾病治疗、保健功效的表述，仅保留产品基础名称信息，不得针对特定疾病人群做饮用引导。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 5,
+        "end": 23,
+        "label": "原文第 6 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "产品功效宣称无有效证明材料",
+      "reason": "原文宣称骆驼奶粉可降血糖、调理三高，且适合糖尿病人群饮用，未提供该产品的保健食品批文、疾病相关功效的权威检测报告或临床验证材料，无法证实上述功效表述的真实性。",
+      "action": "请商家提供该产品的食品生产资质、产品属性证明（普通食品/保健食品），若宣称功效需提供对应的权威功效检测报告、保健食品蓝帽批文等材料，否则不得使用相关功效表述。",
+      "locationHint": "原文功效宣传语句部分",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "骆驼奶粉。",
+  "platforms": {
+    "xhs": "骆驼奶粉。",
+    "douyin": "骆驼奶粉。",
+    "wechat": "骆驼奶粉。"
+  },
+  "usage": {
+    "promptTokens": 1280,
+    "completionTokens": 409,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.500733,
+    "remainingCny": 29.499267,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

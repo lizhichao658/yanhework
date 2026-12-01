@@ -1,0 +1,177 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "清仓大甩卖，全场1折起。\n原价999元，现价99元。\n最后一天，错过再等一年。\n假一赔十，支持专柜验货。",
+  "summary": "该素材为清仓促销文案，涉及原价、限时表述及赔付承诺，需核验价格依据与促销期限真实性。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "“原价999元”的价格依据存疑",
+      "reason": "文案标注原价999元，但未提供该价格为促销前七日内实际成交最低价格的证明材料，存在虚构原价构成价格欺诈的风险。",
+      "riskLevel": "high",
+      "quote": "原价999元",
+      "locationHint": "文案第2行",
+      "suggestion": "提供该商品促销前七日的实际成交价格凭证，若无法提供则删除原价表述，仅保留经核实的当前售价信息。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 13,
+        "end": 19,
+        "label": "原文第 14 位起"
+      }
+    },
+    {
+      "title": "“最后一天，错过再等一年”的限时表述真实性存疑",
+      "reason": "文案以“最后一天”作为限时促销的催促话术，若促销期限实际长于一天，属于虚假的限时宣传，存在诱导消费者冲动消费的风险。",
+      "riskLevel": "medium",
+      "quote": "最后一天，错过再等一年",
+      "locationHint": "文案第3行",
+      "suggestion": "提供本次清仓活动的真实起止时间证明，若无法证明为最后一天，则删除该限时表述，改为客观说明活动周期。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 27,
+        "end": 38,
+        "label": "原文第 28 位起"
+      }
+    },
+    {
+      "title": "“假一赔十，支持专柜验货”的售后承诺与身份依据存疑",
+      "reason": "文案承诺假一赔十并支持专柜验货，但未明确品牌授权资质、专柜归属以及该售后承诺的具体规则，存在承诺无法兑现、品牌资质不明的风险。",
+      "riskLevel": "low",
+      "quote": "假一赔十，支持专柜验货",
+      "locationHint": "文案第4行",
+      "suggestion": "提供品牌授权文件、专柜合作证明以及假一赔十的具体执行规则，若无法提供则删除该类承诺表述。",
+      "id": "AI-F3",
+      "location": {
+        "type": "textRange",
+        "start": 40,
+        "end": 51,
+        "label": "原文第 41 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "“原价999元”的成交依据待核验",
+      "reason": "需核实该原价是否为促销活动开始前七日内本经营场所同一商品实际成交的最低价格。",
+      "action": "请提供对应商品近七日的销售记录或价格台账，确认原价的真实性。",
+      "locationHint": "文案第2行“原价999元”",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "“全场1折起”的折扣依据待核验",
+      "reason": "需确认全场商品是否确有1折的折扣档位，且折扣计算的基准价格合规。",
+      "action": "请提供参与1折促销的商品清单及对应价格计算依据。",
+      "locationHint": "文案第1行“全场1折起”",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "“最后一天”的活动期限真实性待核验",
+      "reason": "需核实本次清仓活动的真实起止时间，确认“最后一天”的表述是否属实。",
+      "action": "请提供本次活动的策划方案或排期表，明确活动的准确结束时间。",
+      "locationHint": "文案第3行“最后一天”",
+      "id": "AI-M3",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "RIGHTS_OR_IDENTITY",
+      "title": "“支持专柜验货”的专柜归属与品牌资质待核验",
+      "reason": "需确认是否具备对应品牌的授权资质，以及是否有可验货的专柜或官方渠道。",
+      "action": "请提供品牌授权文件、专柜合作协议，或说明官方验货的具体渠道和流程。",
+      "locationHint": "文案第4行“支持专柜验货”",
+      "id": "AI-M4",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "AI-S-INVALID0",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    },
+    {
+      "id": "LAW-CONTEXT-MISSING",
+      "reasonCode": "LAW_CONTEXT_UNAVAILABLE",
+      "title": "未能检索到法条原文",
+      "reason": "规则命中了法条，但本次没有检索到可用的条文原文，无法据此解释依据。",
+      "action": "请人工核对规则命中的法规条款，或删除无法核对的依据表述。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "规则依据"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "清仓促销，全场低至1折。\n现价99元。\n活动详情请咨询客服。",
+  "platforms": {
+    "xhs": "清仓促销活动进行中，全场低至1折，对应商品现价99元，活动详情可咨询客服了解。",
+    "douyin": "清仓促销开启，全场低至1折，这款商品现价99元，具体活动规则欢迎咨询客服。",
+    "wechat": "清仓促销活动进行中，全场低至1折，该商品现价99元，活动详情可私信咨询客服。"
+  },
+  "usage": {
+    "promptTokens": 1355,
+    "completionTokens": 1056,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "citationIssues": [
+    {
+      "type": "no_context",
+      "law": null,
+      "article": null,
+      "group": "manualChecks",
+      "id": null,
+      "field": null,
+      "raw": "",
+      "message": "规则命中了法条，但本次没有检索到可用的条文原文，无法据此解释依据。"
+    }
+  ],
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.263282,
+    "remainingCny": 29.736718,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

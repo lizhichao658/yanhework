@@ -1,0 +1,116 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "“一步到位”一次性祛斑技术采用了全球最稳定、最安全、最科学、最彻底的色斑分解技术。",
+  "summary": "原文为待核查的联调测试文本，未提交适用规则库。文案称采用“全球最稳定、最安全、最科学、最彻底”的色斑分解技术，并宣称一次性、一步到位祛斑；这些比较范围、安全与彻底性均未见证明材料。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "无证据支持的最高级表述",
+      "reason": "文案使用“全球最稳定、最安全、最科学、最彻底”等绝对化、最高级表述，并涉及效果承诺，但未提供全球范围比较依据、稳定性与安全性数据或技术科学证明。",
+      "riskLevel": "high",
+      "quote": "全球最稳定、最安全、最科学、最彻底",
+      "locationHint": "整句后半部分",
+      "suggestion": "删除最高级表述；仅在有证明材料时可陈述经证实的技术方向，并注明依据来源与适用范围。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 16,
+        "end": 33,
+        "label": "原文第 17 位起"
+      }
+    },
+    {
+      "title": "“一次性”“一步到位”效果承诺无依据",
+      "reason": "原文以“一步到位”“一次性祛斑技术”暗示效果确定、一次完成，但没有适用人群、疗程、疗效证据或限制条件。",
+      "riskLevel": "high",
+      "quote": "“一步到位”一次性祛斑技术",
+      "locationHint": "句首",
+      "suggestion": "删除“一步到位”“一次性”等结果承诺；若确有临床或检测证明，需在外部资料中补充适用人群与限制，不能仅凭文案表述。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 0,
+        "end": 13,
+        "label": "原文第 1 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "最高级与全球范围比较证明",
+      "reason": "原文称“全球最稳定、最安全、最科学、最彻底”，但未提供可比对象、检测/评估机构、时间范围和数据来源。",
+      "action": "请补充技术对比报告、安全/稳定性检测或权威评估；无依据则删除该组表述。",
+      "locationHint": "文案整句",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "一次性祛斑与“一步到位”疗效证明",
+      "reason": "原文暗示一次操作即可完成祛斑，但未提供临床证据、适用人群、可能疗程和复发/不良反应说明。",
+      "action": "请提交适用临床或检测资料，明确疗程与限制；无依据则删除结果承诺。",
+      "locationHint": "文案开头“一步到位”“一次性祛斑技术”",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "规则库缺失导致无法按条目改写",
+      "reason": "本次输入 rules 为空，无法将风险段落对应到既定规则 ID。",
+      "action": "请由审核系统提供该场景适用的规则版本与适用条目，再生成对应改写建议。",
+      "locationHint": "整个输入素材",
+      "id": "AI-M3",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "【联调测试】某祛斑技术宣传文案示例：请删除“一步到位”“一次性”及“全球最稳定、最安全、最科学、最彻底”等无依据表述；如确有技术资料，可在外部证明材料支持下另行描述其技术方向，并注明适用人群与限制。",
+  "platforms": {
+    "xhs": "【联调测试】祛斑类宣传示例：请删除一次性、一步到位及“最稳定、最安全、最科学、最彻底”等无依据表述；如确有技术资料，另行在证明材料支持下描述，需注明适用人群与限制。",
+    "douyin": "【联调测试】祛斑技术文案需先核查：不要使用一次性、一步到位或全球最稳定、最安全、最科学、最彻底等表述；有证明材料后再描述技术方向并注明限制。",
+    "wechat": "【联调测试】该素材为规则缺失测试样本。原文中“一步到位”“一次性祛斑”及“全球最稳定、最安全、最科学、最彻底”均需删除或补证；当前不生成可直接发布的产品宣传稿。"
+  },
+  "usage": {
+    "promptTokens": 1291,
+    "completionTokens": 895,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.293337,
+    "remainingCny": 29.706663,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

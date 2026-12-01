@@ -1,0 +1,78 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "处方药贝那鲁肽注射液，无需处方即可购买，线上线下均可咨询。",
+  "summary": "该待审文本宣传处方药可无需处方直接购买，无对应审核规则、法律条款及素材元数据支撑，存在高风险线索，需人工核验。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "处方药无需处方购买表述违规风险",
+      "reason": "待审文本中出现处方药可无需处方购买的表述，未提供相应合规依据，与处方药销售相关规范要求存在冲突，属于明确风险线索。",
+      "riskLevel": "high",
+      "quote": "处方药贝那鲁肽注射液，无需处方即可购买",
+      "locationHint": "原文整句",
+      "suggestion": "暂不保留该表述，需提供处方药线上线下销售的完整合规资质、药品经营许可及处方审核相关证明材料，由人工核验合规性后再决定是否调整表述。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 0,
+        "end": 19,
+        "label": "原文第 1 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "处方药销售资质待核验",
+      "reason": "文本宣称处方药贝那鲁肽注射液可无需处方购买，未提供对应的药品经营资质、处方药网络销售许可、处方审核流程证明材料，无法确认该销售模式是否合规。",
+      "action": "要求提交该药品对应的经营资质文件、处方药线上线下销售备案证明、处方审核流程说明，核验后再判断表述是否合规。",
+      "locationHint": "原文“无需处方即可购买，线上线下均可咨询”部分",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "MODEL_UNCERTAIN",
+      "title": "无匹配审核规则与法条依据",
+      "reason": "本次输入未提供匹配的审核规则及法律条款，当前判断基于处方药管理通用常识，无法完全对应具体规则依据。",
+      "action": "待审核系统补充对应审核规则及法条库后，再重新校验该文本的违规匹配情况。",
+      "locationHint": "无具体位置，为输入参数缺失项",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "",
+  "platforms": {
+    "xhs": "",
+    "douyin": "",
+    "wechat": ""
+  },
+  "usage": {
+    "promptTokens": 1282,
+    "completionTokens": 450,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.330252,
+    "remainingCny": 29.669748,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

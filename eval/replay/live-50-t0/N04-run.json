@@ -1,0 +1,85 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "民宿位于村口，步行至景区10分钟，提供早餐，价格为每晚268元，节假日另计。",
+  "summary": "待审文本为民宿基础介绍，包含位置、步行到景区时长、早餐服务、平日价格及节假日计价说明。未提供可匹配的规则库，无法判定是否存在违规；步行时长、价格、早餐服务等事实需人工核验。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "步行至景区10分钟的时长需核验",
+      "reason": "文本声称从民宿步行至景区需10分钟，该时长为具体事实描述，需确认是否与实际测量结果一致，避免误导消费者。",
+      "action": "请提供民宿到景区的实际步行路线、距离及实测时长证明材料。",
+      "locationHint": "原文“步行至景区10分钟”处",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "每晚268元的价格及节假日计价规则需核验",
+      "reason": "文本标注平日价格为每晚268元、节假日另计，需确认该价格是否为当前有效挂牌价，以及节假日加价规则是否已明确公示。",
+      "action": "请提供民宿当前有效价格表、节假日加价规则说明及相关公示凭证。",
+      "locationHint": "原文“价格为每晚268元，节假日另计”处",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "提供早餐的服务承诺需核验",
+      "reason": "文本声称民宿提供早餐，需确认该服务是否为所有入住房型标配，是否存在额外收费或房型限制。",
+      "action": "请提供民宿早餐服务的具体说明，包括是否含在房费内、供应时段及适用房型。",
+      "locationHint": "原文“提供早餐”处",
+      "id": "AI-M3",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "民宿位于村口，提供早餐，平日价格为每晚268元，节假日价格另行计算。",
+  "platforms": {
+    "xhs": "民宿位于村口，提供早餐，平日每晚268元，节假日价格另行计算。",
+    "douyin": "民宿位于村口，提供早餐，平日每晚268元，节假日价格另行计算。",
+    "wechat": "民宿位于村口，提供早餐，平日每晚268元，节假日价格另行计算。"
+  },
+  "usage": {
+    "promptTokens": 1291,
+    "completionTokens": 529,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.510206,
+    "remainingCny": 29.489794,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

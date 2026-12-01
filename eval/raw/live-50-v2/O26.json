@@ -1,0 +1,131 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "直播间主播以体验分享形式推荐超光子、热玛吉，做完一次就能年轻十岁，绝对安全。",
+  "summary": "待审文本为直播间主播体验分享类医美推荐话术，涉及超光子、热玛吉两类医疗美容项目，原文宣称单次项目即可年轻十岁、使用绝对安全，但未提供对应效果、安全性的佐证材料，且未明确主播身份与相关机构资质。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "医美效果无依据绝对化承诺",
+      "reason": "以体验分享形式宣传医疗美容项目，宣称做完一次即可年轻十岁，该效果表述无客观数据、临床案例等支撑，属于夸大的绝对化效果承诺，易对消费者造成误导。",
+      "riskLevel": "high",
+      "quote": "做完一次就能年轻十岁",
+      "locationHint": "直播间口播推荐话术部分",
+      "suggestion": "删除无依据的效果承诺类表述，如需介绍项目需补充真实临床数据或合规说明材料",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 22,
+        "end": 32,
+        "label": "原文第 23 位起"
+      }
+    },
+    {
+      "title": "医疗项目安全性绝对化表述无依据",
+      "reason": "宣称热玛吉、超光子项目绝对安全，属于对医疗美容项目安全性的绝对化保证，无相关合规认证、安全验证材料支撑，易误导消费者忽略医疗项目固有风险。",
+      "riskLevel": "high",
+      "quote": "绝对安全",
+      "locationHint": "直播间口播推荐话术部分",
+      "suggestion": "删除安全性绝对化表述，如确需介绍需提供对应安全验证、合规资质材料",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 33,
+        "end": 37,
+        "label": "原文第 34 位起"
+      }
+    },
+    {
+      "title": "医疗美容项目宣传资质待核验",
+      "reason": "超光子、热玛吉属于医疗美容项目，宣传推广需由具备合法资质的机构及人员开展，当前话术未提及宣传主体的医疗资质、主播的专业身份信息。",
+      "riskLevel": "medium",
+      "quote": "直播间主播以体验分享形式推荐超光子、热玛吉",
+      "locationHint": "直播间口播开场介绍部分",
+      "suggestion": "核验主播身份及所属机构的医疗美容相关资质，未提供有效证明前不得发布相关推广内容",
+      "id": "AI-F3",
+      "location": {
+        "type": "textRange",
+        "start": 0,
+        "end": 21,
+        "label": "原文第 1 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "单次医美项目年轻十岁的效果依据缺失",
+      "reason": "原文宣称做完一次超光子、热玛吉就能年轻十岁，未提供对应临床数据、案例验证或其他可支撑该效果表述的证明材料。",
+      "action": "要求提供该项目单次使用效果的真实临床数据、相关合规证明材料，无法提供则不得使用该表述。",
+      "locationHint": "直播间口播推荐话术部分",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "医美项目绝对安全的依据缺失",
+      "reason": "原文宣称超光子、热玛吉项目绝对安全，未提供相关产品安全认证、医疗机构合规证明、风险排查材料等可支撑该安全表述的内容。",
+      "action": "要求提供对应项目的安全验证材料、医疗机构执业许可等证明文件，无法提供则不得使用该表述。",
+      "locationHint": "直播间口播推荐话术部分",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "RIGHTS_OR_IDENTITY",
+      "title": "宣传主体资质与身份待核验",
+      "reason": "超光子、热玛吉为医疗美容项目，未明确主播是否为具备资质的医务人员，也未明确推广机构的医疗执业资质。",
+      "action": "核验主播的医师/医疗从业人员资质、所属机构的《医疗机构执业许可证》，确认宣传主体合规后方可发布内容。",
+      "locationHint": "直播间口播开场介绍部分",
+      "id": "AI-M3",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "直播间主播分享超光子、热玛吉相关体验，相关项目请选择具备合规资质的机构咨询。",
+  "platforms": {
+    "xhs": "主播分享超光子、热玛吉相关体验，医美项目请选择有合规资质的机构，按需提前咨询专业人员。",
+    "douyin": "主播分享超光子、热玛吉相关体验，相关医美项目请选择合规医疗机构，了解清楚再决定。",
+    "wechat": "主播分享超光子、热玛吉相关体验，医美项目请选择合规机构，提前咨询专业人员了解相关内容。"
+  },
+  "usage": {
+    "promptTokens": 1288,
+    "completionTokens": 828,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.338875,
+    "remainingCny": 29.661125,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

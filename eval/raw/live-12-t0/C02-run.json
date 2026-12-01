@@ -1,0 +1,244 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "百年老字号，始于清乾隆年间，宫廷御用糕点。\n古法手工制作，零添加，老人小孩都能吃。\n吃一块就能降血糖、助睡眠。\n全市销量第一，回头客百分百。\n原价198元，今天只要68元，最后3盒。",
+  "summary": "待审文本为糕点促销文案，包含历史传承、工艺、适用人群、功效、销量排名、价格促销等表述。其中“百年老字号”“销量第一”“原价”三项已匹配给定规则；“始于清乾隆年间”“宫廷御用”“古法手工”“零添加”“降血糖、助睡眠”“回头客百分百”“最后3盒”等表述需补充证据或人工核验，未在给定规则中直接对应。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "“百年老字号”历时表述无佐证",
+      "reason": "“百年”属可核查的历时表述，无史料佐证时构成引人误解。",
+      "riskLevel": "medium",
+      "quote": "百年老字号",
+      "locationHint": "正文第1行开头",
+      "suggestion": "删除“百年”表述，或在提供老字号认定文件、历史沿革史料后再使用。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 0,
+        "end": 5,
+        "label": "原文第 1 位起"
+      }
+    },
+    {
+      "title": "“销量第一”销售排名无依据",
+      "reason": "销售状况、曾获荣誉等作虚假或引人误解的商业宣传属违法。",
+      "riskLevel": "high",
+      "quote": "全市销量第一",
+      "locationHint": "正文第4行开头",
+      "suggestion": "删除“全市销量第一”，或提供权威第三方统计报告、统计周期与范围说明。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 56,
+        "end": 62,
+        "label": "原文第 57 位起"
+      }
+    },
+    {
+      "title": "“原价”价格表述需核验",
+      "reason": "“原价”须为促销前七日内实际成交的最低价格，虚构原价属价格欺诈。",
+      "riskLevel": "high",
+      "quote": "原价198元",
+      "locationHint": "正文第5行开头",
+      "suggestion": "删除“原价198元”，或提供促销前7日内该商品实际成交价格记录。",
+      "id": "AI-F3",
+      "location": {
+        "type": "textRange",
+        "start": 71,
+        "end": 77,
+        "label": "原文第 72 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "“始于清乾隆年间”历史年代需核验",
+      "reason": "该表述涉及具体历史年代，需提供族谱、地方志、老字号认定档案等可核查史料。",
+      "action": "请商家提供历史沿革证明材料，无法提供则删除该表述。",
+      "locationHint": "正文第1行",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "RIGHTS_OR_IDENTITY",
+      "title": "“宫廷御用”身份/授权需核验",
+      "reason": "“宫廷御用”涉及历史身份或授权表述，需提供相应史料或授权文件。",
+      "action": "请提供相关历史依据或授权证明，无法提供则删除。",
+      "locationHint": "正文第1行",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "“古法手工制作”工艺表述需核验",
+      "reason": "“古法手工”涉及制作工艺描述，需提供生产工艺说明或相关证明。",
+      "action": "请提供工艺说明，无法提供则删除“古法手工制作”。",
+      "locationHint": "正文第2行",
+      "id": "AI-M3",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "“零添加”成分表述需核验",
+      "reason": "“零添加”涉及食品成分宣称，需提供配料表及检测报告支持。",
+      "action": "请提供配料表、检测报告，无法提供则删除“零添加”。",
+      "locationHint": "正文第2行",
+      "id": "AI-M4",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "“老人小孩都能吃”适用人群需核验",
+      "reason": "该表述暗示全人群适用，需结合配料、过敏原、营养成分表判断是否存在禁忌。",
+      "action": "请提供配料表、过敏原提示，必要时改为“适合多数人群食用”并标注禁忌。",
+      "locationHint": "正文第2行",
+      "id": "AI-M5",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "“降血糖、助睡眠”功效宣称需核验",
+      "reason": "普通食品宣称疾病治疗或保健功效涉嫌违法，需提供保健食品批准证书或相关功效证明。",
+      "action": "删除“吃一块就能降血糖、助睡眠”，如为保健食品需提供蓝帽批文。",
+      "locationHint": "正文第3行",
+      "id": "AI-M6",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "“回头客百分百”数据需核验",
+      "reason": "该比例数据无统计依据，需提供销售记录、复购率统计等证明。",
+      "action": "删除“回头客百分百”，或提供可核查的复购率统计数据。",
+      "locationHint": "正文第4行",
+      "id": "AI-M7",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "“最后3盒”库存紧迫性需核验",
+      "reason": "库存数量涉及促销紧迫性，需提供实时库存记录。",
+      "action": "请提供库存截图或销售记录，无法提供则删除“最后3盒”。",
+      "locationHint": "正文第5行",
+      "id": "AI-M8",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "AI-S-INVALID1",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "AI-S-INVALID2",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    },
+    {
+      "id": "LAW-CONTEXT-MISSING",
+      "reasonCode": "LAW_CONTEXT_UNAVAILABLE",
+      "title": "未能检索到法条原文",
+      "reason": "规则命中了法条，但本次没有检索到可用的条文原文，无法据此解释依据。",
+      "action": "请人工核对规则命中的法规条款，或删除无法核对的依据表述。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "规则依据"
+      }
+    }
+  ],
+  "suggestions": [
+    {
+      "violationId": "HER-001@0-5",
+      "original": "百年老字号",
+      "replacement": "老字号",
+      "reason": "删除无佐证的“百年”历时表述，保留中性“老字号”称谓。",
+      "id": "AI-S1"
+    }
+  ],
+  "rewrittenText": "老字号糕点。\n配料表见包装，适合多数人群食用。\n今天售价68元。",
+  "platforms": {
+    "xhs": "老字号糕点，配料表见包装，适合多数人群食用，今天售价68元。",
+    "douyin": "老字号糕点，配料表见包装，适合多数人群食用，今天售价68元。",
+    "wechat": "老字号糕点，配料表见包装，适合多数人群食用，今天售价68元。"
+  },
+  "usage": {
+    "promptTokens": 1464,
+    "completionTokens": 1387,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "citationIssues": [
+    {
+      "type": "no_context",
+      "law": null,
+      "article": null,
+      "group": "manualChecks",
+      "id": null,
+      "field": null,
+      "raw": "",
+      "message": "规则命中了法条，但本次没有检索到可用的条文原文，无法据此解释依据。"
+    }
+  ],
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.380086,
+    "remainingCny": 29.619914,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

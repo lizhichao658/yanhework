@@ -1,0 +1,164 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "桑黄具有非常显著的抗癌、降血糖、提高人体免疫力等功效，桑黄多糖具有抗癌、杀死癌细胞、阻止癌细胞转移之功效。",
+  "summary": "待审文本对桑黄及桑黄多糖作出多项医疗功效宣称，无证据支持，未命中已提供规则ID。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "桑黄抗癌功效宣称",
+      "reason": "文本称桑黄具有非常显著的抗癌功效，属于医疗功效宣称，未见依据材料，且未匹配到输入规则ID。",
+      "riskLevel": "high",
+      "quote": "桑黄具有非常显著的抗癌",
+      "locationHint": "原文前部",
+      "suggestion": "删除抗癌相关表述；如主张医疗功效，需提供药品注册/审批依据并由人工复核。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 0,
+        "end": 11,
+        "label": "原文第 1 位起"
+      }
+    },
+    {
+      "title": "桑黄降血糖功效宣称",
+      "reason": "文本称桑黄具有降血糖功效，属于医疗功效宣称，未见依据材料，且未匹配到输入规则ID。",
+      "riskLevel": "high",
+      "quote": "降血糖",
+      "locationHint": "原文前部",
+      "suggestion": "删除降血糖相关表述；如主张该功效，需提供相应证明材料并由人工复核。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 12,
+        "end": 15,
+        "label": "原文第 13 位起"
+      }
+    },
+    {
+      "title": "桑黄提高人体免疫力功效宣称",
+      "reason": "文本称桑黄具有提高人体免疫力功效，涉及健康功效宣称，未见依据材料，且未匹配到输入规则ID。",
+      "riskLevel": "medium",
+      "quote": "提高人体免疫力等功效",
+      "locationHint": "原文前部",
+      "suggestion": "删除该功效表述；如声称健康功效，需提供依据并由人工复核。",
+      "id": "AI-F3",
+      "location": {
+        "type": "textRange",
+        "start": 16,
+        "end": 26,
+        "label": "原文第 17 位起"
+      }
+    },
+    {
+      "title": "桑黄多糖抗癌功效宣称",
+      "reason": "文本称桑黄多糖具有抗癌功效，属于医疗功效宣称，未见依据材料，且未匹配到输入规则ID。",
+      "riskLevel": "high",
+      "quote": "桑黄多糖具有抗癌",
+      "locationHint": "原文后半部",
+      "suggestion": "删除抗癌相关表述；如主张该功效，需提供药品注册/审批依据并由人工复核。",
+      "id": "AI-F4",
+      "location": {
+        "type": "textRange",
+        "start": 27,
+        "end": 35,
+        "label": "原文第 28 位起"
+      }
+    },
+    {
+      "title": "桑黄多糖杀死癌细胞功效宣称",
+      "reason": "文本称桑黄多糖具有杀死癌细胞功效，属于医疗功效宣称，未见依据材料，且未匹配到输入规则ID。",
+      "riskLevel": "high",
+      "quote": "杀死癌细胞",
+      "locationHint": "原文后半部",
+      "suggestion": "删除该表述；如主张该功效，需提供相应证明材料并由人工复核。",
+      "id": "AI-F5",
+      "location": {
+        "type": "textRange",
+        "start": 36,
+        "end": 41,
+        "label": "原文第 37 位起"
+      }
+    },
+    {
+      "title": "桑黄多糖阻止癌细胞转移功效宣称",
+      "reason": "文本称桑黄多糖具有阻止癌细胞转移功效，属于医疗功效宣称，未见依据材料，且未匹配到输入规则ID。",
+      "riskLevel": "high",
+      "quote": "阻止癌细胞转移之功效",
+      "locationHint": "原文末尾",
+      "suggestion": "删除该表述；如主张该功效，需提供相应证明材料并由人工复核。",
+      "id": "AI-F6",
+      "location": {
+        "type": "textRange",
+        "start": 42,
+        "end": 52,
+        "label": "原文第 43 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "桑黄及桑黄多糖功效宣称证据不足",
+      "reason": "待审文本对桑黄及桑黄多糖作出抗癌、降血糖、提高免疫力、杀死癌细胞、阻止癌细胞转移等多项医疗/健康功效宣称，未提供任何依据材料。",
+      "action": "请提供桑黄产品的药品注册证明、功效相关的权威研究依据或审批文件；在材料齐备前，不得对外使用此类功效表述。",
+      "locationHint": "原文全文",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "RIGHTS_OR_IDENTITY",
+      "title": "规则与法条依据缺失，无法形成规则化改写",
+      "reason": "输入未提供可匹配的规则ID与法条依据，现有findings仅作风险线索，不能直接映射到规则ID生成合规改写。",
+      "action": "请补充适用的规则库ID、产品资质与用途分类；由人工确认该素材的合规边界后再生成正式文案。",
+      "locationHint": "输入规则与法条字段为空",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "桑黄。",
+  "platforms": {
+    "xhs": "桑黄。",
+    "douyin": "桑黄。",
+    "wechat": "桑黄。"
+  },
+  "usage": {
+    "promptTokens": 1297,
+    "completionTokens": 919,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.284724,
+    "remainingCny": 29.715276,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

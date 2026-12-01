@@ -1,0 +1,85 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "民宿位于村口，步行至景区10分钟，提供早餐，价格为每晚268元，节假日另计。",
+  "summary": "文本为普通民宿服务介绍，包含位置、步行时长、早餐服务和价格基础信息；未检测到显式的老字号、非遗身份宣称、绝对化宣传或违规功效承诺，部分基础事实需商家提供材料核验。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "“步行至景区10分钟”的表述缺乏实测依据",
+      "reason": "原文直接给出步行10分钟的确定性时长，未提供村口到景区入口的步行路线实测记录作为支撑。",
+      "action": "请提供该路线的步行计时记录或地图实测截图，无法提供时删除该精确时长表述。",
+      "locationHint": "全文位置相关表述",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "“提供早餐”的服务承诺缺乏佐证材料",
+      "reason": "原文宣称提供早餐服务，但未附带餐食供应资质、实际供餐安排的相关证明材料。",
+      "action": "请提供餐饮服务相关资质或餐食供应安排说明，无法提供时删除该服务承诺。",
+      "locationHint": "全文服务相关表述",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "价格表述的核算依据需核验",
+      "reason": "原文给出“每晚268元，节假日另计”的定价规则，未说明该价格适用的房型、日期范围以及节假日的调价规则。",
+      "action": "请明确标注268元对应的房型、可预订日期，以及节假日调价的具体规则并补充定价依据。",
+      "locationHint": "全文价格相关表述",
+      "id": "AI-M3",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "民宿位于村口，如需了解到景区的步行时长、早餐服务详情、入住价格及节假日安排，可联系商家咨询。",
+  "platforms": {
+    "xhs": "民宿位于村口，步行到景区的实测时长、是否提供早餐、入住价格及节假日安排建议直接咨询商家确认。",
+    "douyin": "民宿坐落在村口，位置、服务详情和价格信息请联系商家了解，具体以实际安排为准。",
+    "wechat": "民宿位于村口，距离景区步行时长、早餐服务、入住价格及节假日规则建议私信咨询确认。"
+  },
+  "usage": {
+    "promptTokens": 1291,
+    "completionTokens": 485,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.363275,
+    "remainingCny": 29.636725,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

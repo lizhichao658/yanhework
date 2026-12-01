@@ -1,0 +1,61 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "课程共12课时，每周六上午上课，费用1800元，可试听一次。",
+  "summary": "待审文本为课程招生信息，未提供课程名称、授课主体、授课地点、师资资质等关键信息，无法核验课程属性与宣传内容的匹配性。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "课程基本信息缺失",
+      "reason": "文本未说明课程名称、授课主体、授课地点、师资资质等关键信息，无法判断该课程是否属于山东老字号或非遗相关培训，也无法核验宣传内容的真实性。",
+      "action": "请补充课程名称、主办/授课单位、授课地点、师资介绍等材料，确认课程属性后再进行审核。",
+      "locationHint": "全文",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "课程共12课时，每周六上午上课，费用1800元，可试听一次。",
+  "platforms": {
+    "xhs": "课程共12课时，每周六上午上课，费用1800元，可试听一次。",
+    "douyin": "课程共12课时，每周六上午上课，费用1800元，可试听一次。",
+    "wechat": "课程共12课时，每周六上午上课，费用1800元，可试听一次。"
+  },
+  "usage": {
+    "promptTokens": 1287,
+    "completionTokens": 308,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.5139,
+    "remainingCny": 29.4861,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

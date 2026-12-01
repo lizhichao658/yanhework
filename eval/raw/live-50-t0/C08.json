@@ -1,0 +1,209 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "国宴用酒，纯粮酿造。\n喝了不上头，第二天不头疼。\n窖藏三十年，限量发售。\n扫码验真，假一赔十。",
+  "summary": "待审文本为酒类营销文案，包含国宴用酒、纯粮酿造、饮用后不上头不头疼、窖藏三十年、限量发售、扫码验真假一赔十等表述。未提供对应规则库，无法完成规则匹配，所有卖点均需人工核验资质与依据。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "国宴用酒表述缺乏依据",
+      "reason": "原文宣称该酒为“国宴用酒”，属于特殊场景使用资质类表述，未提供官方授权文件或相关证明材料，无法确认该表述的真实性。",
+      "riskLevel": "high",
+      "quote": "国宴用酒",
+      "locationHint": "文本第一行开头",
+      "suggestion": "需提供国宴使用的官方授权文件或相关证明材料，核验通过前建议删除该表述。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 0,
+        "end": 4,
+        "label": "原文第 1 位起"
+      }
+    },
+    {
+      "title": "饮用效果承诺缺乏依据",
+      "reason": "原文宣称“喝了不上头，第二天不头疼”，属于对饮用效果的确定性承诺，未提供相关检测报告或用户反馈数据支撑，无法确认该效果表述的真实性。",
+      "riskLevel": "high",
+      "quote": "喝了不上头，第二天不头疼。",
+      "locationHint": "文本第二行",
+      "suggestion": "需提供相关检测报告或用户反馈数据，核验通过前建议删除该效果承诺表述。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 11,
+        "end": 24,
+        "label": "原文第 12 位起"
+      }
+    },
+    {
+      "title": "窖藏三十年表述缺乏依据",
+      "reason": "原文宣称“窖藏三十年”，属于产品年份类表述，未提供窖藏时间的相关证明材料，无法确认该年份表述的真实性。",
+      "riskLevel": "high",
+      "quote": "窖藏三十年",
+      "locationHint": "文本第三行开头",
+      "suggestion": "需提供窖藏时间的相关证明材料，核验通过前建议删除该年份表述。",
+      "id": "AI-F3",
+      "location": {
+        "type": "textRange",
+        "start": 25,
+        "end": 30,
+        "label": "原文第 26 位起"
+      }
+    },
+    {
+      "title": "限量发售表述缺乏依据",
+      "reason": "原文宣称“限量发售”，属于稀缺性营销表述，未提供限量数量、发售规则等相关依据，无法确认该表述的真实性。",
+      "riskLevel": "medium",
+      "quote": "限量发售",
+      "locationHint": "文本第三行结尾",
+      "suggestion": "需提供限量发售的相关依据，核验通过前建议删除该表述。",
+      "id": "AI-F4",
+      "location": {
+        "type": "textRange",
+        "start": 31,
+        "end": 35,
+        "label": "原文第 32 位起"
+      }
+    },
+    {
+      "title": "假一赔十承诺缺乏依据",
+      "reason": "原文宣称“假一赔十”，属于售后赔付承诺，未提供该承诺的相关规则或保障说明，无法确认该承诺的可执行性。",
+      "riskLevel": "medium",
+      "quote": "假一赔十",
+      "locationHint": "文本第四行结尾",
+      "suggestion": "需提供假一赔十的相关规则说明，核验通过前建议删除该承诺表述。",
+      "id": "AI-F5",
+      "location": {
+        "type": "textRange",
+        "start": 42,
+        "end": 46,
+        "label": "原文第 43 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "国宴用酒资质核验",
+      "reason": "原文宣称产品为“国宴用酒”，未提供官方授权文件或相关证明材料，无法确认该表述的真实性。",
+      "action": "请提供国宴使用的官方授权文件或相关证明材料，核验通过前不得使用该表述。",
+      "locationHint": "文本第一行开头",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "纯粮酿造依据核验",
+      "reason": "原文宣称产品为“纯粮酿造”，未提供生产工艺、原料成分等相关证明材料，无法确认该表述的真实性。",
+      "action": "请提供产品生产工艺、原料成分的相关证明材料，核验通过前不得使用该表述。",
+      "locationHint": "文本第一行结尾",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "饮用效果承诺核验",
+      "reason": "原文宣称“喝了不上头，第二天不头疼”，属于对饮用效果的确定性承诺，未提供相关检测报告或用户反馈数据支撑。",
+      "action": "请提供相关检测报告或用户反馈数据，核验通过前不得使用该效果承诺表述。",
+      "locationHint": "文本第二行",
+      "id": "AI-M3",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "窖藏年份依据核验",
+      "reason": "原文宣称“窖藏三十年”，未提供窖藏时间的相关证明材料，无法确认该年份表述的真实性。",
+      "action": "请提供窖藏时间的相关证明材料，核验通过前不得使用该年份表述。",
+      "locationHint": "文本第三行开头",
+      "id": "AI-M4",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "限量发售依据核验",
+      "reason": "原文宣称“限量发售”，未提供限量数量、发售规则等相关依据，无法确认该表述的真实性。",
+      "action": "请提供限量发售的相关依据，核验通过前不得使用该表述。",
+      "locationHint": "文本第三行结尾",
+      "id": "AI-M5",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "假一赔十承诺核验",
+      "reason": "原文宣称“假一赔十”，未提供该承诺的相关规则或保障说明，无法确认该承诺的可执行性。",
+      "action": "请提供假一赔十的相关规则说明，核验通过前不得使用该承诺表述。",
+      "locationHint": "文本第四行结尾",
+      "id": "AI-M6",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "MODEL_UNCERTAIN",
+      "title": "规则库缺失无法完成匹配",
+      "reason": "本次审核未提供对应规则库，无法完成规则匹配，所有卖点均需人工核验资质与依据。",
+      "action": "请提供对应规则库，完成规则匹配后再进行审核。",
+      "locationHint": "全局",
+      "id": "AI-M7",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "扫码验真。",
+  "platforms": {
+    "xhs": "扫码验真。",
+    "douyin": "扫码验真。",
+    "wechat": "扫码验真。"
+  },
+  "usage": {
+    "promptTokens": 1308,
+    "completionTokens": 1182,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.401495,
+    "remainingCny": 29.598505,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

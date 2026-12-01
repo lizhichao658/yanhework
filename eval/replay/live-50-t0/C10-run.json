@@ -1,0 +1,158 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "中考保过班，不过全额退费。\n命题组老师授课，内部资料。\n一对一辅导，提分30分以上。\n名额有限，今天报名立减2000。",
+  "summary": "待审文本为中考培训招生宣传，包含保过退费、命题组师资、提分承诺、限时优惠等表述。未提供任何证明材料，相关师资身份、提分效果、优惠条件均无法核实。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "保过与全额退费承诺",
+      "reason": "宣传“中考保过班，不过全额退费”，属于对培训效果作出保证性承诺，未提供退费规则、适用条件等证明材料。",
+      "riskLevel": "high",
+      "quote": "中考保过班，不过全额退费。",
+      "locationHint": "文本第1行",
+      "suggestion": "删除保过及全额退费承诺，补充真实的课程服务内容。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 0,
+        "end": 13,
+        "label": "原文第 1 位起"
+      }
+    },
+    {
+      "title": "命题组老师身份表述",
+      "reason": "宣传“命题组老师授课”，未提供教师身份、资质及相关授权证明，无法核实表述真实性。",
+      "riskLevel": "high",
+      "quote": "命题组老师授课，内部资料。",
+      "locationHint": "文本第2行",
+      "suggestion": "删除命题组老师及内部资料表述，补充真实的师资介绍。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 14,
+        "end": 27,
+        "label": "原文第 15 位起"
+      }
+    },
+    {
+      "title": "提分效果承诺",
+      "reason": "宣传“提分30分以上”，属于对培训效果作出保证性承诺，未提供相关数据依据。",
+      "riskLevel": "high",
+      "quote": "一对一辅导，提分30分以上。",
+      "locationHint": "文本第3行",
+      "suggestion": "删除提分承诺，仅保留一对一辅导的服务形式描述。",
+      "id": "AI-F3",
+      "location": {
+        "type": "textRange",
+        "start": 28,
+        "end": 42,
+        "label": "原文第 29 位起"
+      }
+    },
+    {
+      "title": "限时优惠表述",
+      "reason": "宣传“名额有限，今天报名立减2000”，未提供优惠活动规则、名额数量、有效期限等证明材料。",
+      "riskLevel": "medium",
+      "quote": "名额有限，今天报名立减2000。",
+      "locationHint": "文本第4行",
+      "suggestion": "删除限时优惠表述，补充真实的收费标准说明。",
+      "id": "AI-F4",
+      "location": {
+        "type": "textRange",
+        "start": 43,
+        "end": 59,
+        "label": "原文第 44 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "保过退费规则核验",
+      "reason": "“不过全额退费”的具体适用条件、退费流程、过往履约记录未提供证明材料。",
+      "action": "要求商家提供退费规则说明、过往退费案例及相关协议模板。",
+      "locationHint": "文本第1行",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "RIGHTS_OR_IDENTITY",
+      "title": "师资身份核验",
+      "reason": "“命题组老师”的身份、资质及相关授权未提供证明材料。",
+      "action": "要求商家提供授课教师的身份证明、教师资格证及相关授权文件。",
+      "locationHint": "文本第2行",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "提分效果依据核验",
+      "reason": "“提分30分以上”的相关数据依据未提供证明材料。",
+      "action": "要求商家提供提分效果的统计数据、样本来源及相关证明。",
+      "locationHint": "文本第3行",
+      "id": "AI-M3",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "优惠活动规则核验",
+      "reason": "“名额有限，今天报名立减2000”的活动规则、名额数量、有效期限未提供证明材料。",
+      "action": "要求商家提供优惠活动的具体规则、名额数量及有效期限说明。",
+      "locationHint": "文本第4行",
+      "id": "AI-M4",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "中考一对一辅导课程，欢迎咨询了解。",
+  "platforms": {
+    "xhs": "中考一对一辅导课程，欢迎咨询了解。",
+    "douyin": "中考一对一辅导课程，欢迎咨询了解。",
+    "wechat": "中考一对一辅导课程，欢迎咨询了解。"
+  },
+  "usage": {
+    "promptTokens": 1310,
+    "completionTokens": 875,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.409331,
+    "remainingCny": 29.590669,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

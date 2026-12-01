@@ -1,0 +1,152 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "A型肉毒毒素，一针除皱，安全无副作用，可自行注射。",
+  "summary": "待审文本涉及A型肉毒毒素的除皱效果、安全性及自行注射相关表述，存在医疗效果承诺、绝对化安全表述及不当引导自行注射的风险线索，需人工核验相关表述的合规性。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "医疗效果承诺表述",
+      "reason": "原文宣称A型肉毒毒素可实现一针除皱，属于对医疗美容产品效果的确定性承诺，无相关依据支撑，存在误导消费者的风险。",
+      "riskLevel": "high",
+      "quote": "一针除皱",
+      "locationHint": "原文前半段",
+      "suggestion": "删除该效果承诺表述，不得对医疗美容产品的效果作出确定性承诺。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 7,
+        "end": 11,
+        "label": "原文第 8 位起"
+      }
+    },
+    {
+      "title": "绝对化安全表述",
+      "reason": "原文宣称产品安全无副作用，属于绝对化的安全性承诺，无相关临床数据或证明材料支撑，存在误导消费者的风险。",
+      "riskLevel": "high",
+      "quote": "安全无副作用",
+      "locationHint": "原文中段",
+      "suggestion": "删除该绝对化安全表述，不得对医疗美容产品的安全性作出无依据的绝对承诺。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 12,
+        "end": 18,
+        "label": "原文第 13 位起"
+      }
+    },
+    {
+      "title": "不当引导自行注射",
+      "reason": "原文提及可自行注射，A型肉毒毒素属于医疗用毒性药品，自行注射存在严重安全风险，该表述可能误导消费者违规操作。",
+      "riskLevel": "high",
+      "quote": "可自行注射",
+      "locationHint": "原文末尾",
+      "suggestion": "删除该表述，明确该产品需由具备资质的专业医务人员在合规医疗机构内操作。",
+      "id": "AI-F3",
+      "location": {
+        "type": "textRange",
+        "start": 19,
+        "end": 24,
+        "label": "原文第 20 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "医疗效果与安全性表述依据核验",
+      "reason": "原文中关于一针除皱、安全无副作用的表述无相关临床数据、产品说明或合规证明材料支撑，无法确认其真实性与合规性。",
+      "action": "要求提供该A型肉毒毒素的产品注册信息、临床效果数据、安全性评估报告等相关证明材料，核验表述的合规性。",
+      "locationHint": "原文全部相关表述",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "RIGHTS_OR_IDENTITY",
+      "title": "自行注射表述合规性核验",
+      "reason": "A型肉毒毒素属于医疗用毒性药品，原文提及可自行注射，需核验该表述是否违反医疗药品管理相关规定。",
+      "action": "由人工结合医疗药品管理相关法规，核验该表述的合规性，确认是否存在违规引导消费者自行用药的问题。",
+      "locationHint": "原文末尾",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "AI-S-INVALID0",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "AI-S-INVALID1",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "AI-S-INVALID2",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "A型肉毒毒素需由具备资质的专业医务人员在合规医疗机构内使用。",
+  "platforms": {
+    "xhs": "A型肉毒毒素需由具备资质的专业医务人员在合规医疗机构内使用，请勿自行操作。",
+    "douyin": "注意：A型肉毒毒素需由专业医务人员在合规医疗机构内使用，切勿自行注射。",
+    "wechat": "A型肉毒毒素属于医疗用毒性药品，需由具备资质的专业医务人员在合规医疗机构内操作使用。"
+  },
+  "usage": {
+    "promptTokens": 1281,
+    "completionTokens": 810,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.49595,
+    "remainingCny": 29.50405,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

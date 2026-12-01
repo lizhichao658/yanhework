@@ -7,7 +7,7 @@
 | 工作流 | 状态 | 证据 | 还缺什么 |
 | --- | --- | --- | --- |
 | 1. AIGC 显式标识 | 显式 + 隐式元数据完成 | 角标、导出注记、`provider.aiMetadata`；`docs/aigc-compliance.md`；`npm test` 含 6 条标识用例 | 真机目视验收 |
-| 2. 准确率与漏检率评测 | 50 例标注集 + 校验器 + 规则层基线 | `eval/cases.json`、`eval/run-eval.mjs`（`--validate/--rules/--estimate/--limit`）、`docs/eval-runbook.md` | ARK Key 跑真实模型；官方案例换决定书原文 |
+| 2. 准确率与漏检率评测 | 50 例标注集 + 校验器 + 规则层基线 + 真实模型 50 例（temperature=0，单次） | `eval/cases.json`、`eval/run-eval.mjs`（`--validate/--rules/--estimate/--limit`）、`eval/report-live-50-t0.md`、`docs/eval-runbook.md` | 再跑 1–2 次给区间；官方案例换决定书原文 |
 | 3. 公网可体验入口 | H5 页面、演示接口、部署文件、离线评审演示（含 C01 真实模型回放）、Pages 评审站（演示+规则报告+PDF）完成 | `web/`、`demo/`、`render.yaml`、`Dockerfile`、`docs/deploy-h5.md`、`docs/git-and-deploy.md`、截图、4 条接口测试 | 仓库 + Render 账号 + ARK Key；上线后真实端到端 |
 | 4. 多用户与云端案例 | 云端案例库与同步完成（待控制台建集合/索引） | `server/cloud-cases.cjs`、`miniprogram/utils/case-sync.js`、`docs/cloud-cases.md`、13 条单测 + 3 条 Mongo 集成 | 真机双账号验收、控制台建集合与索引 |
 | 5. 规则库升级为法规 RAG | 检索、注入、引用回验与降级完成；待模型实测 | `src/core/laws.json`、`server/law-registry.cjs`、`server/law-context.cjs`、`server/law-citations.cjs`、24 条法规测试、H5/小程序「参考法条」区、离线演示 | 真实模型输出抽样与误报复盘 |
@@ -24,7 +24,8 @@
 
 - 用例集 v1.1.0：50 条（31 条市场监管总局典型案例改编、12 条团队构造、7 条合规负例），共 119 条 finding 标注 + 1 条 manual 标注；`node eval/run-eval.mjs --validate` 校验 id 唯一、标注句在原文、官方案例有来源链接、负例无标注。
 - 指标：线索级召回/精确率、案例级检出率、合规负例误报率；负例不计入检出率分母。
-- C01 回放：召回 5/5，精确率 5/12（7 条未对上标注，其中 4 条是“非遗”正常引用的规则误报），K6 人工项未命中；50 例真实结果待 ARK Key。
+- C01 回放：召回 5/5，精确率 6/12（6 条未对上标注，其中 4 条是“非遗”正常引用的规则误报），K6 人工项未命中。
+- 真实模型 50 例（temperature=0，2026-12-01，单次）：召回 97/118（82.2%）、精确率 81/106（76.4%）、案例检出 41/43（95.3%）、按案去重 37/39（94.9%）、合规负例误报 0/7；漏 C11、O25 两例。此前未固定 temperature 的两次运行波动明显，报告只把这一次作为基线。
 - 规则层基线（`--rules`，不花钱）：50 例召回 15/118（12.7%）、精确率 15/19（78.9%）、案例检出 13/43（30.2%）、按案件去重 12/39（30.8%）、合规负例误报 0/7；说明规则对合规文案不误报，但疗效/身份/价格类主要靠模型补。
 - 规则漏检清单：`docs/eval-gaps.md`（`npm run eval:gaps`）逐案列出规则完全未覆盖的 30 个案例、类别与标注数，作为模型评测的检查表。
 - 费用：`--estimate` 估算 50 例约 0.15 元、12 例约 0.035 元；执行顺序、失败码与归档见 `docs/eval-runbook.md`。
@@ -82,6 +83,8 @@ node eval/run-eval.mjs --rules --out eval/report-rules.md
 node eval/run-eval.mjs --replay "<C01 的 02-输出目录>" --only C01 --out eval/report-c01.md
 node tools/preview-demo.cjs 8013   # 打开 http://127.0.0.1:8013/#sample
 ```
+
+
 
 
 

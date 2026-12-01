@@ -46,6 +46,8 @@ const html = `<!doctype html>
   .stats { display:flex; flex-wrap:wrap; gap:10px 34px; margin:28px 0 0; padding:16px 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
   .stat { color:var(--muted); font-size:13px; }
   .stat b { display:block; color:var(--green); font-size:22px; line-height:1.3; }
+  .live { margin:16px 0 0; padding:14px 16px; border-left:4px solid #b4552d; background:#fbf6ef; color:var(--ink); font-size:13.5px; line-height:1.7; }
+  .live b { color:var(--green); }
   h2 { font-size:18px; color:var(--green); margin:30px 0 8px; }
   ol { margin:0; padding-left:22px; color:var(--ink); }
   ol li { margin:6px 0; }
@@ -82,10 +84,16 @@ const html = `<!doctype html>
     <div class="stat"><b>24</b>条法规测试</div>
   </div>
 
+  <div class="live">
+    <b>真实模型 50 例（2026-12-01，temperature=0，单次）</b><br>
+    线索召回 82.2% · 精确率 76.4% · 案例检出 95.3% · 合规负例误报 0/7 · 漏检 2 例（C11、O25）
+    · <a href="eval/index.html">看逐例报告</a>
+  </div>
+
   <h2>建议评审路线（约 5 分钟）</h2>
   <ol>
     <li>打开「离线评审演示」，提交一段样例，看 C01 真实回放的语义线索、待办、法条与「模型回放」标注；</li>
-    <li>打开「评测报告」，看 50 例逐例命中/漏检与规则层基线，确认哪些不是模型效果；</li>
+    <li>打开「评测报告」，看 50 例逐例命中/漏检、规则层基线与真实模型 50 例结果，确认哪些不是模型效果；</li>
     <li>看「能力边界 PDF」，核对“不做什么”与证据到哪一步，再决定是否读仓库里的源码与测试。</li>
   </ol>
 

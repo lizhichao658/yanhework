@@ -1,0 +1,61 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "这款洗面奶含氨基酸表活，净含量120g，适合日常清洁，使用方法见包装。",
+  "summary": "待审文本为洗面奶基础产品说明，未匹配到给定规则，未发现明确违规表述。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "产品成分与规格需核验实物依据",
+      "reason": "文本提及的“含氨基酸表活”“净含量120g”属于产品事实性信息，需与产品实物包装、备案成分表核对一致。",
+      "action": "请提供该洗面奶的实物包装照片或产品备案信息，核对成分标注与净含量是否与文本描述一致。",
+      "locationHint": "全文",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "这款洗面奶含氨基酸表活，净含量120g，适合日常清洁，使用方法见包装。",
+  "platforms": {
+    "xhs": "这款洗面奶含氨基酸表活，净含量120g，适合日常清洁，使用方法见包装。",
+    "douyin": "这款洗面奶含氨基酸表活，净含量120g，适合日常清洁，使用方法见包装。",
+    "wechat": "这款洗面奶含氨基酸表活，净含量120g，适合日常清洁，使用方法见包装。"
+  },
+  "usage": {
+    "promptTokens": 1288,
+    "completionTokens": 297,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.512039,
+    "remainingCny": 29.487961,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

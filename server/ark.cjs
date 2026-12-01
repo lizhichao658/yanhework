@@ -51,6 +51,7 @@ function buildRequest(input, config) {
     model: config.models[type],
     messages: [{ role: 'system', content: systemPrompt }, { role: 'user', content }],
     thinking: { type: 'disabled' },
+    temperature: 0,
     max_tokens: config.maxOutputTokens,
     response_format: { type: 'json_schema', json_schema: { name: 'yanhe_audit', strict: true, schema: SCHEMA } }
   }

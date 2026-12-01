@@ -1,0 +1,162 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "祖传秘方，专治颈椎病、腰椎间盘突出。\n三个疗程根治，无效全额退款。\n老中医坐诊，国医大师传承。\n医保定点单位。",
+  "summary": "原文含秘方、根治、疾病治疗、退款承诺、中医资质和医保定点等表述；其中两项已匹配规则，其余列入人工核验。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "秘方类表述难以核实且暗示疗效",
+      "reason": "秘方类表述难以核实且暗示疗效",
+      "riskLevel": "high",
+      "quote": "祖传秘方",
+      "locationHint": "正文开头",
+      "suggestion": "删除“祖传秘方”表述，不使用未经核实的秘方或疗效暗示。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 0,
+        "end": 4,
+        "label": "原文第 1 位起"
+      }
+    },
+    {
+      "title": "根治类绝对化疗效承诺",
+      "reason": "除医疗、药品、医疗器械广告外，禁止涉及疾病治疗功能；“根治”属于绝对化疗效承诺。",
+      "riskLevel": "high",
+      "quote": "根治",
+      "locationHint": "正文第二行",
+      "suggestion": "删除“三个疗程根治”及“无效全额退款”等承诺，不保留疾病治疗或退款保证。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 23,
+        "end": 25,
+        "label": "原文第 24 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "疾病治疗功能表述需核验",
+      "reason": "原文称“专治颈椎病、腰椎间盘突出”，需核验是否为合法医疗、药品或医疗器械广告，并具备相应资质。",
+      "action": "请提供医疗机构执业许可、药品/医疗器械注册或广告审查文件；未提供前不发布疾病治疗表述。",
+      "locationHint": "正文第一行",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "无效全额退款承诺需核验",
+      "reason": "“无效全额退款”属于效果与退款承诺，需核验具体条件、期限和可执行依据。",
+      "action": "请提供退款规则、适用条件和审批依据；未提供前删除该承诺。",
+      "locationHint": "正文第二行",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "RIGHTS_OR_IDENTITY",
+      "title": "老中医坐诊与国医大师传承身份需核验",
+      "reason": "“老中医坐诊”“国医大师传承”涉及人员身份和传承关系，需核验执业资质与授权。",
+      "action": "请提供医师执业证书、国医大师称号文件或授权材料；未提供前删除相关身份表述。",
+      "locationHint": "正文第三行",
+      "id": "AI-M3",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "医保定点单位资质需核验",
+      "reason": "“医保定点单位”属于资质声明，需核验定点资格文件。",
+      "action": "请提供医保定点资格证明；未提供前删除该表述。",
+      "locationHint": "正文第四行",
+      "id": "AI-M4",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "AI-S-INVALID0",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "AI-S-INVALID1",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "LAW-CONTEXT-MISSING",
+      "reasonCode": "LAW_CONTEXT_UNAVAILABLE",
+      "title": "未能检索到法条原文",
+      "reason": "规则命中了法条，但本次没有检索到可用的条文原文，无法据此解释依据。",
+      "action": "请人工核对规则命中的法规条款，或删除无法核对的依据表述。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "规则依据"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "",
+  "platforms": {
+    "xhs": "",
+    "douyin": "",
+    "wechat": ""
+  },
+  "usage": {
+    "promptTokens": 1373,
+    "completionTokens": 643,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "citationIssues": [
+    {
+      "type": "no_context",
+      "law": null,
+      "article": null,
+      "group": "manualChecks",
+      "id": null,
+      "field": null,
+      "raw": "",
+      "message": "规则命中了法条，但本次没有检索到可用的条文原文，无法据此解释依据。"
+    }
+  ],
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.397258,
+    "remainingCny": 29.602742,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

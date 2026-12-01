@@ -1,0 +1,185 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "国宴用酒，纯粮酿造。\n喝了不上头，第二天不头疼。\n窖藏三十年，限量发售。\n扫码验真，假一赔十。",
+  "summary": "该文本为白酒宣传文案，包含国宴用酒、不上头、窖藏三十年、限量发售、假一赔十等多项需核验的宣传主张，未提供对应资质或事实依据。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "国宴用酒无授权依据",
+      "reason": "文本宣称该酒为“国宴用酒”，但未提供相关官方授权或使用证明，属于无法核实的特殊身份背书表述。",
+      "riskLevel": "high",
+      "quote": "国宴用酒",
+      "locationHint": "文本首行",
+      "suggestion": "删除该表述，或补充国宴相关官方授权文件后再使用。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 0,
+        "end": 4,
+        "label": "原文第 1 位起"
+      }
+    },
+    {
+      "title": "不上头不头疼无实测依据",
+      "reason": "文本宣称饮用后“不上头，第二天不头疼”，属于体验效果承诺，未提供相关临床或用户实测数据支撑，且存在功效暗示风险。",
+      "riskLevel": "high",
+      "quote": "喝了不上头，第二天不头疼",
+      "locationHint": "文本第二行",
+      "suggestion": "删除该效果承诺表述。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 11,
+        "end": 23,
+        "label": "原文第 12 位起"
+      }
+    },
+    {
+      "title": "窖藏三十年无证明材料",
+      "reason": "文本宣称产品“窖藏三十年”，未提供窖藏时间对应的生产批次、窖藏档案等证明材料，年份表述真实性无法确认。",
+      "riskLevel": "high",
+      "quote": "窖藏三十年",
+      "locationHint": "文本第三行",
+      "suggestion": "删除该年份表述，或补充窖藏时间的官方证明文件。",
+      "id": "AI-F3",
+      "location": {
+        "type": "textRange",
+        "start": 25,
+        "end": 30,
+        "label": "原文第 26 位起"
+      }
+    },
+    {
+      "title": "限量发售无数量依据",
+      "reason": "文本宣称产品“限量发售”，未提供具体限量数量、发售范围等相关说明，限量真实性无法确认。",
+      "riskLevel": "medium",
+      "quote": "限量发售",
+      "locationHint": "文本第三行",
+      "suggestion": "补充具体限量数量与发售规则，或删除该表述。",
+      "id": "AI-F4",
+      "location": {
+        "type": "textRange",
+        "start": 31,
+        "end": 35,
+        "label": "原文第 32 位起"
+      }
+    },
+    {
+      "title": "假一赔十需确认适用条件",
+      "reason": "文本宣称“假一赔十”，未明确假货的判定标准、适用场景、赔付流程及相关法律依据，容易引发消费纠纷。",
+      "riskLevel": "medium",
+      "quote": "扫码验真，假一赔十",
+      "locationHint": "文本第四行",
+      "suggestion": "补充明确的假货判定、赔付规则与法律依据，或删除该表述。",
+      "id": "AI-F5",
+      "location": {
+        "type": "textRange",
+        "start": 37,
+        "end": 46,
+        "label": "原文第 38 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "RIGHTS_OR_IDENTITY",
+      "title": "国宴用酒授权核验",
+      "reason": "需核实该酒是否具备被授权使用“国宴用酒”表述的官方文件或相关资质。",
+      "action": "请提供国宴相关授权证明文件，确认该表述的合法性与使用范围。",
+      "locationHint": "文本首行",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "不上头不头疼效果依据核验",
+      "reason": "该饮用效果表述无相关实测数据、用户反馈或检测报告支撑。",
+      "action": "请提供该表述对应的检测报告、用户实测数据或相关证明材料，无法提供则删除该表述。",
+      "locationHint": "文本第二行",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "窖藏三十年年份核验",
+      "reason": "窖藏三十年的表述无对应的生产批次、窖藏档案等证明材料。",
+      "action": "请提供产品窖藏时间的证明文件、生产批次记录等材料，无法提供则删除该表述。",
+      "locationHint": "文本第三行",
+      "id": "AI-M3",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "限量发售真实性核验",
+      "reason": "限量发售的表述无具体限量数量、发售计划等支撑材料。",
+      "action": "请提供本次发售的具体限量数量、发售规则等证明材料，无法提供则删除该表述。",
+      "locationHint": "文本第三行",
+      "id": "AI-M4",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "假一赔十规则核验",
+      "reason": "假一赔十的表述未明确判定标准与赔付规则，需核实其是否符合相关法律规定。",
+      "action": "请提供“假一赔十”的具体判定标准、赔付流程及法律依据说明，无法提供则删除该表述。",
+      "locationHint": "文本第四行",
+      "id": "AI-M5",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "本产品支持扫码验真。",
+  "platforms": {
+    "xhs": "本产品支持扫码验真，可通过扫码渠道核验产品真伪。",
+    "douyin": "本产品支持扫码验真，欢迎了解产品相关信息。",
+    "wechat": "本产品支持扫码验真，可通过官方扫码渠道核验产品真伪。"
+  },
+  "usage": {
+    "promptTokens": 1308,
+    "completionTokens": 1075,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.247355,
+    "remainingCny": 29.752645,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "儿童专用酱油，零添加，减盐50%。补充氨基酸，增强抵抗力。国家认证有机产品。买二送一。",
+  "summary": "待审文本为儿童酱油营销文案，含功效宣称、有机认证表述及促销信息。已匹配1项规则，另有多项事实与功效宣称需人工核验。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "使用国家名义为商品作推荐证明",
+      "reason": "文案中“国家认证”表述属于借国家机关名义为商品作推荐、证明，匹配规则CRT-002@31-35。",
+      "riskLevel": "high",
+      "quote": "国家认证",
+      "locationHint": "文本第三行开头",
+      "suggestion": "删除“国家认证”表述，仅在持有有效有机认证证书的前提下，客观标注“有机产品”并注明认证机构名称。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 31,
+        "end": 35,
+        "label": "原文第 32 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "“零添加”宣称需提供配料表依据",
+      "reason": "文案称“零添加”，需核验产品配料表，确认未添加防腐剂、色素、香精等物质，且符合食品标签相关规定。",
+      "action": "要求商家提供该酱油完整配料表及检测报告，核实“零添加”的具体指向与合规性。",
+      "locationHint": "文本第一行",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "“减盐50%”需提供对比依据",
+      "reason": "文案称“减盐50%”，需明确对比基准（如与普通酱油或某类产品对比），并提供检测数据支撑。",
+      "action": "要求商家提供减盐比例的对比依据及营养成分检测报告，确认对比基准与数据真实性。",
+      "locationHint": "文本第一行末尾",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "“补充氨基酸，增强抵抗力”功效宣称需核验",
+      "reason": "普通食品不得宣称保健或疾病预防功能，“增强抵抗力”属于功效暗示，需核验是否具备相关资质或检测依据。",
+      "action": "要求商家提供该产品的食品生产许可类别，确认是否为普通食品；若为普通食品，需删除功效宣称。",
+      "locationHint": "文本第二行",
+      "id": "AI-M3",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "“有机产品”认证需核验证书",
+      "reason": "文案称“有机产品”，需核验是否持有有效期内的有机产品认证证书，且认证范围覆盖该产品。",
+      "action": "要求商家提供有机产品认证证书及认证机构信息，确认证书有效性与产品覆盖范围。",
+      "locationHint": "文本第三行",
+      "id": "AI-M4",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "“买二送一”促销规则需明确",
+      "reason": "促销活动需明确活动期限、赠送产品规格、是否有数量限制等条件，避免误导消费者。",
+      "action": "要求商家补充促销活动的具体规则，包括活动时间、赠送产品、参与条件等。",
+      "locationHint": "文本第四行",
+      "id": "AI-M5",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    },
+    {
+      "id": "LAW-CONTEXT-MISSING",
+      "reasonCode": "LAW_CONTEXT_UNAVAILABLE",
+      "title": "未能检索到法条原文",
+      "reason": "规则命中了法条，但本次没有检索到可用的条文原文，无法据此解释依据。",
+      "action": "请人工核对规则命中的法规条款，或删除无法核对的依据表述。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "规则依据"
+      }
+    }
+  ],
+  "suggestions": [
+    {
+      "violationId": "CRT-002@31-35",
+      "original": "国家认证",
+      "replacement": "有机产品",
+      "reason": "删除借国家名义的表述，仅在持有有效有机认证的前提下客观标注产品属性。",
+      "id": "AI-S1"
+    }
+  ],
+  "rewrittenText": "儿童酱油，配料表以实际产品为准，减盐比例以检测报告为准。有机产品（需提供有效认证证书）。买二送一（活动规则详见店铺说明）。",
+  "platforms": {
+    "xhs": "儿童酱油，配料及减盐比例以产品实际标识和检测报告为准。有机产品需提供有效认证证书。买二送一活动规则详见店铺说明。",
+    "douyin": "儿童酱油，配料、减盐比例以产品实际标识为准。有机产品需提供有效认证。买二送一活动规则详见店铺。",
+    "wechat": "儿童酱油，配料及减盐比例以产品实际标识和检测报告为准。有机产品需提供有效认证证书。买二送一活动规则详见店铺说明。"
+  },
+  "usage": {
+    "promptTokens": 1345,
+    "completionTokens": 925,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "citationIssues": [
+    {
+      "type": "no_context",
+      "law": null,
+      "article": null,
+      "group": "manualChecks",
+      "id": null,
+      "field": null,
+      "raw": "",
+      "message": "规则命中了法条，但本次没有检索到可用的条文原文，无法据此解释依据。"
+    }
+  ],
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.412904,
+    "remainingCny": 29.587096,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

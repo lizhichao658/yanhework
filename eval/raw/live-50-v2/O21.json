@@ -1,0 +1,131 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "艾瑞万益生菌固体饮料，对便秘、幽门螺旋杆菌、胃炎、溃疡有作用。",
+  "summary": "待审文案为普通食品，直接宣称对便秘、幽门螺旋杆菌、胃炎、溃疡有作用，可能涉及普通食品宣称疾病治疗/保健功能及绝对化效果承诺，需人工核验资质与依据。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "普通食品宣称疾病治疗/保健功能风险",
+      "reason": "益生菌固体饮料通常按普通食品管理，未提供保健食品或药品资质的情况下，宣称对便秘、幽门螺旋杆菌、胃炎、溃疡有作用，可能构成疾病治疗/保健功能暗示。",
+      "riskLevel": "high",
+      "quote": "对便秘、幽门螺旋杆菌、胃炎、溃疡有作用。",
+      "locationHint": "文本后半句",
+      "suggestion": "删除所有疾病/症状相关表述；如确有依据，需提供保健食品蓝帽批件或药品批准证明，并按核准功能范围表达。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 11,
+        "end": 31,
+        "label": "原文第 12 位起"
+      }
+    },
+    {
+      "title": "效果承诺无证据支撑风险",
+      "reason": "原文使用“有作用”直接表达治疗/改善效果，未提供临床、实验或官方批准文件，属于未经证实的效果承诺。",
+      "riskLevel": "high",
+      "quote": "对便秘、幽门螺旋杆菌、胃炎、溃疡有作用。",
+      "locationHint": "文本后半句",
+      "suggestion": "在未取得证据前删除效果表述，仅保留产品名称和类别等客观信息。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 11,
+        "end": 31,
+        "label": "原文第 12 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "产品资质与批准功能核验",
+      "reason": "需确认该产品是普通食品、保健食品还是药品。若为保健食品，需核对蓝帽批件及核准功能；若为药品，需核对药品批准文号。",
+      "action": "提供产品生产许可证、保健食品注册/备案凭证或药品批准证明，并确认核准功能/适应症。",
+      "locationHint": "全文涉及功效描述",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "功效宣称依据核验",
+      "reason": "针对便秘、幽门螺旋杆菌、胃炎、溃疡的作用表述，需提供对应的科学文献、临床试验或官方批准文件。",
+      "action": "提供功效宣称的研究依据或批准文件；无依据则删除相关表述。",
+      "locationHint": "文本后半句",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "RIGHTS_OR_IDENTITY",
+      "title": "广告发布主体与授权核验",
+      "reason": "需确认发布主体是否具备该产品生产/经营资质，以及是否获得品牌方授权。",
+      "action": "提供营业执照、食品经营许可证及品牌授权文件。",
+      "locationHint": "全文产品名称部分",
+      "id": "AI-M3",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [
+    {
+      "violationId": "",
+      "original": "对便秘、幽门螺旋杆菌、胃炎、溃疡有作用。",
+      "replacement": "（删除该句）",
+      "reason": "在未提供保健食品/药品资质及功效依据前，删除疾病相关表述。",
+      "id": "AI-S1"
+    },
+    {
+      "violationId": "",
+      "original": "艾瑞万益生菌固体饮料",
+      "replacement": "艾瑞万益生菌固体饮料",
+      "reason": "产品名称与类别为客观信息，可保留。",
+      "id": "AI-S2"
+    }
+  ],
+  "rewrittenText": "艾瑞万益生菌固体饮料。",
+  "platforms": {
+    "xhs": "艾瑞万益生菌固体饮料，欢迎了解。",
+    "douyin": "艾瑞万益生菌固体饮料。",
+    "wechat": "艾瑞万益生菌固体饮料。"
+  },
+  "usage": {
+    "promptTokens": 1284,
+    "completionTokens": 744,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.325779,
+    "remainingCny": 29.674221,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

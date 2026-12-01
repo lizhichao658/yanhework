@@ -1,0 +1,101 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "松原肛肠医院是北京安氏疗法松原分中心，中国医师协会肛肠专业委员会会员单位，卫生部北京中日友好医院安氏疗法分院。",
+  "summary": "待审文本为松原肛肠医院的机构资质宣传内容，涉及多项外部机构授权、会员单位及分院身份表述，未提供对应证明材料，需人工核验资质真实性与授权有效性。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "机构资质与授权表述缺乏证明依据",
+      "reason": "文本中提及的北京安氏疗法松原分中心、中国医师协会肛肠专业委员会会员单位、卫生部北京中日友好医院安氏疗法分院均属于外部机构授予的身份或合作资质，当前未提供任何授权文件、会员证书或合作协议作为支撑，无法确认表述真实性，存在虚假宣传或冒用资质的风险。",
+      "riskLevel": "high",
+      "quote": "松原肛肠医院是北京安氏疗法松原分中心，中国医师协会肛肠专业委员会会员单位，卫生部北京中日友好医院安氏疗法分院。",
+      "locationHint": "全文",
+      "suggestion": "需提供对应授权文件、会员证书、合作协议等证明材料，经核验属实后方可保留相关表述，否则应删除全部资质宣传内容。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 0,
+        "end": 55,
+        "label": "原文第 1 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "核验北京安氏疗法松原分中心授权真实性",
+      "reason": "文本宣称松原肛肠医院为北京安氏疗法松原分中心，需确认是否存在北京安氏疗法官方出具的有效授权文件，授权范围、期限是否覆盖该宣传内容。",
+      "action": "要求商家提供北京安氏疗法官方出具的分中心授权证书、合作协议等证明材料，核验授权主体、范围与有效期。",
+      "locationHint": "全文",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "核验中国医师协会会员单位资质有效性",
+      "reason": "文本宣称松原肛肠医院为中国医师协会肛肠专业委员会会员单位，需确认该会员资质是否真实有效，是否在有效期内。",
+      "action": "要求商家提供中国医师协会肛肠专业委员会出具的会员单位证书或官方公示文件，核验会员资质状态与有效期。",
+      "locationHint": "全文",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "核验中日友好医院安氏疗法分院合作关系",
+      "reason": "文本宣称松原肛肠医院为卫生部北京中日友好医院安氏疗法分院，需确认是否存在中日友好医院官方出具的分院合作授权，同时需注意卫生部机构已改革调整，需确认表述的合规性。",
+      "action": "要求商家提供中日友好医院官方出具的分院合作授权文件，同时核验“卫生部”相关表述是否符合当前机构名称规范。",
+      "locationHint": "全文",
+      "id": "AI-M3",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "松原肛肠医院。",
+  "platforms": {
+    "xhs": "松原肛肠医院。",
+    "douyin": "松原肛肠医院。",
+    "wechat": "松原肛肠医院。"
+  },
+  "usage": {
+    "promptTokens": 1296,
+    "completionTokens": 654,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.476523,
+    "remainingCny": 29.523477,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

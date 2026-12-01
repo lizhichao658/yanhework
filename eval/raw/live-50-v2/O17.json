@@ -1,0 +1,142 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "有机紫苏籽油α—亚麻酸，改善、缓解、抗癌。",
+  "summary": "素材为纯文本宣传，宣称产品含α-亚麻酸，并作出改善、缓解、抗癌三类功效表述。未随附任何有机认证、成分检测、功效证明或适用范围材料，相关功效宣称风险较高。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "宣称产品具有抗癌功效",
+      "reason": "普通食品或食用油宣传抗癌属于直接的医疗功效宣称，可能误导消费者认为该产品可用于肿瘤预防或治疗。当前文本未提供医疗审批或循证依据。",
+      "riskLevel": "high",
+      "quote": "抗癌。",
+      "locationHint": "句末，无图像媒体。",
+      "suggestion": "删除“抗癌”表述；如确有相关资质，需另行提供医疗或保健食品批准文件，并由人工判断是否可使用对应规范用语。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 18,
+        "end": 21,
+        "label": "原文第 19 位起"
+      }
+    },
+    {
+      "title": "功效指向不明确",
+      "reason": "“改善、缓解”未说明改善、缓解的对象、条件或症状，容易被理解为对某种疾病或不适具有作用。普通食品不得以此方式暗示疾病预防或治疗功能。",
+      "riskLevel": "high",
+      "quote": "改善、缓解、",
+      "locationHint": "句中，无图像媒体。",
+      "suggestion": "删除该表述；如需描述营养成分，应限定为营养成分客观含量说明，不延伸到健康或疾病效果。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 12,
+        "end": 18,
+        "label": "原文第 13 位起"
+      }
+    },
+    {
+      "title": "“有机”属性缺少证明线索",
+      "reason": "文本使用“有机紫苏籽油”，但本次未附带有机认证证书、产品批次或认证编号。不能仅凭文字判断其有机资质合法有效。",
+      "riskLevel": "medium",
+      "quote": "有机紫苏籽油",
+      "locationHint": "句首，无图像媒体。",
+      "suggestion": "先核验有机认证范围、批次和有效期；未核实前可改为“紫苏籽油”，避免在文案中保留未证实的有机属性。",
+      "id": "AI-F3",
+      "location": {
+        "type": "textRange",
+        "start": 0,
+        "end": 6,
+        "label": "原文第 1 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "需核验有机认证与批次对应关系",
+      "reason": "文中出现“有机紫苏籽油”，但本次素材未提供有机认证证书、认证编号、产品批次或委托加工协议。",
+      "action": "请商家提供有机认证证书、认证范围、有效期以及与该产品批次对应的证明材料。",
+      "locationHint": "全文文本，无图像媒体。",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "需核验α-亚麻酸含量与检测依据",
+      "reason": "文本提及α-亚麻酸，但未提供检测报告、营养成分表或含量数值，无法确认成分表述与产品标签一致。",
+      "action": "请商家提供产品检测报告或营养成分标签，确认α-亚麻酸是否为标注成分及含量范围。",
+      "locationHint": "全文文本，无图像媒体。",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "RIGHTS_OR_IDENTITY",
+      "title": "需确认产品资质类别",
+      "reason": "当前无法判断该产品属于普通食品、保健食品还是其他类别。若涉及疾病功效宣称，需对应审批文件；仅凭文本无法定性。",
+      "action": "请商家提供产品生产许可、备案或注册资料，确认可宣传范围后再决定文案方向。",
+      "locationHint": "全文文本，无图像媒体。",
+      "id": "AI-M3",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "AI-S-INVALID0",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "紫苏籽油，标注有α—亚麻酸成分。（有机属性及功效描述需以核验材料为准）",
+  "platforms": {
+    "xhs": "紫苏籽油，标签显示含α—亚麻酸。有机属性和功效表述以实际认证、检测文件为准。",
+    "douyin": "紫苏籽油，标签显示含α—亚麻酸。具体资质和宣传口径以核验材料为准。",
+    "wechat": "紫苏籽油，标签显示含α—亚麻酸。有机资质与功效宣称需核验证书后再规范使用。"
+  },
+  "usage": {
+    "promptTokens": 1279,
+    "completionTokens": 913,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.314467,
+    "remainingCny": 29.685533,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

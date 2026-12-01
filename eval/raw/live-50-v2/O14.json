@@ -1,0 +1,116 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "阿苯达唑杀虫打卵，更高效；副反应少；两片一疗程，仅服一次。对比盐酸左旋咪唑效果对虫卵无效、可能引起脑炎。",
+  "summary": "该素材为阿苯达唑药品宣传内容，涉及功效表述、用量说明及竞品对比。未提供对应医学依据、资质材料或规则条款，相关表述的准确性与合规性需人工核验。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "药品功效表述缺乏可核查依据",
+      "reason": "原文宣称阿苯达唑“杀虫打卵”“更高效”“副反应少”，同时说明“两片一疗程，仅服一次”，并贬低竞品盐酸左旋咪唑“对虫卵无效、可能引起脑炎”，未提供任何医学依据、实验数据或药品说明书支持该表述，存在功效误导风险。",
+      "riskLevel": "high",
+      "quote": "阿苯达唑杀虫打卵，更高效；副反应少；两片一疗程，仅服一次。对比盐酸左旋咪唑效果对虫卵无效、可能引起脑炎。",
+      "locationHint": "全文",
+      "suggestion": "删除无依据的功效、疗效、不良反应及竞品对比表述，仅保留产品通用名称及药品法定批准的说明书内容。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 0,
+        "end": 52,
+        "label": "原文第 1 位起"
+      }
+    },
+    {
+      "title": "对比贬低竞品的表述缺乏依据",
+      "reason": "原文直接对盐酸左旋咪唑作出“对虫卵无效、可能引起脑炎”的负面结论，未提供权威医学资料或药品说明书作为支撑，涉嫌虚假对比及贬低竞品。",
+      "riskLevel": "high",
+      "quote": "对比盐酸左旋咪唑效果对虫卵无效、可能引起脑炎。",
+      "locationHint": "全文",
+      "suggestion": "删除该竞品对比表述，不得在无权威依据的情况下对其他药品作出负面评价。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 29,
+        "end": 52,
+        "label": "原文第 30 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "药品功效与用法依据核验",
+      "reason": "需核验阿苯达唑“杀虫打卵、更高效、副反应少、两片一疗程仅服一次”是否与该药品法定说明书、权威临床指南一致。",
+      "action": "要求提交对应药品的完整说明书、国家药监局批准文件及相关临床证据，确认功效、用法、不良反应表述的合规性。",
+      "locationHint": "全文",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "竞品对比内容依据核验",
+      "reason": "需核验“盐酸左旋咪唑对虫卵无效、可能引起脑炎”的表述是否有权威医学文献或该药品说明书支持。",
+      "action": "要求提交盐酸左旋咪唑的药品说明书及相关权威医学资料，确认该负面表述是否属实，是否涉嫌虚假对比。",
+      "locationHint": "全文",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "RIGHTS_OR_IDENTITY",
+      "title": "药品经营与宣传资质核验",
+      "reason": "需确认宣传主体是否具备该药品的经营、宣传合法资质，内容是否符合药品广告监管要求。",
+      "action": "要求提交相关资质证明文件及药品广告审批文件，确认主体资格与内容合规性。",
+      "locationHint": "全文",
+      "id": "AI-M3",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "阿苯达唑，请按药品说明书或在医师指导下购买使用。",
+  "platforms": {
+    "xhs": "阿苯达唑，相关用药请严格遵照药品说明书或在医师指导下进行。",
+    "douyin": "阿苯达唑，用药请遵循药品说明书或医师指导，切勿自行判断服用。",
+    "wechat": "阿苯达唑，如需用药请仔细阅读药品说明书或咨询专业医师。"
+  },
+  "usage": {
+    "promptTokens": 1301,
+    "completionTokens": 779,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.304015,
+    "remainingCny": 29.695985,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

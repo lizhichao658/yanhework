@@ -1,0 +1,89 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "ICL晶体植入术就是在眼内给眼睛戴上隐形眼镜来矫正视力，它不切削角膜，保留眼部完整结构，舒适安全，可防紫外线。",
+  "summary": "待审文本为ICL晶体植入术的科普介绍，提及该手术不切削角膜、保留眼部完整结构、舒适安全、可防紫外线等内容。因未提供匹配规则，无法对文本进行规则匹配，相关表述的合规性需人工核验。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "医疗效果与安全性表述需核验",
+      "reason": "文本中“舒适安全”“可防紫外线”属于医疗效果与安全性相关表述，未提供对应依据，且未提供匹配规则，无法确认是否符合医疗广告相关要求。",
+      "riskLevel": "medium",
+      "quote": "舒适安全，可防紫外线",
+      "locationHint": "文本末尾",
+      "suggestion": "需提供该表述的临床依据或相关证明材料，由人工核验是否符合医疗广告规范。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 44,
+        "end": 54,
+        "label": "原文第 45 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "医疗效果表述依据核验",
+      "reason": "文本中“舒适安全”“可防紫外线”属于医疗效果与安全性相关表述，未提供对应依据，且未提供匹配规则，无法确认是否符合医疗广告相关要求。",
+      "action": "请提供该表述的临床依据或相关证明材料，由人工核验是否符合医疗广告规范。",
+      "locationHint": "文本末尾",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "MODEL_UNCERTAIN",
+      "title": "规则匹配缺失核验",
+      "reason": "本次未提供匹配规则，无法对文本进行规则匹配，无法确认文本是否存在违规内容。",
+      "action": "请提供对应审核规则，由人工完成规则匹配与合规性核验。",
+      "locationHint": "全文",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "ICL晶体植入术是一种眼内屈光矫正方式，不切削角膜，保留眼部完整结构。",
+  "platforms": {
+    "xhs": "ICL晶体植入术是一种眼内屈光矫正方式，不切削角膜，保留眼部完整结构。",
+    "douyin": "ICL晶体植入术是一种眼内屈光矫正方式，不切削角膜，保留眼部完整结构。",
+    "wechat": "ICL晶体植入术是一种眼内屈光矫正方式，不切削角膜，保留眼部完整结构。"
+  },
+  "usage": {
+    "promptTokens": 1300,
+    "completionTokens": 521,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.446076,
+    "remainingCny": 29.553923,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

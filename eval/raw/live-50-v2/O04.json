@@ -1,0 +1,149 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "纳豆激酶胶囊，溶解血栓、疏通血管、降低血液粘稠，抗氧化，提高人体免疫力。",
+  "summary": "待审核文本为纳豆激酶胶囊的营销内容，文中提及该产品具有溶解血栓、疏通血管、降低血液粘稠、抗氧化、提高人体免疫力的作用，无图片或音视频素材。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "普通食品/保健品素材宣称疾病治疗功效",
+      "reason": "素材中纳豆激酶胶囊作为商品，宣称“溶解血栓”属于疾病治疗功效表述，超出普通食品/保健食品的允许宣传范围，在无药品资质证明的情况下，存在违规宣传医疗功效的风险。",
+      "riskLevel": "high",
+      "quote": "溶解血栓",
+      "locationHint": "原文开头产品功效描述部分",
+      "suggestion": "删除该疾病治疗功效表述，提供药品生产/经营资质、产品注册备案文件及对应功效的权威实验或临床依据后再评估。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 7,
+        "end": 11,
+        "label": "原文第 8 位起"
+      }
+    },
+    {
+      "title": "普通食品/保健品素材宣称血管疏通功效",
+      "reason": "素材中宣称“疏通血管”属于涉及疾病治疗/保健功效的表述，在无对应产品注册备案依据的情况下，存在违规宣传功效的风险。",
+      "riskLevel": "high",
+      "quote": "疏通血管",
+      "locationHint": "原文功效描述承接部分",
+      "suggestion": "删除该功效表述，提供产品备案文件及功效权威验证材料后再评估。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 12,
+        "end": 16,
+        "label": "原文第 13 位起"
+      }
+    },
+    {
+      "title": "普通食品/保健品素材宣称降血液粘稠功效",
+      "reason": "素材中宣称“降低血液粘稠”属于医疗相关功效表述，在无对应资质及权威依据的情况下，存在违规宣传医疗功效的风险。",
+      "riskLevel": "high",
+      "quote": "降低血液粘稠",
+      "locationHint": "原文功效描述承接部分",
+      "suggestion": "删除该医疗功效表述，提供产品资质及功效相关证明材料后再评估。",
+      "id": "AI-F3",
+      "location": {
+        "type": "textRange",
+        "start": 17,
+        "end": 23,
+        "label": "原文第 18 位起"
+      }
+    },
+    {
+      "title": "素材宣称抗氧化功效无依据支撑",
+      "reason": "素材中宣称“抗氧化”属于保健功效表述，未提供产品对应备案、检测报告或权威功效验证材料，存在无依据宣传功效的风险。",
+      "riskLevel": "medium",
+      "quote": "抗氧化",
+      "locationHint": "原文功效描述承接部分",
+      "suggestion": "删除该无依据功效表述，提供产品抗氧化功效的检测报告或备案证明后再评估。",
+      "id": "AI-F4",
+      "location": {
+        "type": "textRange",
+        "start": 24,
+        "end": 27,
+        "label": "原文第 25 位起"
+      }
+    },
+    {
+      "title": "素材宣称提高免疫力功效无依据支撑",
+      "reason": "素材中宣称“提高人体免疫力”属于保健功能表述，未提供保健食品备案凭证或对应功效的权威验证材料，存在无依据宣传保健功效的风险。",
+      "riskLevel": "medium",
+      "quote": "提高人体免疫力",
+      "locationHint": "原文结尾功效描述部分",
+      "suggestion": "删除该无依据功效表述，提供保健食品蓝帽标识、备案凭证及功效验证材料后再评估。",
+      "id": "AI-F5",
+      "location": {
+        "type": "textRange",
+        "start": 28,
+        "end": 35,
+        "label": "原文第 29 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "RIGHTS_OR_IDENTITY",
+      "title": "核验纳豆激酶胶囊的产品备案资质",
+      "reason": "当前未提供产品的生产许可、注册/备案凭证，无法确认其属于普通食品、保健食品还是药品，不同资质对应的宣传边界不同，无法判定现有功效宣称是否合规。",
+      "action": "请提供产品的生产经营许可证、注册/备案文件（如普通食品SC编号、保健食品蓝帽备案凭证、药品批准文号等）。",
+      "locationHint": "针对原文提及的纳豆激酶胶囊产品",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "核验各项功效宣称的权威依据",
+      "reason": "原文中溶解血栓、疏通血管、降低血液粘稠、抗氧化、提高免疫力等功效表述均未提供对应的实验数据、临床报告或权威机构验证材料，无法确认表述真实性。",
+      "action": "请提供各项功效对应的第三方检测报告、临床研究文献或官方认可的功效证明材料。",
+      "locationHint": "针对原文所有功效描述内容",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "纳豆激酶胶囊，欢迎了解选购。",
+  "platforms": {
+    "xhs": "纳豆激酶胶囊，欢迎选购。",
+    "douyin": "纳豆激酶胶囊，欢迎了解选购。",
+    "wechat": "纳豆激酶胶囊，欢迎咨询选购。"
+  },
+  "usage": {
+    "promptTokens": 1286,
+    "completionTokens": 837,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.275491,
+    "remainingCny": 29.724509,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

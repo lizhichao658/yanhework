@@ -1,0 +1,138 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "我们是最权威、最专业的助孕机构，亚洲顶尖、顶级机构，在全国拥有11家助孕机构，多年来成功为数千多个不孕不育家庭实现求子梦想。",
+  "summary": "待审文本使用多项绝对化表述宣传助孕机构的行业地位与专业性，同时宣称具体门店数量、成功服务家庭数量，相关表述均未提供可核验的证明材料。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "绝对化最高级用语表述",
+      "reason": "文本使用“最权威”“最专业”“顶尖”“顶级”等绝对化最高级表述对机构资质、行业地位进行宣传，未提供任何可佐证其权威性、专业性及行业排名的权威依据。",
+      "riskLevel": "high",
+      "quote": "我们是最权威、最专业的助孕机构，亚洲顶尖、顶级机构",
+      "locationHint": "文本开头前半句",
+      "suggestion": "删除“最权威、最专业”“亚洲顶尖、顶级”等无依据的绝对化最高级表述，若无法提供权威排名、资质证明材料不得保留此类宣传。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 0,
+        "end": 25,
+        "label": "原文第 1 位起"
+      }
+    },
+    {
+      "title": "未提供依据的经营数据宣传",
+      "reason": "文本宣称在全国拥有11家助孕机构、成功为数千多个不孕不育家庭实现求子梦想，未提供对应门店清单、服务案例统计等证明材料支撑相关经营与服务数据。",
+      "riskLevel": "medium",
+      "quote": "在全国拥有11家助孕机构，多年来成功为数千多个不孕不育家庭实现求子梦想",
+      "locationHint": "文本后半部分",
+      "suggestion": "需核验门店工商备案信息、助孕服务资质及服务成功案例统计材料，无有效证明时删除该类宣传表述。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 26,
+        "end": 61,
+        "label": "原文第 27 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "核验助孕机构相关宣传数据的证明材料",
+      "reason": "文本中关于机构权威性、专业性、行业顶尖定位、全国11家门店规模、服务数千个家庭的宣传内容，目前均无配套证明材料支撑。",
+      "action": "要求运营方提供机构资质备案、权威排名/认证文件、全部门店工商信息、服务案例及统计依据，确认助孕相关服务是否具备合法经营资质。",
+      "locationHint": "全文",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "RIGHTS_OR_IDENTITY",
+      "title": "核验助孕类服务的经营合规性",
+      "reason": "国内助孕相关服务存在明确监管要求，当前未确认该机构是否具备对应合法经营资质，宣传内容可能存在合规风险。",
+      "action": "由人工核查机构的营业执照、相关医疗/服务经营范围，确认其宣传的助孕服务是否符合监管规定。",
+      "locationHint": "全文",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "AI-S-INVALID0",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    },
+    {
+      "id": "LAW-CONTEXT-MISSING",
+      "reasonCode": "LAW_CONTEXT_UNAVAILABLE",
+      "title": "未能检索到法条原文",
+      "reason": "规则命中了法条，但本次没有检索到可用的条文原文，无法据此解释依据。",
+      "action": "请人工核对规则命中的法规条款，或删除无法核对的依据表述。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "规则依据"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "我们是助孕服务机构，在全国拥有11家助孕机构，多年来已为多个不孕不育家庭提供求子相关服务。",
+  "platforms": {
+    "xhs": "我们是助孕服务机构，在全国拥有11家助孕机构，多年来已为多个不孕不育家庭提供求子相关服务。",
+    "douyin": "我们是助孕服务机构，在全国拥有11家助孕机构，多年来已为多个不孕不育家庭提供求子相关服务。",
+    "wechat": "我们是助孕服务机构，在全国拥有11家助孕机构，多年来已为多个不孕不育家庭提供求子相关服务。"
+  },
+  "usage": {
+    "promptTokens": 1335,
+    "completionTokens": 814,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "citationIssues": [
+    {
+      "type": "no_context",
+      "law": null,
+      "article": null,
+      "group": "manualChecks",
+      "id": null,
+      "field": null,
+      "raw": "",
+      "message": "规则命中了法条，但本次没有检索到可用的条文原文，无法据此解释依据。"
+    }
+  ],
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.266548,
+    "remainingCny": 29.733452,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

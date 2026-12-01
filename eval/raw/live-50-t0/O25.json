@@ -1,0 +1,62 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "学员张同学：报班后三个月，成绩从380分提高到620分，成功上岸。",
+  "summary": "待审文本为教育培训类学员成绩提升宣传，未提供对应规则库与法律依据，无法完成规则匹配与合规判定，需人工核验学员案例真实性、成绩数据来源及宣传合规性。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "学员成绩提升案例缺乏可核验依据",
+      "reason": "文本宣称学员张同学报班三个月成绩从380分提升至620分并成功上岸，未提供该学员的真实身份信息、原始成绩单、录取证明等可核验材料，无法确认案例真实性，存在虚假宣传风险。",
+      "action": "要求提供该学员的真实身份信息、报班记录、前后两次考试的官方成绩单、录取通知书或其他可证明上岸的官方材料，核验案例真实性。",
+      "locationHint": "全文",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "MODEL_UNCERTAIN",
+      "title": "无对应规则库与法律依据无法完成合规判定",
+      "reason": "本次审核未提供匹配规则与适用法律条款，无法判断该教育培训类学员案例宣传是否符合广告法、民办教育促进法等相关规定，也无法识别是否存在违规承诺效果等问题。",
+      "action": "补充教育培训广告相关的审核规则与适用法律条款，由人工结合规则与材料完成最终合规判定。",
+      "locationHint": "全文",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "",
+  "platforms": {
+    "xhs": "",
+    "douyin": "",
+    "wechat": ""
+  },
+  "usage": {
+    "promptTokens": 1290,
+    "completionTokens": 364,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.48371,
+    "remainingCny": 29.51629,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

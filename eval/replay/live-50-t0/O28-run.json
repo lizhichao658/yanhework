@@ -1,0 +1,104 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "安宫牛黄丸，家中常备，预防中风，人人可买。",
+  "summary": "待审文本为安宫牛黄丸的推广内容，宣称产品可预防中风、适合所有人购买，涉及疾病预防功效表述，未提供相关依据，存在较高合规风险。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "宣称安宫牛黄丸可预防中风，涉及疾病预防功效表述",
+      "reason": "安宫牛黄丸属于药品，文本中“预防中风”的表述属于疾病预防相关功效宣称，未提供对应的药品说明书、审批文件等有效依据，存在合规风险。",
+      "riskLevel": "high",
+      "quote": "预防中风",
+      "locationHint": "文本正文",
+      "suggestion": "删除“预防中风”的功效表述，不得宣传疾病预防、治疗相关作用。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 11,
+        "end": 15,
+        "label": "原文第 12 位起"
+      }
+    },
+    {
+      "title": "宣称人人可买，未提示药品使用禁忌",
+      "reason": "安宫牛黄丸为药品，存在适用人群和禁忌，“人人可买”的表述未提示用药风险，可能误导消费者随意购买使用。",
+      "riskLevel": "medium",
+      "quote": "人人可买",
+      "locationHint": "文本正文",
+      "suggestion": "删除“人人可买”的表述，如需推广应提示药品需在专业医师指导下使用，明确适用人群和禁忌。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 16,
+        "end": 20,
+        "label": "原文第 17 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "核验安宫牛黄丸的药品资质及功效依据",
+      "reason": "文本涉及药品功效宣称，未提供对应的药品注册批件、说明书等证明材料，无法确认“预防中风”表述的合规性。",
+      "action": "要求商家提供安宫牛黄丸的药品注册证书、产品说明书，确认其获批的功效范围，核实是否允许进行相关宣传。",
+      "locationHint": "文本正文",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "RIGHTS_OR_IDENTITY",
+      "title": "核验推广主体的药品经营资质",
+      "reason": "推广药品需具备相应的经营资质，当前未提供相关资质证明。",
+      "action": "要求商家提供药品经营许可证等相关资质文件，确认其具备合法推广该药品的资格。",
+      "locationHint": "文本正文",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "安宫牛黄丸，家中常备。",
+  "platforms": {
+    "xhs": "安宫牛黄丸，家中常备，用药请遵医嘱。",
+    "douyin": "安宫牛黄丸，家中常备，用药请遵医嘱。",
+    "wechat": "安宫牛黄丸，家中常备，用药请遵医嘱。"
+  },
+  "usage": {
+    "promptTokens": 1280,
+    "completionTokens": 559,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.492738,
+    "remainingCny": 29.507262,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

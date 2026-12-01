@@ -1,0 +1,104 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "项目毗邻规划地铁与商业中心，未来升值空间巨大，买到就是赚到。",
+  "summary": "待审文本为项目区位宣传语，提及毗邻规划地铁与商业中心，并作出升值空间巨大、买到即赚到的收益承诺。未提供可匹配规则，相关表述需人工核验。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "升值收益承诺表述",
+      "reason": "原文使用“未来升值空间巨大，买到就是赚到”，属于对未来收益的承诺性表述，需核验是否有依据及是否符合相关宣传规范。",
+      "riskLevel": "medium",
+      "quote": "未来升值空间巨大，买到就是赚到。",
+      "locationHint": "文本后半句",
+      "suggestion": "删除收益承诺表述，仅保留经核实的区位信息。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 14,
+        "end": 30,
+        "label": "原文第 15 位起"
+      }
+    },
+    {
+      "title": "规划配套表述待核实",
+      "reason": "原文提及“毗邻规划地铁与商业中心”，规划类配套的位置、落地时间与项目距离需以官方规划文件核实。",
+      "riskLevel": "low",
+      "quote": "项目毗邻规划地铁与商业中心",
+      "locationHint": "文本前半句",
+      "suggestion": "保留经核实的规划配套信息，避免使用未经证实的距离或落地时间描述。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 0,
+        "end": 13,
+        "label": "原文第 1 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "规划地铁与商业中心依据核验",
+      "reason": "“毗邻规划地铁与商业中心”需提供官方规划文件、项目与规划配套的距离说明等材料。",
+      "action": "请提供规划地铁线路、站点及商业中心的官方规划文件，以及项目与上述配套的距离说明。",
+      "locationHint": "文本前半句",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "升值收益承诺依据核验",
+      "reason": "“未来升值空间巨大，买到就是赚到”属于收益承诺，需核验是否有评估依据及是否符合宣传规范。",
+      "action": "请提供该项目升值空间的评估依据，并确认该表述是否符合相关宣传规范。",
+      "locationHint": "文本后半句",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "项目毗邻规划地铁与商业中心。",
+  "platforms": {
+    "xhs": "项目毗邻规划地铁与商业中心，具体规划信息以官方发布为准。",
+    "douyin": "项目毗邻规划地铁与商业中心，规划详情请查阅官方文件。",
+    "wechat": "项目毗邻规划地铁与商业中心，相关规划信息以官方发布为准。"
+  },
+  "usage": {
+    "promptTokens": 1282,
+    "completionTokens": 545,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.471575,
+    "remainingCny": 29.528425,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

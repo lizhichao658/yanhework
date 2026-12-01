@@ -34,6 +34,7 @@ const validateOnly = process.argv.includes('--validate')
 const ruleMode = process.argv.includes('--rules')
 const ruleEngine = ruleMode ? createEngine(JSON.parse(fs.readFileSync(path.join(root, 'src', 'core', 'dictionary.json'), 'utf8'))) : null
 const outFile = arg('out', path.join(here, 'report-' + new Date().toISOString().slice(0, 10) + '.md'))
+const rawDir = arg('raw', '')
 
 function norm(value) {
   return String(value == null ? '' : value)
@@ -71,11 +72,19 @@ async function runHttp(item) {
 function matchExpected(expected, findings, manualTasks) {
   const pool = expected.type === 'manual' ? manualTasks : findings
   const quotes = (expected.quotes || [expected.quote]).map(norm).filter(Boolean)
-  return pool.some(item => {
+  const hits = []
+  pool.forEach((item, index) => {
     const hay = norm(findingText(item) + '\n' + manualText(item))
     const own = norm(item.quote)
-    return quotes.some(quote => hay.includes(quote) || (own.length >= 2 && quote.includes(own)))
+    const matched = quotes.some(quote => {
+      if (hay.includes(quote)) return true
+      // 线索原句只是标注句的片段时，要求片段足够长，避免“国家级非遗”命中
+      // “国家级非遗代表性传承人”这类不同性质的线索。
+      return own.length >= 2 && quote.includes(own) && own.length >= Math.ceil(quote.length * 0.6)
+    })
+    if (matched) hits.push(index)
   })
+  return hits
 }
 
 function ruleDoc(item) {
@@ -156,11 +165,22 @@ async function main() {
       catch (error) { rows.push({ item, error: error.message }); continue }
     }
     const { findings, manualTasks, status } = pick(doc)
-    const results = item.expected.map(expected => ({ expected, matched: matchExpected(expected, findings, manualTasks) }))
+    if (rawDir) {
+      fs.mkdirSync(rawDir, { recursive: true })
+      fs.writeFileSync(path.join(rawDir, item.id + '.json'), JSON.stringify(doc, null, 2), 'utf8')
+    }
+    const results = item.expected.map(expected => {
+      const hits = matchExpected(expected, findings, manualTasks)
+      return { expected, hits, matched: hits.length > 0 }
+    })
     const expectedFindings = item.expected.filter(e => e.type !== 'manual')
     const matchedFindings = results.filter(r => r.expected.type !== 'manual' && r.matched).length
-    // 与标注原句匹配的 findings 视为正确；其余计为误报（规则命中若也命中标注句仍算正确）。
-    const correctFindingCount = results.filter(r => r.expected.type !== 'manual' && r.matched).length
+    // 精确率用“命中的唯一线索数”：一条线索对上多条标注只算 1 条正确。
+    const hitFindingIndexes = new Set()
+    results.forEach(r => {
+      if (r.expected.type !== 'manual') r.hits.forEach(index => hitFindingIndexes.add(index))
+    })
+    const correctFindingCount = hitFindingIndexes.size
     rows.push({
       item, findings, manualTasks, status, results,
       detected: results.some(r => r.matched),
@@ -231,7 +251,7 @@ async function main() {
     const missed = row.results.filter(r => !r.matched).map(r => r.expected.id + ' ' + r.expected.quote)
     lines.push('| ' + row.item.id + ' | ' + row.expectedCount + ' | ' + row.matchedCount + ' | ' + row.findingCount + ' | ' + row.falsePositiveCount + ' | ' + (row.matchedCount === row.expectedCount ? '全部命中' : '漏：' + missed.join('；')) + ' |')
   }
-  lines.push('', '## 口径说明', '', '- 标注句与线索的“原句/标题/原因/建议/法条”做去空白与标点后的包含匹配；线索原句是标注句的子串时也计入命中。', '- 一个线索可同时匹配多条标注；精确率按“线索数”计，规则命中未对上标注句时计为误报。', '- 本评测只覆盖文字与已标注线索，不评估图片/音频/视频识别质量，也不构成法律结论。')
+  lines.push('', '## 口径说明', '', '- 标注句与线索的“原句/标题/原因/建议/法条”做去空白与标点后的包含匹配；线索原句是标注句的子串时也计入命中。', '- 一个线索可同时匹配多条标注；精确率按“命中的唯一线索数 / 全部线索数”计，同一线索对上多条标注只算 1 条正确。', '- 本评测只覆盖文字与已标注线索，不评估图片/音频/视频识别质量，也不构成法律结论。')
   if (ruleMode) lines.push('- 本报告是本地规则引擎单独运行的结果，不含大模型；召回率是规则层地板，不代表产品最终效果。')
   if (mergedGroups.length) lines.push('- 合并的案件组：' + mergedGroups.map(([key, g]) => key + '←' + g.cases.join('/')).join('；') + '。')
 

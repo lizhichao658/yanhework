@@ -1,0 +1,104 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "这个能保证你做完之后能往上走1—3个色度，所以这个是非常的安全，而且非常的高效。",
+  "summary": "待审文本宣称某项目可保证提升1-3个色度，并称其非常安全、高效，未提供相关依据。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "效果承诺表述",
+      "reason": "原文使用“能保证你做完之后能往上走1—3个色度”，属于对效果的确定性承诺，未提供相关依据。",
+      "riskLevel": "medium",
+      "quote": "这个能保证你做完之后能往上走1—3个色度",
+      "locationHint": "文本开头至“1—3个色度”处",
+      "suggestion": "删除“能保证”及具体色度提升的承诺表述，改为客观描述。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 0,
+        "end": 20,
+        "label": "原文第 1 位起"
+      }
+    },
+    {
+      "title": "绝对化安全与高效表述",
+      "reason": "原文使用“非常的安全”“非常的高效”，属于绝对化表述，未提供相关依据。",
+      "riskLevel": "medium",
+      "quote": "所以这个是非常的安全，而且非常的高效。",
+      "locationHint": "文本后半段",
+      "suggestion": "删除“非常的安全”“非常的高效”等绝对化表述，或补充相关依据。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 21,
+        "end": 40,
+        "label": "原文第 22 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "效果承诺依据核验",
+      "reason": "原文宣称可保证提升1-3个色度，未提供相关检测报告或临床数据等依据。",
+      "action": "请提供该项目效果的相关检测报告、临床数据或其他证明材料。",
+      "locationHint": "文本开头至“1—3个色度”处",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "安全与高效依据核验",
+      "reason": "原文宣称“非常的安全”“非常的高效”，未提供相关依据。",
+      "action": "请提供该项目安全性、高效性的相关证明材料。",
+      "locationHint": "文本后半段",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "这个项目做完后，可能会有一定的色度提升。",
+  "platforms": {
+    "xhs": "这个项目做完后，可能会有一定的色度提升。",
+    "douyin": "这个项目做完后，可能会有一定的色度提升。",
+    "wechat": "这个项目做完后，可能会有一定的色度提升。"
+  },
+  "usage": {
+    "promptTokens": 1292,
+    "completionTokens": 534,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.422821,
+    "remainingCny": 29.577179,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

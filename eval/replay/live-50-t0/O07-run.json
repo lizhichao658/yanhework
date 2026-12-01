@@ -1,0 +1,81 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "桑黄具有非常显著的抗癌、降血糖、提高人体免疫力等功效，桑黄多糖具有抗癌、杀死癌细胞、阻止癌细胞转移之功效。",
+  "summary": "文本对桑黄及桑黄多糖作出抗癌、降血糖、提高免疫力、杀死癌细胞、阻止癌细胞转移等功效宣称，未提供任何功效证明材料，存在较高合规风险。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "桑黄功效宣称缺乏依据",
+      "reason": "文本称桑黄具有非常显著的抗癌、降血糖、提高人体免疫力等功效，未提供对应的功效证明材料，属于无依据的功效宣称。",
+      "riskLevel": "high",
+      "quote": "桑黄具有非常显著的抗癌、降血糖、提高人体免疫力等功效",
+      "locationHint": "文本前半部分",
+      "suggestion": "删除该功效宣称内容，或提供经认可的功效证明材料后再行发布。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 0,
+        "end": 26,
+        "label": "原文第 1 位起"
+      }
+    },
+    {
+      "title": "桑黄多糖功效宣称缺乏依据",
+      "reason": "文本称桑黄多糖具有抗癌、杀死癌细胞、阻止癌细胞转移之功效，未提供对应的功效证明材料，属于无依据的功效宣称。",
+      "riskLevel": "high",
+      "quote": "桑黄多糖具有抗癌、杀死癌细胞、阻止癌细胞转移之功效",
+      "locationHint": "文本后半部分",
+      "suggestion": "删除该功效宣称内容，或提供经认可的功效证明材料后再行发布。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 27,
+        "end": 52,
+        "label": "原文第 28 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "桑黄及桑黄多糖功效宣称需核验证明材料",
+      "reason": "文本中关于桑黄抗癌、降血糖、提高免疫力，以及桑黄多糖抗癌、杀死癌细胞、阻止癌细胞转移的功效宣称，未提供任何对应的功效证明材料，无法确认其真实性与合规性。",
+      "action": "请提供桑黄及桑黄多糖相关功效的权威证明材料，包括但不限于药品/保健食品注册批件、功效检测报告、临床研究文献等，由人工核验后再决定是否可发布。",
+      "locationHint": "全文功效宣称部分",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "",
+  "platforms": {
+    "xhs": "",
+    "douyin": "",
+    "wechat": ""
+  },
+  "usage": {
+    "promptTokens": 1297,
+    "completionTokens": 485,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.435573,
+    "remainingCny": 29.564427,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

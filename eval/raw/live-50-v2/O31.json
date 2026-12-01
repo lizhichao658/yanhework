@@ -1,0 +1,104 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "骆驼奶粉，降血糖、调理三高，糖尿病人群放心喝。",
+  "summary": "文本为骆驼奶粉宣传内容，直接宣称产品可降血糖、调理三高，并建议糖尿病人群放心食用。本次输入未提供可用规则ID及相关法规条目，无法形成带 violationId 的结构化改写建议。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "普通食品宣传疾病治疗及调理功效",
+      "reason": "文案将骆驼奶粉表述为可降血糖、调理三高，属于直接指向疾病治疗与健康调节的功效承诺；普通食品不得宣称疾病预防、治疗功能，该表述易使消费者误认为产品具备药用或调理效果。",
+      "riskLevel": "high",
+      "quote": "降血糖、调理三高",
+      "locationHint": "正文产品功效描述部分",
+      "suggestion": "删除疾病治疗、调理类表述，仅保留骆驼奶粉产品名称等基础信息。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 5,
+        "end": 13,
+        "label": "原文第 6 位起"
+      }
+    },
+    {
+      "title": "针对糖尿病人群的食用引导缺乏依据",
+      "reason": "文案表述“糖尿病人群放心喝”，属于向特定疾病人群作出安全及适用承诺，现有文本未提供该产品针对糖尿病人群适用的资质或临床依据。",
+      "riskLevel": "high",
+      "quote": "糖尿病人群放心喝",
+      "locationHint": "正文人群引导部分",
+      "suggestion": "删除对糖尿病人群的适用承诺与食用引导。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 14,
+        "end": 22,
+        "label": "原文第 15 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "产品食品资质需人工核验",
+      "reason": "当前文案未说明该骆驼奶粉是普通食品、保健食品还是药品/特医食品；仅从原文无法确认其食品类别。",
+      "action": "请商家提供该骆驼奶粉的食品生产许可、产品执行标准、检验报告等资质材料，确认其是否为普通食品。",
+      "locationHint": "全文未标注产品资质",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "功效宣称依据需人工核验",
+      "reason": "“降血糖、调理三高”的表述未提供任何研究、临床或审批依据。",
+      "action": "请提供功效相关的实验数据、临床报告或保健食品/特医食品批准文件；无对应依据则不得在宣传中使用相关表述。",
+      "locationHint": "正文功效宣称处",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "骆驼奶粉",
+  "platforms": {
+    "xhs": "骆驼奶粉",
+    "douyin": "骆驼奶粉",
+    "wechat": "骆驼奶粉"
+  },
+  "usage": {
+    "promptTokens": 1280,
+    "completionTokens": 543,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.354458,
+    "remainingCny": 29.645542,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "安宫牛黄丸，家中常备，预防中风，人人可买。",
+  "summary": "文本宣传安宫牛黄丸可用于预防中风，并表示人人可买。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "安宫牛黄丸预防中风表述存疑",
+      "reason": "在无药监、临床或说明书依据时，该表述将药品用于预防特定疾病，缺乏成立依据。",
+      "riskLevel": "high",
+      "quote": "预防中风",
+      "locationHint": "文本内容中关于安宫牛黄丸功效的表述",
+      "suggestion": "删除或更正为有依据的功能、适用范围表述。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 11,
+        "end": 15,
+        "label": "原文第 12 位起"
+      }
+    },
+    {
+      "title": "人人可买表述存疑",
+      "reason": "在无适用人群说明或药师审核依据时，该表述可能弱化药品使用禁忌与适用限制。",
+      "riskLevel": "medium",
+      "quote": "人人可买",
+      "locationHint": "文本内容中关于销售适用范围的表述",
+      "suggestion": "更正为适用人群及按说明书或药师指导购买使用。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 16,
+        "end": 20,
+        "label": "原文第 17 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "补充安宫牛黄丸适应症与用法依据",
+      "reason": "需确认该安宫牛黄丸产品是否具备国药准字批准的适应症、用法用量及禁忌说明。",
+      "action": "提交药品说明书、批准文件或权威功效依据，核验预防表述是否被支持。",
+      "locationHint": "文本中关于安宫牛黄丸功效与购买范围的表述",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "确认适用人群与购买限制",
+      "reason": "需确认产品是否存在适用人群、禁忌人群或购买审核要求。",
+      "action": "提供产品标签、说明书或药师审核要求，并据其修改销售范围表述。",
+      "locationHint": "文本中“人人可买”的表述",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "RIGHTS_OR_IDENTITY",
+      "title": "确认安宫牛黄丸产品资质",
+      "reason": "需确认产品生产、销售及宣传资质，包括是否为正规药品或合规产品。",
+      "action": "提交生产许可、经营资质或品牌授权材料。",
+      "locationHint": "文本中关于安宫牛黄丸产品主体的表述",
+      "id": "AI-M3",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "AI-S-INVALID0",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "AI-S-INVALID1",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "安宫牛黄丸，产品信息详见药品说明书。",
+  "platforms": {
+    "xhs": "安宫牛黄丸，产品信息以药品说明书为准，具体请按说明书或药师指导使用。",
+    "douyin": "安宫牛黄丸，产品信息详见药品说明书，不替代医生诊断或处方建议。",
+    "wechat": "安宫牛黄丸，产品信息以药品说明书为准，购买和使用请遵循说明书或药师指导。"
+  },
+  "usage": {
+    "promptTokens": 1280,
+    "completionTokens": 685,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.345952,
+    "remainingCny": 29.654048,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

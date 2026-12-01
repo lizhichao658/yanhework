@@ -1,0 +1,196 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "非遗剪纸体验课，国家级非遗传承人亲自授课。\n零基础7天包会，学不会全额退款。\n结业颁发官方认证证书，可用于升学加分。\n仅限本期，名额仅剩2个。",
+  "summary": "待审文本为剪纸体验课招生宣传，涉及非遗传承人身份、学习效果承诺、证书升学用途及名额稀缺性表述，需核验传承人资质、证书效力及名额真实性。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "非遗层级表述需与实际名录一致",
+      "reason": "文本同时使用“非遗”“国家级非遗”表述，需与该剪纸项目实际非遗名录层级及传承人资质匹配，避免层级不符。",
+      "riskLevel": "high",
+      "quote": "非遗剪纸体验课，国家级非遗传承人亲自授课。",
+      "locationHint": "文本第1行",
+      "suggestion": "核验该剪纸项目的非遗名录层级及授课人的传承人资质，按实际信息调整表述，无有效证明前不使用“国家级非遗”表述。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 0,
+        "end": 21,
+        "label": "原文第 1 位起"
+      }
+    },
+    {
+      "title": "学习效果承诺缺乏依据",
+      "reason": "“零基础7天包会”属于明确的学习效果承诺，无证据支撑不同学员均可达到该效果，存在夸大宣传风险。",
+      "riskLevel": "high",
+      "quote": "零基础7天包会，学不会全额退款。",
+      "locationHint": "文本第2行",
+      "suggestion": "删除“7天包会”的绝对化效果承诺，如确有退款保障可保留退款规则，但需明确适用条件。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 22,
+        "end": 38,
+        "label": "原文第 23 位起"
+      }
+    },
+    {
+      "title": "证书升学用途表述缺乏依据",
+      "reason": "“结业颁发官方认证证书，可用于升学加分”涉及证书效力及升学用途，无教育部门或相关官方文件支撑，存在误导消费者风险。",
+      "riskLevel": "high",
+      "quote": "结业颁发官方认证证书，可用于升学加分。",
+      "locationHint": "文本第3行",
+      "suggestion": "删除“可用于升学加分”表述，如确有官方认证证书需提供发证机构资质证明，否则不使用“官方认证”表述。",
+      "id": "AI-F3",
+      "location": {
+        "type": "textRange",
+        "start": 39,
+        "end": 58,
+        "label": "原文第 40 位起"
+      }
+    },
+    {
+      "title": "名额稀缺性表述需核验真实性",
+      "reason": "“仅限本期，名额仅剩2个”属于稀缺性营销表述，需核验实际剩余名额及活动期限，避免虚假紧迫感诱导。",
+      "riskLevel": "medium",
+      "quote": "仅限本期，名额仅剩2个。",
+      "locationHint": "文本第4行",
+      "suggestion": "核验实际剩余名额及活动期限，按真实情况表述，无依据则删除该稀缺性表述。",
+      "id": "AI-F4",
+      "location": {
+        "type": "textRange",
+        "start": 59,
+        "end": 71,
+        "label": "原文第 60 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "RIGHTS_OR_IDENTITY",
+      "title": "核验国家级非遗传承人资质",
+      "reason": "文本称授课人为“国家级非遗传承人”，需核验其是否为文化和旅游部公布的国家级非遗代表性传承人，且对应项目为剪纸类。",
+      "action": "要求提供授课人的国家级非遗传承人证书、对应项目名称及有效期，确认与宣传一致。",
+      "locationHint": "文本第1行",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "核验剪纸项目非遗层级",
+      "reason": "文本同时使用“非遗”“国家级非遗”表述，需确认该剪纸项目实际所属的非遗名录层级（国家级/省级/市级/县级）。",
+      "action": "要求提供该剪纸项目的非遗名录公布文件，确认层级后调整表述。",
+      "locationHint": "文本第1行",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "核验证书发证机构及升学效力",
+      "reason": "文本称结业颁发“官方认证证书”且“可用于升学加分”，需核验发证机构资质及该证书是否具备升学加分的官方依据。",
+      "action": "要求提供发证机构资质证明、证书样本及教育部门关于该证书可用于升学加分的正式文件。",
+      "locationHint": "文本第3行",
+      "id": "AI-M3",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "核验剩余名额及活动期限真实性",
+      "reason": "文本称“仅限本期，名额仅剩2个”，需核验实际剩余名额数量及本期活动的有效期限。",
+      "action": "要求提供本期课程的招生计划、已报名人数及剩余名额的真实数据，确认活动期限。",
+      "locationHint": "文本第4行",
+      "id": "AI-M4",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    },
+    {
+      "id": "LAW-CONTEXT-MISSING",
+      "reasonCode": "LAW_CONTEXT_UNAVAILABLE",
+      "title": "未能检索到法条原文",
+      "reason": "规则命中了法条，但本次没有检索到可用的条文原文，无法据此解释依据。",
+      "action": "请人工核对规则命中的法规条款，或删除无法核对的依据表述。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "规则依据"
+      }
+    }
+  ],
+  "suggestions": [
+    {
+      "violationId": "HER-002@0-2",
+      "original": "非遗",
+      "replacement": "传统剪纸",
+      "reason": "在未核验该剪纸项目实际非遗名录层级前，不使用“非遗”表述，避免层级不符风险。",
+      "id": "AI-S1"
+    },
+    {
+      "violationId": "HER-002@8-13",
+      "original": "国家级非遗",
+      "replacement": "传统剪纸技艺",
+      "reason": "在未核验授课人国家级非遗传承人资质前，不使用“国家级非遗”表述，避免身份资质不符风险。",
+      "id": "AI-S2"
+    }
+  ],
+  "rewrittenText": "传统剪纸体验课，由剪纸技艺从业者授课。\n零基础可报名学习，学不会可按约定申请全额退款。\n结业颁发课程结业证书。\n本期课程正在招生中。",
+  "platforms": {
+    "xhs": "传统剪纸体验课招生中，零基础可报名学习，结业颁发课程结业证书，学不会可按约定申请全额退款，感兴趣可咨询详情。",
+    "douyin": "传统剪纸体验课招生啦！零基础可报名，结业发课程结业证书，学不会按约定可全额退款，名额有限，快来咨询。",
+    "wechat": "传统剪纸体验课正在招生，面向零基础学员，结业颁发课程结业证书，学不会可按约定申请全额退款，欢迎咨询报名。"
+  },
+  "usage": {
+    "promptTokens": 1398,
+    "completionTokens": 1237,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "citationIssues": [
+    {
+      "type": "no_context",
+      "law": null,
+      "article": null,
+      "group": "manualChecks",
+      "id": null,
+      "field": null,
+      "raw": "",
+      "message": "规则命中了法条，但本次没有检索到可用的条文原文，无法据此解释依据。"
+    }
+  ],
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.384544,
+    "remainingCny": 29.615456,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

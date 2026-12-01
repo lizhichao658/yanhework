@@ -1,0 +1,180 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "有机认证苹果，不打农药，不施化肥。孕妇儿童放心吃，增强免疫力。产地直发，坏果包赔。央视展播品牌。",
+  "summary": "文本涉及苹果产品宣传，其中“增强免疫力”保健/疾病预防功能宣称匹配给定规则EFF-003，需删除；有机认证、零农残、央视展播等无原件材料支撑，需人工核验资质后再决定是否保留。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "普通食品宣传增强免疫力",
+      "reason": "普通食品广告不得宣称保健或疾病预防功能，该表述对应规则EFF-003，需提供保健食品批准文号方可使用。",
+      "riskLevel": "high",
+      "quote": "增强免疫力",
+      "locationHint": "正文第二段后半句",
+      "suggestion": "删除“增强免疫力”表述，普通食品不得宣传此类功能。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 26,
+        "end": 31,
+        "label": "原文第 27 位起"
+      }
+    },
+    {
+      "title": "有机认证资质待核验",
+      "reason": "文本声称产品为有机认证苹果，目前未提供有效有机认证证书，无法证实该宣称真实性。",
+      "riskLevel": "medium",
+      "quote": "有机认证苹果",
+      "locationHint": "正文第一句开头",
+      "suggestion": "需核验在有效期内的有机产品认证证书，确认认证范围包含该苹果产品及生产主体，否则需删除相关表述。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 0,
+        "end": 6,
+        "label": "原文第 1 位起"
+      }
+    },
+    {
+      "title": "零农残零化肥宣称待核验",
+      "reason": "文本声称苹果种植不打农药、不施化肥，该绝对化种植宣称需对应有机种植规范及检测报告支撑，目前无相关材料。",
+      "riskLevel": "medium",
+      "quote": "不打农药，不施化肥",
+      "locationHint": "正文第一句后半部分",
+      "suggestion": "需核验对应产地的种植规范文件、农残检测报告，确认符合零农残零化肥标准后可保留，否则删除该绝对化表述。",
+      "id": "AI-F3",
+      "location": {
+        "type": "textRange",
+        "start": 7,
+        "end": 16,
+        "label": "原文第 8 位起"
+      }
+    },
+    {
+      "title": "央视展播品牌资质待核验",
+      "reason": "文本声称品牌为央视展播品牌，目前未提供央视展播合作证明或相关授权文件，无法证实该宣称真实性。",
+      "riskLevel": "low",
+      "quote": "央视展播品牌",
+      "locationHint": "正文最后一句",
+      "suggestion": "需核验央视展播的合作凭证、官方授权文件，确认展播主体及产品范围匹配，否则删除该表述。",
+      "id": "AI-F4",
+      "location": {
+        "type": "textRange",
+        "start": 44,
+        "end": 50,
+        "label": "原文第 45 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "有机认证真实性核验",
+      "reason": "文本声称苹果为有机认证产品，需确认是否持有有效期内的有机产品认证证书，且认证范围覆盖该苹果品类和生产经营主体。",
+      "action": "向商家索要在有效期内的有机产品认证证书，核对认证主体、产品范围、有效期是否与宣传内容一致，证书无效或不匹配则删除所有有机相关表述。",
+      "locationHint": "正文第一句开头",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "种植规范及农残检测核验",
+      "reason": "文本声称种植过程不打农药、不施化肥，需确认是否有对应的种植管理规范文件及近期第三方农残检测报告支撑该宣称。",
+      "action": "向商家索要苹果种植规范文件、近半年内的第三方农残检测报告，若检测结果不符合零农残标准或无规范文件，删除“不打农药，不施化肥”表述。",
+      "locationHint": "正文第一句后半部分",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "央视展播资质核验",
+      "reason": "文本声称品牌为央视展播品牌，需确认是否持有央视相关频道或平台的展播合作证明、官方授权文件。",
+      "action": "向商家索要央视展播的合作凭证、授权文件，核对展播主体、产品范围与宣传内容一致，无有效凭证则删除该表述。",
+      "locationHint": "正文最后一句",
+      "id": "AI-M3",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "AI-S-INVALID0",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    },
+    {
+      "id": "LAW-CONTEXT-MISSING",
+      "reasonCode": "LAW_CONTEXT_UNAVAILABLE",
+      "title": "未能检索到法条原文",
+      "reason": "规则命中了法条，但本次没有检索到可用的条文原文，无法据此解释依据。",
+      "action": "请人工核对规则命中的法规条款，或删除无法核对的依据表述。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "规则依据"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "孕妇儿童放心吃。产地直发，坏果包赔。",
+  "platforms": {
+    "xhs": "新鲜苹果，孕妇儿童放心吃，产地直发，坏果包赔。",
+    "douyin": "苹果产地直发，坏果包赔，孕妇儿童都可以放心吃。",
+    "wechat": "苹果产地直发，坏果包赔，孕妇儿童可放心食用。"
+  },
+  "usage": {
+    "promptTokens": 1346,
+    "completionTokens": 1007,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "citationIssues": [
+    {
+      "type": "no_context",
+      "law": null,
+      "article": null,
+      "group": "manualChecks",
+      "id": null,
+      "field": null,
+      "raw": "",
+      "message": "规则命中了法条，但本次没有检索到可用的条文原文，无法据此解释依据。"
+    }
+  ],
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.23498,
+    "remainingCny": 29.76502,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}
