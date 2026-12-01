@@ -2,6 +2,7 @@
 // 校验评审发布包：SHA256、RELEASE.json、git bundle、静态站 zip、preflight 报告。
 // 用法：node tools/verify-release.mjs [release 目录]
 import fs from 'node:fs'
+import os from 'node:os'
 import path from 'node:path'
 import crypto from 'node:crypto'
 import { spawnSync } from 'node:child_process'
@@ -73,8 +74,14 @@ await record('RELEASE.json 与清单一致', () => {
 
 await record('git bundle 可验证且 HEAD 一致', () => {
   need(fs.existsSync(bundlePath), '缺少 yanhe-repo.bundle')
-  const verify = spawnSync('git', ['bundle', 'verify', bundlePath], { encoding: 'utf8' })
-  need(verify.status === 0, (verify.stderr || verify.stdout || 'git bundle verify 失败').trim())
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'yanhe-bundle-'))
+  try {
+    spawnSync('git', ['init', '--quiet'], { cwd: tmp })
+    const verify = spawnSync('git', ['bundle', 'verify', bundlePath], { cwd: tmp, encoding: 'utf8' })
+    need(verify.status === 0, (verify.stderr || verify.stdout || 'git bundle verify 失败').trim())
+  } finally {
+    fs.rmSync(tmp, { recursive: true, force: true })
+  }
   const heads = spawnSync('git', ['bundle', 'list-heads', bundlePath], { encoding: 'utf8' })
   need(heads.status === 0, 'git bundle list-heads 失败')
   const headLine = heads.stdout.split(/\r?\n/).find((l) => /\sHEAD$/.test(l))
