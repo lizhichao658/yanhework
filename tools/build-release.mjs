@@ -159,5 +159,7 @@ for (const e of entries) {
   const actual = sha256(path.join(outDir, e.name))
   if (actual !== e.sha256) throw new Error(`${e.name} 校验失败`)
 }
+// 发布包级自检：哈希、RELEASE.json、bundle HEAD、zip 入口、preflight 报告
+execFileSync(process.execPath, [path.join(root, 'tools', 'verify-release.mjs'), outDir], { cwd: root, stdio: 'inherit' })
 console.log(`\nrelease: ${outDir}`)
 for (const e of entries) console.log(`  ${e.name}  ${(e.bytes / 1024).toFixed(1)} KB  ${e.sha256.slice(0, 12)}…`)

@@ -32,7 +32,7 @@ npm run release:build -- --out <输出目录>
 
 输出：`yanhe-repo.bundle`（完整 Git 历史）、`言合-评审材料-静态站.zip`（离线演示+规则报告+PDF）、`言合-能力边界与评测说明.pdf`、`SHA256SUMS.txt`、`RELEASE.json`、`README-移交说明.md`。把整个目录拷给队友或上传网盘即可，对方用 `git clone yanhe-repo.bundle` 就能复现。
 
-发布前会自动跑一次离线演示冒烟：用本机 Chrome/Edge 打开四组样例（`sample=0..3`），检查场景、线索数与回放角标，4/4 通过才继续打包。没有浏览器或 CI 环境加 `--skip-demo` 跳过。更完整的发布前检查用 `npm run preflight`（见 `docs/ci.md`）。
+发布前会自动跑一次离线演示冒烟：用本机 Chrome/Edge 打开四组样例（`sample=0..3`），检查场景、线索数与回放角标，4/4 通过才继续打包。没有浏览器或 CI 环境加 `--skip-demo` 跳过。更完整的发布前检查用 `npm run preflight`（见 `docs/ci.md`）。打包结尾会自动跑 `release:verify`，哈希/HEAD/zip/报告任一不一致都会中止。
 
 拿到发布包的人可以一条命令核对“没被改过”：
 
@@ -94,6 +94,7 @@ curl -s -X POST https://<服务名>.onrender.com/api/demo/review \
 ```
 
 第二条会真实调用方舟并产生约 0.008 元费用；返回 `ok:true` 且 `result.findings` 非空即打通。完整边界见 `docs/capability-boundary.md`，成本见 `docs/eval-runbook.md`。
+
 
 
 

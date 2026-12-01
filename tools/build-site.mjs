@@ -89,6 +89,9 @@ const html = `<!doctype html>
     <li>看「能力边界 PDF」，核对“不做什么”与证据到哪一步，再决定是否读仓库里的源码与测试。</li>
   </ol>
 
+  <h2>自检与校验</h2>
+  <p>发布前一条命令：<code>npm run preflight</code>（演示 + 静态站 + 法规 + 文档 + 评测集）。拿到发布包后：<code>npm run release:verify -- &lt;发布包目录&gt;</code>，逐项核对哈希、bundle HEAD、zip 入口与自检报告。报告文件随发布包分发。</p>
+
   <div class="note">
     在线 H5（真实模型）需要 Render + ARK Key，部署步骤见仓库 <code>docs/deploy-h5.md</code>；本页由 <code>tools/build-site.mjs</code> 生成。
     离线演示与规则报告都不联网，不构成法律意见。
