@@ -57,6 +57,8 @@ ode tools/check-deploy.mjs <url>` 全 PASS
 
 离线演示与规则报告可先发静态站：`node tools/check-deploy.mjs https://<用户名>.github.io/<仓库名>/ --static`。会检查落地页、`/demo/`、`/eval/`，并跳过 CSP 与接口。
 
+没有网络时用离线包：`npm run site:zip`，解压后双击 `index.html`；包内同样有演示、报告与 PDF。
+
 ## 5. 证据怎么留
 
 ```bash

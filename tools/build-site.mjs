@@ -60,11 +60,11 @@ const html = `<!doctype html>
   <p class="lead">老字号、非遗项目与地方商家的发布前内容自检工作台。这里放的是评委可以直接打开的静态材料：不登录、不调用模型、不产生费用。</p>
 
   <div class="grid">
-    <a class="card" href="demo/">
+    <a class="card" href="demo/index.html">
       <div class="t">离线评审演示 →</div>
       <div class="d">内置三组样例，完整展示风险线索、人工待办、参考法条与平台稿；页面明确标注“离线演示”。</div>
     </a>
-    <a class="card" href="eval/">
+    <a class="card" href="eval/index.html">
       <div class="t">评测报告（规则层） →</div>
       <div class="d">50 例标注集、逐例命中/漏检、精确率与合规负例误报；只跑本地规则，不是模型效果。</div>
     </a>

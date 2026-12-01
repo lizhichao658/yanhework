@@ -23,7 +23,8 @@
     "demo:build": "node demo/build-fixtures.mjs",
     "deploy:check": "node tools/check-deploy.mjs",
     "eval:report": "node eval/build-report.mjs",
-    "site:build": "node tools/build-site.mjs"
+    "site:build": "node tools/build-site.mjs",
+    "site:zip": "node tools/zip-site.mjs"
   },
   "dependencies": {
     "@dcloudio/uni-app": "3.0.0-5020620260917001",
@@ -35,6 +36,7 @@
     "@dcloudio/types": "3.4.31",
     "@dcloudio/uni-mp-weixin": "3.0.0-5020620260917001",
     "@dcloudio/vite-plugin-uni": "3.0.0-5020620260917001",
+    "jszip": "^3.10.1",
     "mongodb": "^7.9.1",
     "mongodb-memory-server-core": "^11.4.0",
     "vite": "5.2.8",

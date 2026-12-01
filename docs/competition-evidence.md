@@ -12,8 +12,8 @@
 
 | 能力 | 状态 | 主要证据 | 复现 |
 |---|---|---|---|
-| 1. 公网可体验入口 | 在线 H5、离线演示、Pages 静态发布 workflow 完成；真实模型公网 URL 待账号/Key | `web/`、`demo/`、`render.yaml`、`Dockerfile`、`docs/deploy-h5.md`、`docs/online-acceptance.md`、截图 5 张 | `node tools/check-deploy.mjs <url>`（静态页加 `--static`） |
-| 2. 30–50 例评测 | 50 例标注集 + 校验器 + 规则层基线 + 按案去重；静态报告可公网访问；真实模型未跑 | `eval/cases.json`、`eval/README.md`、`eval/report-rules.md`、`docs/eval-gaps.md`、`tests/eval-cases.test.js` | `node eval/run-eval.mjs --validate`；`npm run eval:rules` |
+| 1. 公网可体验入口 | 在线 H5、离线演示、Pages 评审站、离线 zip 完成；真实模型公网 URL 待账号/Key | `web/`、`demo/`、`docs/言合-评审材料-静态站.zip`、`render.yaml`、`Dockerfile`、`docs/deploy-h5.md`、`docs/online-acceptance.md`、截图 5 张 | `node tools/check-deploy.mjs <url>`（静态页加 `--static`） |
+| 2. 30–50 例评测 | 50 例标注集 + 校验器 + 规则层基线 + 按案去重；静态报告可公网/离线访问；真实模型未跑 | `eval/cases.json`、`eval/README.md`、`eval/report-rules.md`、`docs/eval-gaps.md`、`tests/eval-cases.test.js` | `node eval/run-eval.mjs --validate`；`npm run eval:rules` |
 | 3. AIGC 标识与合规 | 显式角标 + 隐式元数据 + 合规说明 | `miniprogram/utils/review-workflow.js`、`report-content.js`、`docs/aigc-compliance.md`、4 条测试 | `npm test -- review-workflow report-content` |
 | 4. 多用户与云端案例 | 代码与测试完成；控制台集合/索引与双账号真机待办 | `server/cloud-cases.cjs`、`miniprogram/utils/case-sync.js`、`docs/cloud-cases.md`、7+4+3 条测试 | `npm run test:integration` |
 | 5. 法规 RAG | 登记、检索、注入、引用回验、降级完成；真实模型抽样待办 | `src/core/laws.json`、`server/law-registry.cjs`、`law-context.cjs`、`law-citations.cjs`、`docs/law-registry.md`、24 条法规测试 | `npm run law:check` |
@@ -38,5 +38,6 @@
 ## 一句话
 
 机器负责发现和提示，人负责核实和确认，所有结论都能回到原文；现有证据足以证明“流程与工程可信”，还不足以宣称“准确率已达标”。
+
 
 

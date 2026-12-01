@@ -40,6 +40,13 @@ node tools/check-deploy.mjs https://<用户名>.github.io/<仓库名>/ --static
 
 GitHub Pages 不能设置自定义响应头，所以 `--static` 会跳过 CSP 与接口检查，但会检查落地页、`demo/` 与 `eval/` 三个入口。这是“离线演示”的公网入口，不调用模型；真实模型入口仍需 Render + ARK Key。
 
+没有网络或不想开 Pages 时，可以打包成离线 zip：
+
+```bash
+npm run site:zip
+# docs/言合-评审材料-静态站.zip，解压后双击 index.html
+```
+
 ## 重新生成
 
 ```bash
