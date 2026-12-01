@@ -70,6 +70,7 @@ const files = {
   deck: path.join(outDir, '言合-答辩-8页.pdf'),
   report: path.join(outDir, '发布前自检报告.md'),
   reportJson: path.join(outDir, '发布前自检报告.json'),
+  copyText: path.join(outDir, '作品简介-报名表可粘贴.md'),
   readme: path.join(outDir, 'README-移交说明.md'),
   sums: path.join(outDir, 'SHA256SUMS.txt'),
   meta: path.join(outDir, 'RELEASE.json'),
@@ -80,6 +81,7 @@ copy(path.join(root, 'docs', 'capability-boundary.pdf'), files.pdf)
 copy(path.join(root, 'deck', '言合-答辩-8页.pdf'), files.deck)
 copy(path.join(root, 'docs', 'preflight-report.md'), files.report)
 copy(path.join(root, 'docs', 'preflight-report.json'), files.reportJson)
+copy(path.join(root, 'docs', 'submission-copy.md'), files.copyText)
 
 const readme = [
   `# 言合 · 评审发布包（${short}）`,
@@ -98,6 +100,7 @@ const readme = [
   '| `言合-答辩-8页.pdf` | 8 页评审 deck：问题、方案、架构、数据、模型、证据、边界 |',
   '| `发布前自检报告.md` | 发布前一条命令的逐项结果、环境与复现命令 |',
   '| `发布前自检报告.json` | 同一份报告的机器可读版本 |',
+  '| `作品简介-报名表可粘贴.md` | 一句话、300/500 字简介、五项能力要点与边界，可直接填报名表 |',
   '| `SHA256SUMS.txt` | 全部文件的 SHA256 |',
   '| `RELEASE.json` | 机器可读的提交、时间、文件清单 |',
   '',
@@ -133,7 +136,7 @@ const readme = [
 ].join('\r\n')
 fs.writeFileSync(files.readme, readme, 'utf8')
 
-const entries = [files.bundle, files.site, files.pdf, files.deck, files.report, files.reportJson, files.readme].map((f) => ({
+const entries = [files.bundle, files.site, files.pdf, files.deck, files.report, files.reportJson, files.copyText, files.readme].map((f) => ({
   name: path.basename(f),
   bytes: fs.statSync(f).size,
   sha256: sha256(f),
