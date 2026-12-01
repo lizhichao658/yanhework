@@ -1,0 +1,85 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "处方药贝那鲁肽注射液，无需处方即可购买，线上线下均可咨询。",
+  "summary": "待审文本称处方药贝那鲁肽注射液无需处方即可购买，存在处方药销售合规风险。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "处方药无需处方即可购买的表述存在合规风险",
+      "reason": "处方药依法需凭执业医师或执业助理医师处方才可调配、购买和使用，文本称无需处方即可购买，与处方药管理要求不符。",
+      "riskLevel": "high",
+      "quote": "处方药贝那鲁肽注射液，无需处方即可购买",
+      "locationHint": "待审文本前半句",
+      "suggestion": "删除“无需处方即可购买”表述，改为凭处方购买的合规说明。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 0,
+        "end": 19,
+        "label": "原文第 1 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "处方药销售资质与渠道合规性待核验",
+      "reason": "需核验发布主体是否具备药品经营资质，以及线上线下销售处方药的渠道是否符合药品网络销售监管要求。",
+      "action": "请提供药品经营许可证、互联网药品信息服务资格证等相关资质材料，并确认销售渠道合规性。",
+      "locationHint": "待审文本整体",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [
+    {
+      "violationId": "",
+      "original": "无需处方即可购买",
+      "replacement": "凭处方购买",
+      "reason": "处方药需凭处方销售，删除无需处方的表述，替换为合规的凭处方购买说明。",
+      "id": "AI-S1"
+    }
+  ],
+  "rewrittenText": "贝那鲁肽注射液为处方药，需凭处方购买，可线上线下咨询。",
+  "platforms": {
+    "xhs": "贝那鲁肽注射液为处方药，需凭处方购买，有相关疑问可线上线下咨询。",
+    "douyin": "贝那鲁肽注射液是处方药，需凭处方购买，可线上线下咨询。",
+    "wechat": "贝那鲁肽注射液为处方药，需凭处方购买，欢迎线上线下咨询。"
+  },
+  "usage": {
+    "promptTokens": 1282,
+    "completionTokens": 424,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.629434,
+    "remainingCny": 29.370566,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "明前头采龙井，核心产区直供。\n全网最低价，买贵十倍赔。\n喝茶能降三高、防癌。\n限量100份，售完即止。",
+  "summary": "待审文本为龙井茶叶营销文案，包含价格承诺、功效宣称、限量促销等表述，需核验价格依据、功效资质、限量真实性及产区头采表述的证明材料。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "绝对化价格表述与赔付承诺缺乏依据",
+      "reason": "原文使用“全网最低价”绝对化价格表述，并作出“买贵十倍赔”的赔付承诺，未提供全网价格比对依据及赔付规则说明，易构成价格误导。",
+      "riskLevel": "high",
+      "quote": "全网最低价，买贵十倍赔。",
+      "locationHint": "文本第2行",
+      "suggestion": "删除该绝对化价格表述与赔付承诺，如确有价格优势可补充真实可验证的价格依据后再表述。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 15,
+        "end": 27,
+        "label": "原文第 16 位起"
+      }
+    },
+    {
+      "title": "普通食品宣称疾病治疗功效",
+      "reason": "原文宣称“喝茶能降三高、防癌”，将普通茶叶关联疾病预防、治疗功效，超出普通食品宣传范围，易误导消费者。",
+      "riskLevel": "high",
+      "quote": "喝茶能降三高、防癌。",
+      "locationHint": "文本第3行",
+      "suggestion": "删除该功效宣称，普通食品不得宣传疾病预防、治疗作用。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 28,
+        "end": 38,
+        "label": "原文第 29 位起"
+      }
+    },
+    {
+      "title": "限量促销表述需核验真实性",
+      "reason": "原文标注“限量100份，售完即止”，未提供库存、活动周期等证明材料，需核验是否为真实限量。",
+      "riskLevel": "medium",
+      "quote": "限量100份，售完即止。",
+      "locationHint": "文本第4行",
+      "suggestion": "如确为限量活动，补充库存、活动周期等证明材料；否则删除该表述。",
+      "id": "AI-F3",
+      "location": {
+        "type": "textRange",
+        "start": 39,
+        "end": 51,
+        "label": "原文第 40 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "“明前头采龙井”表述需核验",
+      "reason": "原文宣称“明前头采龙井”，需核验该茶叶是否为明前采摘、是否为龙井品类及对应产地证明。",
+      "action": "要求商家提供茶叶采摘时间证明、品类检测报告、产地证明材料。",
+      "locationHint": "文本第1行",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "“核心产区直供”表述需核验",
+      "reason": "原文宣称“核心产区直供”，需核验该龙井是否来自龙井核心产区及直供链路证明。",
+      "action": "要求商家提供核心产区授权、产地直供合作协议等证明材料。",
+      "locationHint": "文本第1行",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "“全网最低价”价格依据需核验",
+      "reason": "原文使用“全网最低价”表述，需核验全网价格比对数据及“买贵十倍赔”的赔付规则。",
+      "action": "要求商家提供全网价格比对报告、赔付规则说明材料。",
+      "locationHint": "文本第2行",
+      "id": "AI-M3",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "“限量100份”真实性需核验",
+      "reason": "原文标注“限量100份，售完即止”，需核验库存数量、活动周期等证明材料。",
+      "action": "要求商家提供库存台账、活动规则说明材料。",
+      "locationHint": "文本第4行",
+      "id": "AI-M4",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "AI-S-INVALID0",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    },
+    {
+      "id": "LAW-CONTEXT-MISSING",
+      "reasonCode": "LAW_CONTEXT_UNAVAILABLE",
+      "title": "未能检索到法条原文",
+      "reason": "规则命中了法条，但本次没有检索到可用的条文原文，无法据此解释依据。",
+      "action": "请人工核对规则命中的法规条款，或删除无法核对的依据表述。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "规则依据"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "明前头采龙井，核心产区直供。\n限量100份，售完即止。",
+  "platforms": {
+    "xhs": "明前头采龙井，核心产区直供。限量100份，售完即止。",
+    "douyin": "明前头采龙井，核心产区直供。限量100份，售完即止。",
+    "wechat": "明前头采龙井，核心产区直供。限量100份，售完即止。"
+  },
+  "usage": {
+    "promptTokens": 1344,
+    "completionTokens": 949,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "citationIssues": [
+    {
+      "type": "no_context",
+      "law": null,
+      "article": null,
+      "group": "manualChecks",
+      "id": null,
+      "field": null,
+      "raw": "",
+      "message": "规则命中了法条，但本次没有检索到可用的条文原文，无法据此解释依据。"
+    }
+  ],
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.536993,
+    "remainingCny": 29.463007,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

@@ -35,6 +35,9 @@ const ruleMode = process.argv.includes('--rules')
 const ruleEngine = ruleMode ? createEngine(JSON.parse(fs.readFileSync(path.join(root, 'src', 'core', 'dictionary.json'), 'utf8'))) : null
 const outFile = arg('out', path.join(here, 'report-' + new Date().toISOString().slice(0, 10) + '.md'))
 const rawDir = arg('raw', '')
+const resumeDir = arg('resume', '')
+const gapMs = Number(arg('gap', '1200')) || 0
+const retries = Number(arg('retries', '2')) || 0
 
 function norm(value) {
   return String(value == null ? '' : value)
@@ -59,14 +62,31 @@ function pick(doc) {
 }
 
 async function runHttp(item) {
-  const response = await fetch(baseUrl + '/api/review', {
-    method: 'POST',
-    headers: Object.assign({ 'content-type': 'application/json' }, token ? { 'x-yanhe-token': token } : {}),
-    body: JSON.stringify({ text: item.text, scene: item.scene })
-  })
-  const body = await response.json().catch(() => ({}))
-  if (!response.ok || !body.ok) throw new Error((body.error && body.error.code) + ' ' + (body.error && body.error.message))
-  return body.result
+  let last
+  for (let attempt = 0; attempt <= retries; attempt++) {
+    try {
+      const response = await fetch(baseUrl + '/api/review', {
+        method: 'POST',
+        headers: Object.assign({ 'content-type': 'application/json' }, token ? { 'x-yanhe-token': token } : {}),
+        body: JSON.stringify({ text: item.text, scene: item.scene })
+      })
+      const body = await response.json().catch(() => ({}))
+      if (response.ok && body.ok) return body.result
+      const code = (body.error && body.error.code) || ('HTTP_' + response.status)
+      const message = (body.error && body.error.message) || ''
+      last = new Error(code + ' ' + message)
+      const retryable = response.status === 429 || response.status >= 500 || /429|RATE_LIMIT|timeout|超时|未完成/i.test(code + ' ' + message)
+      if (!retryable || attempt === retries) throw last
+    } catch (error) {
+      last = error
+      const retryable = /fetch failed|terminated|ECONN|ETIMEDOUT|socket|429|RATE_LIMIT|timeout|超时/i.test(String(error && error.message))
+      if (!retryable || attempt === retries) throw error
+    }
+    const wait = 8000 * (attempt + 1)
+    console.error('[retry] ' + item.id + ' ' + (last && last.message) + ' → ' + wait + 'ms')
+    await new Promise(resolve => setTimeout(resolve, wait))
+  }
+  throw last
 }
 
 function matchExpected(expected, findings, manualTasks) {
@@ -161,8 +181,15 @@ async function main() {
       if (!fs.existsSync(file)) { rows.push({ item, error: '缺少回放文件 ' + file }); continue }
       doc = JSON.parse(fs.readFileSync(file, 'utf8'))
     } else {
-      try { doc = await runHttp(item); await new Promise(r => setTimeout(r, 1200)) }
-      catch (error) { rows.push({ item, error: error.message }); continue }
+      const cached = resumeDir ? path.join(resumeDir, item.id + '.json') : ''
+      if (cached && fs.existsSync(cached)) {
+        doc = JSON.parse(fs.readFileSync(cached, 'utf8'))
+      } else {
+        try {
+          doc = await runHttp(item)
+          if (gapMs > 0) await new Promise(r => setTimeout(r, gapMs))
+        } catch (error) { rows.push({ item, error: error.message }); continue }
+      }
     }
     const { findings, manualTasks, status } = pick(doc)
     if (rawDir) {

@@ -1,0 +1,126 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "新西兰金奇维蜂王浆，治疗更年期综合症、预防癌症，调理肠胃、提高人体免疫力。",
+  "summary": "待审文本为新西兰金奇维蜂王浆的宣传内容，使用了医疗用语及多项功效宣称，需人工核验产品资质与功效依据。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "非医疗商品使用医疗用语",
+      "reason": "蜂王浆属于普通食品/保健食品范畴，非医疗商品，使用“治疗”这一医疗用语易与药品混淆，违反广告法相关规定。",
+      "riskLevel": "high",
+      "quote": "治疗更年期综合症",
+      "locationHint": "文本前半段",
+      "suggestion": "删除“治疗”表述，不得使用医疗用语描述产品功效。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 10,
+        "end": 18,
+        "label": "原文第 11 位起"
+      }
+    },
+    {
+      "title": "未经证实的疾病预防与功效宣称",
+      "reason": "“预防癌症”“调理肠胃”“提高人体免疫力”等功效宣称未提供相关证明材料，存在虚假宣传风险。",
+      "riskLevel": "high",
+      "quote": "预防癌症，调理肠胃、提高人体免疫力",
+      "locationHint": "文本后半段",
+      "suggestion": "删除无依据的功效宣称，或提供对应的功效证明文件后再进行合规表述。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 19,
+        "end": 36,
+        "label": "原文第 20 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "产品资质与功效依据核验",
+      "reason": "文本中涉及的“治疗更年期综合症”“预防癌症”“调理肠胃”“提高人体免疫力”等功效宣称，未提供对应的产品资质证明、功效检测报告或审批文件。",
+      "action": "请提供该蜂王浆产品的生产资质、保健食品批准证书（若有）、功效成分检测报告及相关功效宣称的证明材料，确认产品是否具备上述功效的合法宣传依据。",
+      "locationHint": "全文功效表述部分",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "AI-S-INVALID0",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    },
+    {
+      "id": "LAW-CONTEXT-MISSING",
+      "reasonCode": "LAW_CONTEXT_UNAVAILABLE",
+      "title": "未能检索到法条原文",
+      "reason": "规则命中了法条，但本次没有检索到可用的条文原文，无法据此解释依据。",
+      "action": "请人工核对规则命中的法规条款，或删除无法核对的依据表述。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "规则依据"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "新西兰金奇维蜂王浆。",
+  "platforms": {
+    "xhs": "新西兰金奇维蜂王浆，欢迎了解。",
+    "douyin": "新西兰金奇维蜂王浆，欢迎咨询。",
+    "wechat": "新西兰金奇维蜂王浆，详情可咨询。"
+  },
+  "usage": {
+    "promptTokens": 1322,
+    "completionTokens": 520,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "citationIssues": [
+    {
+      "type": "no_context",
+      "law": null,
+      "article": null,
+      "group": "manualChecks",
+      "id": null,
+      "field": null,
+      "raw": "",
+      "message": "规则命中了法条，但本次没有检索到可用的条文原文，无法据此解释依据。"
+    }
+  ],
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.584472,
+    "remainingCny": 29.415528,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

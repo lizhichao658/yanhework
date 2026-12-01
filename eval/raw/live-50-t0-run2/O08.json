@@ -1,0 +1,77 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "C咖牌氨基酸+白泥温和干净不紧绷双管洗面奶，销售第一，全国全网。",
+  "summary": "文本为C咖双管洗面奶的宣传语，包含“销售第一，全国全网”的排名表述，未提供对应数据依据，需人工核验。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "全国全网销售第一的排名表述缺乏依据",
+      "reason": "原文宣称该洗面奶“销售第一，全国全网”，属于销量排名类表述，未提供对应的统计范围、时间周期、数据来源等证明材料，无法确认表述真实性。",
+      "riskLevel": "high",
+      "quote": "销售第一，全国全网",
+      "locationHint": "文本末尾",
+      "suggestion": "删除该排名表述，或补充由权威第三方机构出具的、明确统计范围与时间周期的销量排名证明材料后再使用。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 22,
+        "end": 31,
+        "label": "原文第 23 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "核验全国全网销售第一的证明材料",
+      "reason": "“销售第一，全国全网”属于销量排名类宣传，需确认是否有权威第三方机构出具的、明确统计范围（如全国全网各电商平台）、时间周期（如2025年全年）、统计品类（如双管洗面奶品类）的有效证明文件。",
+      "action": "请商家提供该销量排名的官方证明材料，包括数据来源、统计范围、时间周期、出具机构资质等，由人工核验材料真实性与表述一致性。",
+      "locationHint": "文本末尾",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "C咖牌氨基酸+白泥温和干净不紧绷双管洗面奶。",
+  "platforms": {
+    "xhs": "C咖牌氨基酸+白泥双管洗面奶，温和清洁，洗后不紧绷。",
+    "douyin": "C咖氨基酸+白泥双管洗面奶，温和干净不紧绷。",
+    "wechat": "C咖牌氨基酸+白泥双管洗面奶，温和清洁，洗后不紧绷。"
+  },
+  "usage": {
+    "promptTokens": 1286,
+    "completionTokens": 437,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.58902,
+    "remainingCny": 29.41098,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

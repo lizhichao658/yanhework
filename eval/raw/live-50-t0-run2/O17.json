@@ -1,0 +1,119 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "有机紫苏籽油α—亚麻酸，改善、缓解、抗癌。",
+  "summary": "待审文本为有机紫苏籽油的功效宣传，提及α—亚麻酸并宣称可改善、缓解、抗癌。未提供有机认证、成分含量及功效相关证明材料，且未匹配到可直接引用的规则ID。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "普通食品宣称抗癌功效",
+      "reason": "文本将紫苏籽油描述为具有抗癌作用，属于医疗功效宣称，普通食品不得宣称疾病治疗功能。",
+      "riskLevel": "high",
+      "quote": "抗癌",
+      "locationHint": "文本末尾",
+      "suggestion": "删除“抗癌”表述，不得在普通食品宣传中使用疾病治疗相关用语。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 18,
+        "end": 20,
+        "label": "原文第 19 位起"
+      }
+    },
+    {
+      "title": "功效表述模糊且无依据",
+      "reason": "“改善、缓解”未明确指向的具体功效，也未提供相关科学依据或资质证明，属于模糊的功效暗示。",
+      "riskLevel": "medium",
+      "quote": "改善、缓解",
+      "locationHint": "文本中部",
+      "suggestion": "删除无明确依据的“改善、缓解”表述，或补充具体功效及证明材料后再行表述。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 12,
+        "end": 17,
+        "label": "原文第 13 位起"
+      }
+    },
+    {
+      "title": "有机宣称缺少资质支撑",
+      "reason": "文本标注“有机”，但未提供有机产品认证证书等相关证明材料，无法确认有机宣称的真实性。",
+      "riskLevel": "medium",
+      "quote": "有机紫苏籽油",
+      "locationHint": "文本开头",
+      "suggestion": "提供有机产品认证证书，或删除“有机”表述。",
+      "id": "AI-F3",
+      "location": {
+        "type": "textRange",
+        "start": 0,
+        "end": 6,
+        "label": "原文第 1 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "有机认证资质核验",
+      "reason": "文本使用“有机”宣称，但未提供有机产品认证证书，无法确认该紫苏籽油是否具备合法有机认证资质。",
+      "action": "要求商家提供有效期内的有机产品认证证书，核对认证范围是否包含该款紫苏籽油产品。",
+      "locationHint": "文本开头“有机紫苏籽油”",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "功效宣称依据核验",
+      "reason": "文本提及α—亚麻酸并宣称“改善、缓解、抗癌”，未提供任何功效相关的科学文献、检测报告或审批文件。",
+      "action": "要求商家提供α—亚麻酸含量检测报告及功效宣称的相关证明材料，确认是否具备保健食品或药品审批资质。",
+      "locationHint": "全文功效表述部分",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "紫苏籽油，含α—亚麻酸。",
+  "platforms": {
+    "xhs": "紫苏籽油，含α—亚麻酸。",
+    "douyin": "紫苏籽油，含α—亚麻酸。",
+    "wechat": "紫苏籽油，含α—亚麻酸。"
+  },
+  "usage": {
+    "promptTokens": 1279,
+    "completionTokens": 613,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.614278,
+    "remainingCny": 29.385722,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

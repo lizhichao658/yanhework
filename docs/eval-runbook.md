@@ -36,10 +36,15 @@ node eval/run-eval.mjs --base-url http://127.0.0.1:8009 --limit 12 --out eval/re
 ## 3. 跑全量（50 例，约 6–10 分钟）
 
 ```powershell
-node eval/run-eval.mjs --base-url http://127.0.0.1:8009 --out eval/report-v1.md
+node eval/run-eval.mjs --base-url http://127.0.0.1:8009 --gap 3000 --retries 3 --raw eval/raw/run1 --out eval/report-run1.md
 ```
 
-脚本每例间隔 1.2 秒，避免触发限流。中途失败会记入“错误”，不会中断整批；跑完看 `report-v1.md` 的“错误”表。
+- `--gap 3000`：每例间隔 3 秒；账号额度紧时调到 5000。
+- `--retries 3`：遇到 429/5xx/超时自动退避重试（8s、16s、24s），仍失败才记入“错误”。
+- `--resume eval/raw/run1`：只补跑缺失的用例，已成功的直接复用，避免重复花钱。
+- `--raw` 保存每例完整响应，报告数字可离线复算。
+
+若出现 `MODEL_RATE_LIMIT` 且响应里是 `SetLimitExceeded`，说明账号给该模型设了“安全体验模式”用量上限，不是脚本限流；到方舟控制台调整或关闭上限后再续跑。重复性观察见 `docs/eval-repeatability.md`：同 37 例子集两次召回 80.8% vs 90.4%，案例检出均 94.6%。
 
 ## 4. 与基线对比
 

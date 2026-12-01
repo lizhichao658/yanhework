@@ -1,0 +1,388 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "百年老字号，始于清乾隆年间，宫廷御用糕点。\n古法手工制作，零添加，老人小孩都能吃。\n吃一块就能降血糖、助睡眠。\n全市销量第一，回头客百分百。\n原价198元，今天只要68元，最后3盒。",
+  "summary": "待审文本为糕点促销文案，涉及老字号历史、宫廷御用、零添加、功效、销量排名、回头客比例、原价与库存等多项需核验内容。当前未提供品牌名称、历史佐证、检测报告、销售数据、价格记录等材料，需人工核验后再决定是否发布。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "“百年老字号”表述缺乏佐证",
+      "reason": "“百年”属可核查的历时表述，未提供品牌历史档案、地方志或官方认定材料时，可能构成引人误解的商业宣传。",
+      "riskLevel": "medium",
+      "quote": "百年老字号",
+      "locationHint": "正文第1行开头",
+      "suggestion": "删除“百年”表述，或在提供官方老字号认定文件、历史沿革佐证后再使用。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 0,
+        "end": 5,
+        "label": "原文第 1 位起"
+      }
+    },
+    {
+      "title": "“始于清乾隆年间”历史表述待证",
+      "reason": "该表述将品牌历史追溯至清代，需提供可核验的史料、档案或权威认定材料，否则存在引人误解风险。",
+      "riskLevel": "medium",
+      "quote": "始于清乾隆年间",
+      "locationHint": "正文第1行",
+      "suggestion": "删除该表述，或提供历史佐证材料后再使用。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 6,
+        "end": 13,
+        "label": "原文第 7 位起"
+      }
+    },
+    {
+      "title": "“宫廷御用”身份表述待证",
+      "reason": "“宫廷御用”涉及历史身份与荣誉，需提供权威史料或官方认定依据，否则可能构成引人误解。",
+      "riskLevel": "high",
+      "quote": "宫廷御用糕点",
+      "locationHint": "正文第1行",
+      "suggestion": "删除该表述，或提供权威历史佐证后再使用。",
+      "id": "AI-F3",
+      "location": {
+        "type": "textRange",
+        "start": 14,
+        "end": 20,
+        "label": "原文第 15 位起"
+      }
+    },
+    {
+      "title": "“古法手工制作”表述待证",
+      "reason": "“古法”“手工”涉及制作工艺描述，需提供工艺说明、生产记录或相关佐证，否则可能构成引人误解。",
+      "riskLevel": "medium",
+      "quote": "古法手工制作",
+      "locationHint": "正文第2行",
+      "suggestion": "删除该表述，或提供工艺佐证材料后再使用。",
+      "id": "AI-F4",
+      "location": {
+        "type": "textRange",
+        "start": 22,
+        "end": 28,
+        "label": "原文第 23 位起"
+      }
+    },
+    {
+      "title": "“零添加”表述缺乏检测依据",
+      "reason": "“零添加”属成分与安全承诺，需提供配料表、检测报告或合规依据，否则可能构成虚假或引人误解宣传。",
+      "riskLevel": "high",
+      "quote": "零添加",
+      "locationHint": "正文第2行",
+      "suggestion": "删除“零添加”表述，或提供配料表与检测报告后再使用。",
+      "id": "AI-F5",
+      "location": {
+        "type": "textRange",
+        "start": 29,
+        "end": 32,
+        "label": "原文第 30 位起"
+      }
+    },
+    {
+      "title": "“老人小孩都能吃”适用人群承诺待证",
+      "reason": "该表述对特殊人群食用安全性作出承诺，需提供适用人群说明或检测依据，否则存在误导风险。",
+      "riskLevel": "medium",
+      "quote": "老人小孩都能吃",
+      "locationHint": "正文第2行",
+      "suggestion": "删除该适用人群承诺，或提供相关依据后再使用。",
+      "id": "AI-F6",
+      "location": {
+        "type": "textRange",
+        "start": 33,
+        "end": 40,
+        "label": "原文第 34 位起"
+      }
+    },
+    {
+      "title": "“降血糖、助睡眠”功效宣称缺乏依据",
+      "reason": "普通食品宣称疾病治疗或保健功效，且未提供任何功效证明材料，存在较高合规风险。",
+      "riskLevel": "high",
+      "quote": "吃一块就能降血糖、助睡眠。",
+      "locationHint": "正文第3行",
+      "suggestion": "删除该功效宣称，普通食品不得宣称疾病治疗或保健功效。",
+      "id": "AI-F7",
+      "location": {
+        "type": "textRange",
+        "start": 42,
+        "end": 55,
+        "label": "原文第 43 位起"
+      }
+    },
+    {
+      "title": "“全市销量第一”排名表述缺乏依据",
+      "reason": "销售状况、排名类表述需提供权威数据来源与统计范围，否则可能构成虚假或引人误解的商业宣传。",
+      "riskLevel": "high",
+      "quote": "全市销量第一",
+      "locationHint": "正文第4行",
+      "suggestion": "删除该排名表述，或提供权威销售数据与统计范围证明后再使用。",
+      "id": "AI-F8",
+      "location": {
+        "type": "textRange",
+        "start": 56,
+        "end": 62,
+        "label": "原文第 57 位起"
+      }
+    },
+    {
+      "title": "“回头客百分百”比例表述缺乏依据",
+      "reason": "“百分百回头客”属销售数据承诺，需提供可核验的销售或复购数据，否则可能构成虚假宣传。",
+      "riskLevel": "high",
+      "quote": "回头客百分百",
+      "locationHint": "正文第4行",
+      "suggestion": "删除该比例表述，或提供可核验的复购数据后再使用。",
+      "id": "AI-F9",
+      "location": {
+        "type": "textRange",
+        "start": 63,
+        "end": 69,
+        "label": "原文第 64 位起"
+      }
+    },
+    {
+      "title": "“原价198元”价格表述待核",
+      "reason": "“原价”须为促销前七日内实际成交的最低价格，需提供价格记录，否则可能构成价格欺诈。",
+      "riskLevel": "high",
+      "quote": "原价198元",
+      "locationHint": "正文第5行",
+      "suggestion": "删除“原价”表述，或提供促销前七日成交价格记录后再使用。",
+      "id": "AI-F10",
+      "location": {
+        "type": "textRange",
+        "start": 71,
+        "end": 77,
+        "label": "原文第 72 位起"
+      }
+    },
+    {
+      "title": "“最后3盒”库存紧迫感表述待证",
+      "reason": "库存数量涉及促销紧迫感，需提供真实库存记录，否则可能构成虚假促销。",
+      "riskLevel": "medium",
+      "quote": "最后3盒",
+      "locationHint": "正文第5行末尾",
+      "suggestion": "删除该库存表述，或提供真实库存记录后再使用。",
+      "id": "AI-F11",
+      "location": {
+        "type": "textRange",
+        "start": 86,
+        "end": 90,
+        "label": "原文第 87 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "老字号历史与“始于清乾隆年间”需佐证",
+      "reason": "文本未提供品牌名称、官方老字号认定文件、历史沿革档案或地方志依据。",
+      "action": "请提供品牌官方老字号认定证书、历史沿革档案或权威史料，核验“百年”“始于清乾隆年间”表述。",
+      "locationHint": "正文第1行",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "“宫廷御用”身份需权威依据",
+      "reason": "未提供任何与“宫廷御用”相关的历史档案、文物或官方认定材料。",
+      "action": "请提供权威历史佐证或官方认定文件，否则删除该表述。",
+      "locationHint": "正文第1行",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "“古法手工制作”工艺需佐证",
+      "reason": "未提供制作工艺说明、生产记录或相关证明材料。",
+      "action": "请提供工艺说明、生产记录或相关佐证，否则删除该表述。",
+      "locationHint": "正文第2行",
+      "id": "AI-M3",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "“零添加”需配料表与检测报告",
+      "reason": "未提供配料表、检测报告或合规依据，无法判断“零添加”是否属实。",
+      "action": "请提供产品配料表、第三方检测报告或合规依据，否则删除“零添加”表述。",
+      "locationHint": "正文第2行",
+      "id": "AI-M4",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "“老人小孩都能吃”需适用人群依据",
+      "reason": "未提供适用人群说明、过敏原提示或相关检测依据。",
+      "action": "请提供适用人群说明或检测依据，否则删除该承诺。",
+      "locationHint": "正文第2行",
+      "id": "AI-M5",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "“降血糖、助睡眠”功效需证明",
+      "reason": "普通食品宣称疾病治疗或保健功效，未提供任何功效证明或保健食品资质。",
+      "action": "请提供保健食品资质或功效证明；若无，必须删除该功效宣称。",
+      "locationHint": "正文第3行",
+      "id": "AI-M6",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "“全市销量第一”需权威数据来源",
+      "reason": "未提供统计机构、统计范围、时间区间或销售数据来源。",
+      "action": "请提供权威销售数据、统计范围与时间区间证明，否则删除该排名表述。",
+      "locationHint": "正文第4行",
+      "id": "AI-M7",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "“回头客百分百”需复购数据",
+      "reason": "未提供可核验的复购率统计数据或销售记录。",
+      "action": "请提供可核验的复购数据或销售记录，否则删除该比例表述。",
+      "locationHint": "正文第4行",
+      "id": "AI-M8",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "“原价198元”需价格记录",
+      "reason": "未提供促销前七日内实际成交的最低价格记录。",
+      "action": "请提供促销前七日成交价格记录，否则删除“原价”表述。",
+      "locationHint": "正文第5行",
+      "id": "AI-M9",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "“最后3盒”需真实库存记录",
+      "reason": "未提供当前库存或销售记录，无法判断库存真实性。",
+      "action": "请提供真实库存记录，否则删除该库存表述。",
+      "locationHint": "正文第5行",
+      "id": "AI-M10",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "AI-S-INVALID1",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "AI-S-INVALID2",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    },
+    {
+      "id": "LAW-CONTEXT-MISSING",
+      "reasonCode": "LAW_CONTEXT_UNAVAILABLE",
+      "title": "未能检索到法条原文",
+      "reason": "规则命中了法条，但本次没有检索到可用的条文原文，无法据此解释依据。",
+      "action": "请人工核对规则命中的法规条款，或删除无法核对的依据表述。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "规则依据"
+      }
+    }
+  ],
+  "suggestions": [
+    {
+      "violationId": "HER-001@0-5",
+      "original": "百年老字号",
+      "replacement": "糕点",
+      "reason": "删除无佐证的“百年”历时表述，保留普通产品类别描述。",
+      "id": "AI-S1"
+    }
+  ],
+  "rewrittenText": "糕点，今天售价68元。",
+  "platforms": {
+    "xhs": "糕点，今天售价68元。",
+    "douyin": "糕点，今天售价68元。",
+    "wechat": "糕点，今天售价68元。"
+  },
+  "usage": {
+    "promptTokens": 1464,
+    "completionTokens": 2206,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "citationIssues": [
+    {
+      "type": "no_context",
+      "law": null,
+      "article": null,
+      "group": "manualChecks",
+      "id": null,
+      "field": null,
+      "raw": "",
+      "message": "规则命中了法条，但本次没有检索到可用的条文原文，无法据此解释依据。"
+    }
+  ],
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.528794,
+    "remainingCny": 29.471206,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

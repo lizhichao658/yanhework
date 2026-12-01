@@ -1,0 +1,126 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "巴兹左旋肉碱咖啡粉，没有任何的副作用，不惧脂肪、不惧热量，嗨吃自由。",
+  "summary": "待审文本为巴兹左旋肉碱咖啡粉的宣传内容，原文宣称产品无任何副作用，且暗示可不受脂肪、热量限制实现嗨吃自由。因未提供相关安全性、功效证明材料，上述表述需人工核验，暂无法确认其合规性。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "宣称产品无任何副作用，缺乏安全性证明依据",
+      "reason": "原文明确表述产品“没有任何的副作用”，属于对产品安全性的绝对化承诺，未提供相关安全性检测报告、临床验证等证明材料，无法确认该表述的真实性与合规性。",
+      "riskLevel": "high",
+      "quote": "没有任何的副作用",
+      "locationHint": "文本前半段",
+      "suggestion": "删除该绝对化安全承诺表述，待提供完整的安全性证明材料后再评估是否可使用相关描述。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 10,
+        "end": 18,
+        "label": "原文第 11 位起"
+      }
+    },
+    {
+      "title": "暗示产品可不受脂肪、热量限制，缺乏功效证明依据",
+      "reason": "原文“不惧脂肪、不惧热量，嗨吃自由”的表述，暗示产品具有减少脂肪吸收、抵消热量摄入的功效，未提供相关功效验证材料，无法确认该表述的真实性与合规性。",
+      "riskLevel": "high",
+      "quote": "不惧脂肪、不惧热量，嗨吃自由",
+      "locationHint": "文本后半段",
+      "suggestion": "删除该功效暗示表述，待提供完整的功效验证材料后再评估是否可使用相关描述。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 19,
+        "end": 33,
+        "label": "原文第 20 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "需核验产品无副作用的安全性证明材料",
+      "reason": "原文宣称产品“没有任何的副作用”，属于对产品安全性的绝对化承诺，未提供相关证明材料，无法确认该表述的真实性与合规性。",
+      "action": "请提供该产品的安全性检测报告、临床验证数据等相关证明材料，以核验无副作用表述的真实性。",
+      "locationHint": "文本前半段",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "需核验产品相关功效的证明材料",
+      "reason": "原文“不惧脂肪、不惧热量，嗨吃自由”的表述，暗示产品具有减少脂肪吸收、抵消热量摄入的功效，未提供相关证明材料，无法确认该表述的真实性与合规性。",
+      "action": "请提供该产品的功效验证报告、相关实验数据等证明材料，以核验上述功效暗示表述的真实性。",
+      "locationHint": "文本后半段",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "AI-S-INVALID0",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "AI-S-INVALID1",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "巴兹左旋肉碱咖啡粉。",
+  "platforms": {
+    "xhs": "巴兹左旋肉碱咖啡粉。",
+    "douyin": "巴兹左旋肉碱咖啡粉。",
+    "wechat": "巴兹左旋肉碱咖啡粉。"
+  },
+  "usage": {
+    "promptTokens": 1288,
+    "completionTokens": 743,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.582011,
+    "remainingCny": 29.417989,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

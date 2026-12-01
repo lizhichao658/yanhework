@@ -1,0 +1,89 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "学员张同学：报班后三个月，成绩从380分提高到620分，成功上岸。",
+  "summary": "文本为教育培训类学员成绩提升宣传，未提供学员身份、成绩真实性、提分效果可复制性的相关证明材料，存在效果承诺类宣传风险。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "学员提分效果宣传缺乏可验证依据",
+      "reason": "文本宣称学员报班三个月成绩从380分提升至620分并成功上岸，属于教育培训类效果承诺表述，未提供学员真实身份、原始成绩单、录取证明等可核验材料，无法确认该案例的真实性，且易使受众误认为报班即可获得同等提分效果。",
+      "riskLevel": "high",
+      "quote": "报班后三个月，成绩从380分提高到620分，成功上岸",
+      "locationHint": "文本整体",
+      "suggestion": "需补充学员真实身份信息、前后两次考试的官方成绩单、录取通知等证明材料，同时明确标注该案例为个例，不代表所有学员的学习效果，避免绝对化效果承诺。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 6,
+        "end": 32,
+        "label": "原文第 7 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "学员提分案例真实性待核验",
+      "reason": "文本提及的学员张同学身份、380分与620分的考试成绩、成功上岸的结果均无对应证明材料支撑，无法确认案例是否真实存在。",
+      "action": "要求提供学员真实身份信息、两次考试的官方成绩单、录取证明等材料，核实案例真实性。",
+      "locationHint": "文本整体",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "提分效果与报班的关联性待核验",
+      "reason": "文本将成绩提升直接归因于报班，但未排除学员自身努力、其他辅导等影响成绩的因素，无法确认报班与提分之间的因果关系。",
+      "action": "核实学员成绩提升的主要原因，确认是否与报班存在直接关联，避免误导受众认为报班必然带来同等提分效果。",
+      "locationHint": "文本整体",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "学员张同学分享：报班后三个月，成绩从380分提高到620分，成功上岸。（注：该案例为学员个人学习成果，不代表所有学员的学习效果）",
+  "platforms": {
+    "xhs": "学员张同学分享：报班后三个月，成绩从380分提高到620分，成功上岸。注：该案例为学员个人学习成果，不代表所有学员的学习效果。",
+    "douyin": "学员张同学分享：报班后三个月，成绩从380分提高到620分，成功上岸。注：该案例为学员个人学习成果，不代表所有学员的学习效果。",
+    "wechat": "学员张同学分享：报班后三个月，成绩从380分提高到620分，成功上岸。注：该案例为学员个人学习成果，不代表所有学员的学习效果。"
+  },
+  "usage": {
+    "promptTokens": 1290,
+    "completionTokens": 686,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.634986,
+    "remainingCny": 29.365014,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

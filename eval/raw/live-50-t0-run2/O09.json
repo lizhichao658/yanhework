@@ -1,0 +1,176 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "蜂皇浆9大药理作用，用户真实服用反馈，合作研究鉴定机构，本品为保健食品。",
+  "summary": "待审文本为蜂皇浆保健食品宣传语，涉及药理作用、用户反馈、合作机构三类表述，未提供对应证明材料，存在功效宣称、用户证言、机构资质待核验风险。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "保健食品宣称药理作用涉嫌违规",
+      "reason": "原文称蜂皇浆有“9大药理作用”，但保健食品不得宣称疾病治疗功能或药理作用，该表述超出保健食品允许的宣传范围，且未提供任何药理作用的科学依据。",
+      "riskLevel": "high",
+      "quote": "蜂皇浆9大药理作用",
+      "locationHint": "原文开头",
+      "suggestion": "删除“9大药理作用”表述，仅保留经批准的保健食品功能声称，不得涉及药理、治疗相关内容。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 0,
+        "end": 9,
+        "label": "原文第 1 位起"
+      }
+    },
+    {
+      "title": "用户真实服用反馈缺乏证明材料",
+      "reason": "原文提及“用户真实服用反馈”，但未提供反馈来源、用户授权、反馈内容等证明材料，无法确认反馈真实性，存在虚假宣传风险。",
+      "riskLevel": "medium",
+      "quote": "用户真实服用反馈",
+      "locationHint": "原文中部",
+      "suggestion": "删除该表述，或补充用户反馈的原始记录、用户授权文件后再使用。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 10,
+        "end": 18,
+        "label": "原文第 11 位起"
+      }
+    },
+    {
+      "title": "合作研究鉴定机构未明确资质",
+      "reason": "原文提及“合作研究鉴定机构”，但未说明机构名称、合作内容、鉴定结论，无法确认机构资质及合作真实性，存在冒用机构名义宣传的风险。",
+      "riskLevel": "medium",
+      "quote": "合作研究鉴定机构",
+      "locationHint": "原文中后部",
+      "suggestion": "删除该表述，或补充机构资质证明、合作协议、鉴定报告等材料后再使用。",
+      "id": "AI-F3",
+      "location": {
+        "type": "textRange",
+        "start": 19,
+        "end": 27,
+        "label": "原文第 20 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "蜂皇浆9大药理作用依据待核验",
+      "reason": "未提供“9大药理作用”的科学研究文献、权威机构验证报告等证明材料，无法确认该表述的真实性与合法性。",
+      "action": "要求商家提供药理作用的相关科学依据、权威机构验证文件，确认是否符合保健食品宣传规范。",
+      "locationHint": "原文开头",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "用户真实服用反馈材料待核验",
+      "reason": "未提供用户反馈的原始记录、用户身份信息、授权使用证明，无法确认反馈真实性及是否存在诱导性宣传。",
+      "action": "要求商家提供用户反馈的原始素材、用户授权文件，核实反馈内容是否客观真实。",
+      "locationHint": "原文中部",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "RIGHTS_OR_IDENTITY",
+      "title": "合作研究鉴定机构资质待核验",
+      "reason": "未提供合作机构的名称、资质证明、合作协议、鉴定报告，无法确认机构合法性及合作真实性。",
+      "action": "要求商家提供合作机构的资质文件、合作协议、鉴定报告，核实机构是否具备相关研究鉴定资质。",
+      "locationHint": "原文中后部",
+      "id": "AI-M3",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "保健食品批准证书待核验",
+      "reason": "原文称本品为保健食品，但未提供保健食品批准证书，无法确认产品是否具备合法保健食品资质及批准的功能声称范围。",
+      "action": "要求商家提供保健食品批准证书，核实批准的功能声称内容，确保宣传不超出批准范围。",
+      "locationHint": "原文末尾",
+      "id": "AI-M4",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "AI-S-INVALID0",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "AI-S-INVALID1",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "AI-S-INVALID2",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "本品为蜂皇浆保健食品。",
+  "platforms": {
+    "xhs": "本品为蜂皇浆保健食品，相关产品信息可查看商品详情页。",
+    "douyin": "本品为蜂皇浆保健食品，具体信息请以商品详情为准。",
+    "wechat": "本品为蜂皇浆保健食品，如需了解更多可咨询客服。"
+  },
+  "usage": {
+    "promptTokens": 1287,
+    "completionTokens": 1014,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.592787,
+    "remainingCny": 29.407212,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

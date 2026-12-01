@@ -1,0 +1,88 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "近视散光叶黄素护眼贴，散光+近视，一贴恢复视力。",
+  "summary": "待审文本为叶黄素护眼贴产品宣传，宣称可针对散光、近视实现一贴恢复视力，存在无依据的功效承诺风险，需人工核验产品资质与功效依据。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "无依据的视力恢复功效承诺",
+      "reason": "原文宣称护眼贴可针对散光、近视实现一贴恢复视力，该表述属于明确的效果承诺，未提供任何临床验证、检测报告或权威依据支撑，且护眼贴通常为普通护理类产品，不具备治疗近视、散光的医疗功效，涉嫌虚假宣传。",
+      "riskLevel": "high",
+      "quote": "一贴恢复视力",
+      "locationHint": "文本末尾",
+      "suggestion": "删除该功效承诺表述，仅保留产品基础名称与适用场景的客观描述，若需宣传功效需提供对应的医疗资质或权威检测证明。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 17,
+        "end": 23,
+        "label": "原文第 18 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "产品资质与功效依据核验",
+      "reason": "需确认该叶黄素护眼贴是否具备医疗器械或药品相关资质，是否有权威机构出具的可改善近视、散光的功效验证报告，当前无任何相关材料支撑宣传内容。",
+      "action": "要求商家提供产品注册备案信息、功效检测报告、临床验证材料等相关资质文件，核验通过前不得使用该类功效表述。",
+      "locationHint": "全文宣传内容",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "AI-S-INVALID0",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "近视散光叶黄素护眼贴，可用于眼部日常护理。",
+  "platforms": {
+    "xhs": "叶黄素护眼贴，可用于眼部日常护理，适合有护眼需求的人群了解。",
+    "douyin": "叶黄素护眼贴，日常眼部护理适用，有需要可了解。",
+    "wechat": "叶黄素护眼贴，可用于眼部日常护理，欢迎咨询了解。"
+  },
+  "usage": {
+    "promptTokens": 1280,
+    "completionTokens": 465,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.620076,
+    "remainingCny": 29.379924,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

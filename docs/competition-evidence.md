@@ -7,7 +7,7 @@
 | 能力 | 可写的一句话 | 证据文件 | 一条命令 |
 |---|---|---|---|
 | 公网可体验入口 | 已完成离线演示、静态评审站（已上线 <https://lizhichao658.github.io/yanhework/>）与离线 zip；真实模型 H5 代码与部署文件就绪，待 Render 账号。 | `docs/deploy-h5.md`、`docs/online-acceptance.md` | `npm run release:verify -- <发布包目录>` |
-| 30–50 例评测 | 50 例标注集（31 官方改编 / 12 构造 / 7 合规）；规则层召回 12.7%；真实模型 50 例（temperature=0）召回 82.2%、精确率 76.4%、案例检出 95.3%、合规负例误报 0/7。 | `eval/README.md`、`eval/report-live-50-t0.md`、`docs/eval-gaps.md` | `npm run eval:rules`；`node eval/run-eval.mjs --base-url <url>` |
+| 30–50 例评测 | 50 例标注集（31 官方改编 / 12 构造 / 7 合规）；规则层召回 12.7%；真实模型 50 例（temperature=0）召回 82.2%、精确率 76.4%、案例检出 95.3%、合规负例误报 0/7；同 37 例子集二次运行召回 90.4%、案例仍 94.6%。 | `eval/README.md`、`eval/report-live-50-t0.md`、`docs/eval-repeatability.md`、`docs/eval-gaps.md` | `npm run eval:rules`；`node eval/run-eval.mjs --base-url <url>` |
 | AIGC 标识 | 显式角标 + 隐式元数据（模型 / 提示词 / 生成时间），Word/JSON 导出保留标识。 | `docs/aigc-compliance.md` | `npm test -- review-workflow report-content` |
 | 多用户与云端案例 | 云端案例按 owner 隔离，每人 50 条、软删除、单条 ≤200KB，本机先存后异步同步。 | `docs/cloud-cases.md` | `npm run test:integration` |
 | 法规 RAG | 登记 11 部法规 / 18 条 / 20 条引用；命中法条注入上下文、引用回验、检索不到降级。 | `docs/law-registry.md` | `npm run law:check` |
@@ -30,10 +30,11 @@
 
 ## 工程与可复现
 
-- 单测 444 / 30 文件；Mongo 集成 10 / 2 文件；`law:check` 26 条规则全 ok；`docs:check` 24 篇文档 ok。
+- 单测 444 / 30 文件；Mongo 集成 10 / 2 文件；`law:check` 26 条规则全 ok；`docs:check` 25 篇文档 ok。
 - 评测集校验：50 条 = 31 官方改编 + 12 团队构造 + 7 合规负例，119 finding + 1 manual。
 - 规则层基线：线索召回 15/118=12.7%、精确率 15/19=78.9%、案例检出 13/43=30.2%、按案去重 12/39=30.8%、合规负例误报 0/7。
 - 真实模型 50 例（temperature=0，2026-12-01）：线索召回 97/118=82.2%、精确率 81/106=76.4%（25 条误报）、案例检出 41/43=95.3%、按案去重 37/39=94.9%、合规负例误报 0/7；漏 C11、O25 两例。此前未固定 temperature 的两次运行波动明显（召回 83.1%/90.7%、案例 93.0%/100%），因此报告只把 temperature=0 的单次结果作为基线，并注明样本量。
+- 重复性：第二次跑到 37 例时账号触发方舟用量上限（SetLimitExceeded），同 37 例子集两次运行召回 80.8% vs 90.4%、精确率 75.0% vs 75.7%、案例检出均 94.6%；说明案例级稳定、召回有波动，对外应写区间。详见 `docs/eval-repeatability.md`。
 - 真实云端四模态：文字 51s/12 线索/22 待办/0.00805 元；图片 66s/10/18；音频 44s/1/8；视频 50s/2/14。
 - CI：`.github/workflows/ci.yml`；说明 `docs/ci.md`。
 - 部署自检：`tools/check-deploy.mjs`；清单 `docs/online-acceptance.md`。
@@ -52,7 +53,8 @@
 
 ## 一句话
 
-机器负责发现和提示，人负责核实和确认，所有结论都能回到原文；现在有 50 例真实模型单次结果（召回 82.2%、案例检出 95.3%），但样本与运行次数仍不足以宣称“准确率已达标”，也不构成法律意见。
+机器负责发现和提示，人负责核实和确认，所有结论都能回到原文；现在有 50 例真实模型单次结果（召回 82.2%、案例检出 95.3%），同 37 例子集二次运行召回 90.4%、案例仍 94.6%，说明案例级稳定、召回有波动；样本与运行次数仍不足以宣称“准确率已达标”，也不构成法律意见。
+
 
 
 

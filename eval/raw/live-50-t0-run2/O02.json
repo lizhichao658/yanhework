@@ -1,0 +1,116 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "这个能保证你做完之后能往上走1—3个色度，所以这个是非常的安全，而且非常的高效。",
+  "summary": "待审文本为服务效果宣传，包含保证性效果承诺与绝对化安全、高效表述，未提供对应产品/服务名称及相关依据。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "保证性效果承诺",
+      "reason": "原文使用“能保证你做完之后能往上走1—3个色度”的表述，属于对服务效果作出保证性承诺，未提供相关检测或临床依据。",
+      "riskLevel": "high",
+      "quote": "这个能保证你做完之后能往上走1—3个色度",
+      "locationHint": "原文前半段",
+      "suggestion": "删除保证性效果承诺表述，如需宣传效果需提供对应检测报告或临床数据支撑。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 0,
+        "end": 20,
+        "label": "原文第 1 位起"
+      }
+    },
+    {
+      "title": "绝对化安全与高效表述",
+      "reason": "原文使用“非常的安全”“非常的高效”的绝对化表述，未提供相关安全性、有效性证明材料。",
+      "riskLevel": "medium",
+      "quote": "所以这个是非常的安全，而且非常的高效",
+      "locationHint": "原文后半段",
+      "suggestion": "删除绝对化表述，如需宣传安全、高效需提供相关证明材料。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 21,
+        "end": 39,
+        "label": "原文第 22 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "效果承诺依据核验",
+      "reason": "原文宣称可保证提升1-3个色度，未提供对应产品/服务的效果检测报告、临床数据或用户实测依据。",
+      "action": "要求商家提供该服务/产品的效果验证材料，包括但不限于检测报告、临床数据、用户实测对比记录。",
+      "locationHint": "原文前半段",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "安全与高效证明核验",
+      "reason": "原文宣称“非常的安全”“非常的高效”，未提供相关安全性、有效性证明材料。",
+      "action": "要求商家提供该服务/产品的安全性检测报告、功效验证材料。",
+      "locationHint": "原文后半段",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "MODEL_UNCERTAIN",
+      "title": "产品/服务类型核验",
+      "reason": "原文未明确提及具体产品或服务名称，无法判断所属品类及适用的宣传规范。",
+      "action": "要求商家明确该宣传对应的具体产品或服务名称、品类。",
+      "locationHint": "全文",
+      "id": "AI-M3",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "该服务/项目可根据个人情况提供相关体验，具体效果因人而异。",
+  "platforms": {
+    "xhs": "该服务/项目可根据个人情况提供相关体验，具体效果因人而异。",
+    "douyin": "该服务/项目可根据个人情况提供相关体验，具体效果因人而异。",
+    "wechat": "该服务/项目可根据个人情况提供相关体验，具体效果因人而异。"
+  },
+  "usage": {
+    "promptTokens": 1292,
+    "completionTokens": 640,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.574005,
+    "remainingCny": 29.425995,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

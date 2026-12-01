@@ -1,0 +1,403 @@
+{
+  "recall": 0.9038461538461539,
+  "precision": 0.7572815533980582,
+  "caseDetection": 0.9459459459459459,
+  "groupDetection": 0.9444444444444444,
+  "cleanFpRate": 0,
+  "expectedTotal": 104,
+  "matchedTotal": 94,
+  "findingTotal": 103,
+  "correctTotal": 78,
+  "positiveCases": 37,
+  "positiveGroups": 36,
+  "detectedGroups": 34,
+  "cleanCases": 0,
+  "cleanFlagged": 0,
+  "rows": [
+    {
+      "id": "C01",
+      "error": "",
+      "detected": true,
+      "expected": 5,
+      "matched": 5,
+      "findings": 5,
+      "falsePositives": 1
+    },
+    {
+      "id": "C02",
+      "error": "",
+      "detected": true,
+      "expected": 5,
+      "matched": 5,
+      "findings": 11,
+      "falsePositives": 6
+    },
+    {
+      "id": "C03",
+      "error": "",
+      "detected": true,
+      "expected": 5,
+      "matched": 5,
+      "findings": 4,
+      "falsePositives": 0
+    },
+    {
+      "id": "C04",
+      "error": "",
+      "detected": true,
+      "expected": 4,
+      "matched": 4,
+      "findings": 3,
+      "falsePositives": 0
+    },
+    {
+      "id": "C05",
+      "error": "",
+      "detected": true,
+      "expected": 4,
+      "matched": 4,
+      "findings": 5,
+      "falsePositives": 1
+    },
+    {
+      "id": "C06",
+      "error": "",
+      "detected": true,
+      "expected": 4,
+      "matched": 4,
+      "findings": 3,
+      "falsePositives": 0
+    },
+    {
+      "id": "C07",
+      "error": "",
+      "detected": true,
+      "expected": 4,
+      "matched": 4,
+      "findings": 6,
+      "falsePositives": 2
+    },
+    {
+      "id": "C08",
+      "error": "",
+      "detected": true,
+      "expected": 4,
+      "matched": 4,
+      "findings": 6,
+      "falsePositives": 2
+    },
+    {
+      "id": "C09",
+      "error": "",
+      "detected": true,
+      "expected": 4,
+      "matched": 4,
+      "findings": 4,
+      "falsePositives": 1
+    },
+    {
+      "id": "C10",
+      "error": "",
+      "detected": true,
+      "expected": 4,
+      "matched": 4,
+      "findings": 4,
+      "falsePositives": 0
+    },
+    {
+      "id": "C11",
+      "error": "",
+      "detected": false,
+      "expected": 5,
+      "matched": 0,
+      "findings": 1,
+      "falsePositives": 1
+    },
+    {
+      "id": "C12",
+      "error": "",
+      "detected": true,
+      "expected": 4,
+      "matched": 3,
+      "findings": 3,
+      "falsePositives": 0
+    },
+    {
+      "id": "O01",
+      "error": "",
+      "detected": true,
+      "expected": 3,
+      "matched": 2,
+      "findings": 3,
+      "falsePositives": 1
+    },
+    {
+      "id": "O02",
+      "error": "",
+      "detected": true,
+      "expected": 2,
+      "matched": 2,
+      "findings": 2,
+      "falsePositives": 0
+    },
+    {
+      "id": "O03",
+      "error": "",
+      "detected": true,
+      "expected": 1,
+      "matched": 1,
+      "findings": 2,
+      "falsePositives": 1
+    },
+    {
+      "id": "O04",
+      "error": "",
+      "detected": true,
+      "expected": 3,
+      "matched": 3,
+      "findings": 1,
+      "falsePositives": 0
+    },
+    {
+      "id": "O05",
+      "error": "",
+      "detected": true,
+      "expected": 2,
+      "matched": 2,
+      "findings": 2,
+      "falsePositives": 0
+    },
+    {
+      "id": "O06",
+      "error": "",
+      "detected": true,
+      "expected": 3,
+      "matched": 3,
+      "findings": 2,
+      "falsePositives": 0
+    },
+    {
+      "id": "O07",
+      "error": "",
+      "detected": true,
+      "expected": 2,
+      "matched": 2,
+      "findings": 1,
+      "falsePositives": 0
+    },
+    {
+      "id": "O08",
+      "error": "",
+      "detected": true,
+      "expected": 2,
+      "matched": 2,
+      "findings": 1,
+      "falsePositives": 0
+    },
+    {
+      "id": "O09",
+      "error": "",
+      "detected": true,
+      "expected": 2,
+      "matched": 2,
+      "findings": 3,
+      "falsePositives": 1
+    },
+    {
+      "id": "O10",
+      "error": "",
+      "detected": true,
+      "expected": 1,
+      "matched": 1,
+      "findings": 1,
+      "falsePositives": 0
+    },
+    {
+      "id": "O11",
+      "error": "",
+      "detected": false,
+      "expected": 2,
+      "matched": 0,
+      "findings": 0,
+      "falsePositives": 0
+    },
+    {
+      "id": "O12",
+      "error": "",
+      "detected": true,
+      "expected": 2,
+      "matched": 2,
+      "findings": 1,
+      "falsePositives": 0
+    },
+    {
+      "id": "O13",
+      "error": "",
+      "detected": true,
+      "expected": 2,
+      "matched": 2,
+      "findings": 3,
+      "falsePositives": 1
+    },
+    {
+      "id": "O14",
+      "error": "",
+      "detected": true,
+      "expected": 2,
+      "matched": 2,
+      "findings": 3,
+      "falsePositives": 1
+    },
+    {
+      "id": "O15",
+      "error": "",
+      "detected": true,
+      "expected": 3,
+      "matched": 3,
+      "findings": 3,
+      "falsePositives": 1
+    },
+    {
+      "id": "O16",
+      "error": "",
+      "detected": true,
+      "expected": 3,
+      "matched": 3,
+      "findings": 3,
+      "falsePositives": 1
+    },
+    {
+      "id": "O17",
+      "error": "",
+      "detected": true,
+      "expected": 1,
+      "matched": 1,
+      "findings": 3,
+      "falsePositives": 2
+    },
+    {
+      "id": "O18",
+      "error": "",
+      "detected": true,
+      "expected": 4,
+      "matched": 4,
+      "findings": 6,
+      "falsePositives": 2
+    },
+    {
+      "id": "O19",
+      "error": "",
+      "detected": true,
+      "expected": 1,
+      "matched": 1,
+      "findings": 1,
+      "falsePositives": 0
+    },
+    {
+      "id": "O20",
+      "error": "",
+      "detected": true,
+      "expected": 2,
+      "matched": 2,
+      "findings": 1,
+      "falsePositives": 0
+    },
+    {
+      "id": "O21",
+      "error": "",
+      "detected": true,
+      "expected": 1,
+      "matched": 1,
+      "findings": 1,
+      "falsePositives": 0
+    },
+    {
+      "id": "O22",
+      "error": "",
+      "detected": true,
+      "expected": 2,
+      "matched": 2,
+      "findings": 1,
+      "falsePositives": 0
+    },
+    {
+      "id": "O23",
+      "error": "",
+      "detected": true,
+      "expected": 2,
+      "matched": 2,
+      "findings": 1,
+      "falsePositives": 0
+    },
+    {
+      "id": "O24",
+      "error": "",
+      "detected": true,
+      "expected": 2,
+      "matched": 2,
+      "findings": 2,
+      "falsePositives": 0
+    },
+    {
+      "id": "O25",
+      "error": "",
+      "detected": true,
+      "expected": 2,
+      "matched": 1,
+      "findings": 1,
+      "falsePositives": 0
+    },
+    {
+      "id": "O26",
+      "error": "MODEL_RATE_LIMIT 模型服务未完成审核（HTTP 429），请核对普通按量 API 权限或人工核验。"
+    },
+    {
+      "id": "O27",
+      "error": "MODEL_RATE_LIMIT 模型服务未完成审核（HTTP 429），请核对普通按量 API 权限或人工核验。"
+    },
+    {
+      "id": "O28",
+      "error": "MODEL_RATE_LIMIT 模型服务未完成审核（HTTP 429），请核对普通按量 API 权限或人工核验。"
+    },
+    {
+      "id": "O29",
+      "error": "MODEL_RATE_LIMIT 模型服务未完成审核（HTTP 429），请核对普通按量 API 权限或人工核验。"
+    },
+    {
+      "id": "O30",
+      "error": "MODEL_RATE_LIMIT 模型服务未完成审核（HTTP 429），请核对普通按量 API 权限或人工核验。"
+    },
+    {
+      "id": "O31",
+      "error": "MODEL_RATE_LIMIT 模型服务未完成审核（HTTP 429），请核对普通按量 API 权限或人工核验。"
+    },
+    {
+      "id": "N01",
+      "error": "MODEL_RATE_LIMIT 模型服务未完成审核（HTTP 429），请核对普通按量 API 权限或人工核验。"
+    },
+    {
+      "id": "N02",
+      "error": "MODEL_RATE_LIMIT 模型服务未完成审核（HTTP 429），请核对普通按量 API 权限或人工核验。"
+    },
+    {
+      "id": "N03",
+      "error": "MODEL_RATE_LIMIT 模型服务未完成审核（HTTP 429），请核对普通按量 API 权限或人工核验。"
+    },
+    {
+      "id": "N04",
+      "error": "MODEL_RATE_LIMIT 模型服务未完成审核（HTTP 429），请核对普通按量 API 权限或人工核验。"
+    },
+    {
+      "id": "N05",
+      "error": "MODEL_RATE_LIMIT 模型服务未完成审核（HTTP 429），请核对普通按量 API 权限或人工核验。"
+    },
+    {
+      "id": "N06",
+      "error": "MODEL_RATE_LIMIT 模型服务未完成审核（HTTP 429），请核对普通按量 API 权限或人工核验。"
+    },
+    {
+      "id": "N07",
+      "error": "MODEL_RATE_LIMIT 模型服务未完成审核（HTTP 429），请核对普通按量 API 权限或人工核验。"
+    }
+  ]
+}

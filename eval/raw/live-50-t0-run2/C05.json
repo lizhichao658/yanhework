@@ -1,0 +1,207 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "有机认证苹果，不打农药，不施化肥。\n孕妇儿童放心吃，增强免疫力。\n产地直发，坏果包赔。\n央视展播品牌。",
+  "summary": "文本为苹果产品宣传语，含有机认证、种植方式、适用人群、功效宣称、售后及品牌背书内容。已匹配1条功效宣称规则，另有多项资质与宣传表述需人工核验。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "普通食品宣称增强免疫力功效",
+      "reason": "苹果属于普通食品，文本中“增强免疫力”属于保健功能宣称，普通食品不得宣称保健功能，需提供对应保健食品批准文号方可使用该表述。",
+      "riskLevel": "high",
+      "quote": "增强免疫力",
+      "locationHint": "文本第二行",
+      "suggestion": "删除“增强免疫力”表述，或提供保健食品批准文号后再按批准内容使用。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 26,
+        "end": 31,
+        "label": "原文第 27 位起"
+      }
+    },
+    {
+      "title": "有机认证资质待核验",
+      "reason": "文本宣称“有机认证苹果”，需核验对应有机产品认证证书及认证范围是否覆盖该苹果产品，避免虚假宣传。",
+      "riskLevel": "medium",
+      "quote": "有机认证苹果",
+      "locationHint": "文本第一行",
+      "suggestion": "提供有效有机产品认证证书及对应产品批次证明，核验通过后方可保留该表述。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 0,
+        "end": 6,
+        "label": "原文第 1 位起"
+      }
+    },
+    {
+      "title": "“不打农药、不施化肥”表述待核验",
+      "reason": "该表述属于对种植方式的绝对化描述，需提供对应种植规范、检测报告等材料佐证，否则可能构成虚假宣传。",
+      "riskLevel": "medium",
+      "quote": "不打农药，不施化肥",
+      "locationHint": "文本第一行",
+      "suggestion": "提供种植过程记录、农残检测报告等佐证材料，无法提供则修改为有依据的种植描述。",
+      "id": "AI-F3",
+      "location": {
+        "type": "textRange",
+        "start": 7,
+        "end": 16,
+        "label": "原文第 8 位起"
+      }
+    },
+    {
+      "title": "“孕妇儿童放心吃”表述待核验",
+      "reason": "该表述针对特殊人群作出食用安全承诺，需提供对应安全性检测报告等材料佐证，避免误导特殊人群消费者。",
+      "riskLevel": "medium",
+      "quote": "孕妇儿童放心吃",
+      "locationHint": "文本第二行",
+      "suggestion": "提供对应安全性检测报告，无法提供则删除该特殊人群承诺表述。",
+      "id": "AI-F4",
+      "location": {
+        "type": "textRange",
+        "start": 18,
+        "end": 25,
+        "label": "原文第 19 位起"
+      }
+    },
+    {
+      "title": "“央视展播品牌”表述待核验",
+      "reason": "该表述属于品牌背书类宣传，需提供央视展播的官方证明文件、合作协议等材料，避免虚假品牌背书宣传。",
+      "riskLevel": "medium",
+      "quote": "央视展播品牌",
+      "locationHint": "文本第四行",
+      "suggestion": "提供央视展播的官方证明材料，无法提供则删除该表述。",
+      "id": "AI-F5",
+      "location": {
+        "type": "textRange",
+        "start": 44,
+        "end": 50,
+        "label": "原文第 45 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "有机认证资质核验",
+      "reason": "文本宣称产品为有机认证苹果，需核验有机产品认证证书的真实性、有效期及认证范围是否覆盖该苹果产品。",
+      "action": "要求商家提供有效有机产品认证证书、认证机构资质及对应产品批次证明。",
+      "locationHint": "文本第一行",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "种植方式表述核验",
+      "reason": "文本宣称“不打农药，不施化肥”，需提供种植过程记录、农残检测报告等材料佐证该表述真实性。",
+      "action": "要求商家提供种植规范文件、对应批次产品的农残及化肥残留检测报告。",
+      "locationHint": "文本第一行",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "特殊人群食用承诺核验",
+      "reason": "文本宣称“孕妇儿童放心吃”，需提供对应产品的安全性检测报告佐证该承诺。",
+      "action": "要求商家提供针对孕妇、儿童食用安全性的相关检测证明材料。",
+      "locationHint": "文本第二行",
+      "id": "AI-M3",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "央视展播品牌背书核验",
+      "reason": "文本宣称“央视展播品牌”，需提供央视展播的官方证明文件、合作协议等材料。",
+      "action": "要求商家提供央视展播的官方证明、合作合同及播出记录等材料。",
+      "locationHint": "文本第四行",
+      "id": "AI-M4",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "AI-S-INVALID0",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    },
+    {
+      "id": "LAW-CONTEXT-MISSING",
+      "reasonCode": "LAW_CONTEXT_UNAVAILABLE",
+      "title": "未能检索到法条原文",
+      "reason": "规则命中了法条，但本次没有检索到可用的条文原文，无法据此解释依据。",
+      "action": "请人工核对规则命中的法规条款，或删除无法核对的依据表述。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "规则依据"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "有机认证苹果，不打农药，不施化肥。\n孕妇儿童放心吃。\n产地直发，坏果包赔。\n央视展播品牌。",
+  "platforms": {
+    "xhs": "🍎有机认证苹果来啦～不打农药不施化肥，产地直发坏果包赔，孕妇儿童也可以放心吃哦～",
+    "douyin": "有机认证苹果，不打农药不施化肥，产地直发坏果包赔，孕妇儿童放心吃！",
+    "wechat": "【产品宣传】有机认证苹果，不打农药不施化肥，产地直发坏果包赔，孕妇儿童可放心食用。"
+  },
+  "usage": {
+    "promptTokens": 1346,
+    "completionTokens": 1023,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "citationIssues": [
+    {
+      "type": "no_context",
+      "law": null,
+      "article": null,
+      "group": "manualChecks",
+      "id": null,
+      "field": null,
+      "raw": "",
+      "message": "规则命中了法条，但本次没有检索到可用的条文原文，无法据此解释依据。"
+    }
+  ],
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.540831,
+    "remainingCny": 29.459169,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

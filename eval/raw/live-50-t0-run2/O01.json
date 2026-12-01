@@ -1,0 +1,165 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "我们是最权威、最专业的助孕机构，亚洲顶尖、顶级机构，在全国拥有11家助孕机构，多年来成功为数千多个不孕不育家庭实现求子梦想。",
+  "summary": "待审文本为助孕机构宣传内容，包含多处绝对化表述，同时涉及机构规模、服务成果等无依据事实主张，需人工核验相关资质与数据来源。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "使用绝对化用语“顶级”",
+      "reason": "原文使用“顶级”这类绝对化表述，属于广告法禁止的绝对化用语范畴，易对消费者产生不当引导。",
+      "riskLevel": "high",
+      "quote": "顶级",
+      "locationHint": "文本中部“亚洲顶尖、顶级机构”处",
+      "suggestion": "删除“顶级”表述，同时建议一并删除同句中“最权威、最专业”“亚洲顶尖”等同类绝对化表述，避免违规风险。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 21,
+        "end": 23,
+        "label": "原文第 22 位起"
+      }
+    },
+    {
+      "title": "无依据的绝对化资质宣传",
+      "reason": "原文使用“最权威、最专业”“亚洲顶尖”等绝对化表述宣传机构资质，未提供相关权威认定依据，易误导消费者。",
+      "riskLevel": "high",
+      "quote": "最权威、最专业的助孕机构，亚洲顶尖",
+      "locationHint": "文本开头至中部“我们是最权威、最专业的助孕机构，亚洲顶尖”处",
+      "suggestion": "删除上述无依据的绝对化资质表述，仅保留可提供证明的机构基本信息。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 3,
+        "end": 20,
+        "label": "原文第 4 位起"
+      }
+    },
+    {
+      "title": "无依据的机构规模与服务成果宣传",
+      "reason": "原文宣称“在全国拥有11家助孕机构，多年来成功为数千多个不孕不育家庭实现求子梦想”，未提供相关证明材料，属于无依据的事实主张。",
+      "riskLevel": "medium",
+      "quote": "在全国拥有11家助孕机构，多年来成功为数千多个不孕不育家庭实现求子梦想",
+      "locationHint": "文本后半段",
+      "suggestion": "删除该段无依据的规模与成果表述，待提供相关证明材料后再据实表述。",
+      "id": "AI-F3",
+      "location": {
+        "type": "textRange",
+        "start": 26,
+        "end": 61,
+        "label": "原文第 27 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "核验助孕机构相关资质",
+      "reason": "原文宣传为助孕机构，需核验其是否具备合法的医疗执业许可、辅助生殖相关资质，确认是否属于合规宣传范畴。",
+      "action": "要求商家提供医疗机构执业许可证、辅助生殖技术服务资质等相关证明文件，确认机构合法性。",
+      "locationHint": "全文",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "核验机构规模数据真实性",
+      "reason": "原文宣称“在全国拥有11家助孕机构”，未提供相关证明材料，需核验该数据的真实性。",
+      "action": "要求商家提供11家分支机构的营业执照、执业许可等证明材料，确认机构数量属实。",
+      "locationHint": "文本后半段“在全国拥有11家助孕机构”处",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "核验服务成果数据真实性",
+      "reason": "原文宣称“成功为数千多个不孕不育家庭实现求子梦想”，未提供相关证明材料，需核验该数据的真实性。",
+      "action": "要求商家提供相关服务案例统计、客户证明等材料，确认成果数据属实。",
+      "locationHint": "文本末尾“多年来成功为数千多个不孕不育家庭实现求子梦想”处",
+      "id": "AI-M3",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "AI-S-INVALID0",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    },
+    {
+      "id": "LAW-CONTEXT-MISSING",
+      "reasonCode": "LAW_CONTEXT_UNAVAILABLE",
+      "title": "未能检索到法条原文",
+      "reason": "规则命中了法条，但本次没有检索到可用的条文原文，无法据此解释依据。",
+      "action": "请人工核对规则命中的法规条款，或删除无法核对的依据表述。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "规则依据"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "我们是助孕机构，在全国拥有11家助孕机构，多年来成功为数千多个不孕不育家庭实现求子梦想。",
+  "platforms": {
+    "xhs": "我们是助孕机构，在全国拥有11家助孕机构，多年来成功为数千多个不孕不育家庭实现求子梦想。",
+    "douyin": "我们是助孕机构，在全国拥有11家助孕机构，多年来成功为数千多个不孕不育家庭实现求子梦想。",
+    "wechat": "我们是助孕机构，在全国拥有11家助孕机构，多年来成功为数千多个不孕不育家庭实现求子梦想。"
+  },
+  "usage": {
+    "promptTokens": 1335,
+    "completionTokens": 978,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "citationIssues": [
+    {
+      "type": "no_context",
+      "law": null,
+      "article": null,
+      "group": "manualChecks",
+      "id": null,
+      "field": null,
+      "raw": "",
+      "message": "规则命中了法条，但本次没有检索到可用的条文原文，无法据此解释依据。"
+    }
+  ],
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.571243,
+    "remainingCny": 29.428756,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

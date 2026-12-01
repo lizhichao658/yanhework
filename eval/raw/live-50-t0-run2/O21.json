@@ -1,0 +1,88 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "艾瑞万益生菌固体饮料，对便秘、幽门螺旋杆菌、胃炎、溃疡有作用。",
+  "summary": "文本为普通食品宣传内容，声称对便秘、幽门螺旋杆菌、胃炎、溃疡有作用，存在普通食品宣称疾病治疗/改善功效的风险，需人工核验产品资质及功效依据。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "普通食品宣称疾病治疗/改善功效",
+      "reason": "该产品为益生菌固体饮料，属于普通食品，文本声称其对便秘、幽门螺旋杆菌、胃炎、溃疡有作用，涉及疾病治疗/改善功效宣称，普通食品不得宣称此类功效，存在违规风险。",
+      "riskLevel": "high",
+      "quote": "对便秘、幽门螺旋杆菌、胃炎、溃疡有作用",
+      "locationHint": "文本后半段",
+      "suggestion": "删除疾病相关功效宣称，仅保留产品名称及普通食品属性描述，需人工核验产品是否具备保健食品或药品资质。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 11,
+        "end": 30,
+        "label": "原文第 12 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "产品资质及功效依据核验",
+      "reason": "需确认该产品是否为普通食品，是否具备保健食品或药品资质，以及声称的对便秘、幽门螺旋杆菌、胃炎、溃疡有作用是否有合法依据。",
+      "action": "要求商家提供产品生产许可、资质证明、功效相关的合法依据材料，核验是否符合食品/保健食品/药品宣传规范。",
+      "locationHint": "全文",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "AI-S-INVALID0",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "艾瑞万益生菌固体饮料。",
+  "platforms": {
+    "xhs": "艾瑞万益生菌固体饮料，日常饮品选择。",
+    "douyin": "艾瑞万益生菌固体饮料，欢迎了解。",
+    "wechat": "艾瑞万益生菌固体饮料，日常饮品。"
+  },
+  "usage": {
+    "promptTokens": 1284,
+    "completionTokens": 443,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.624602,
+    "remainingCny": 29.375398,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

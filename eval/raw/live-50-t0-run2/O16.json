@@ -1,0 +1,164 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "驼乳粉，一带一路签约项目，有相关省份优惠销售名额，改善肺结节、降血糖、降脂降压。",
+  "summary": "待审文本为驼乳粉营销内容，宣称其为一带一路签约项目、有相关省份优惠销售名额，并声称可改善肺结节、降血糖、降脂降压。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "普通食品宣称疾病治疗功效",
+      "reason": "驼乳粉属于普通食品，文本中声称其可改善肺结节、降血糖、降脂降压，属于非医疗、非药品宣称疾病治疗功效，违反广告法相关规定，易误导消费者。",
+      "riskLevel": "high",
+      "quote": "改善肺结节、降血糖、降脂降压",
+      "locationHint": "原文末尾功效描述部分",
+      "suggestion": "删除所有疾病治疗相关的功效宣称，仅保留产品基本属性描述。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 25,
+        "end": 39,
+        "label": "原文第 26 位起"
+      }
+    },
+    {
+      "title": "无依据宣称一带一路签约项目",
+      "reason": "文本声称驼乳粉为一带一路签约项目，但未提供相关签约证明文件，无法证实该身份宣称的真实性，易误导消费者。",
+      "riskLevel": "medium",
+      "quote": "一带一路签约项目",
+      "locationHint": "原文开头产品身份描述部分",
+      "suggestion": "删除该身份宣称，或提供官方签约证明材料后再使用。",
+      "id": "AI-F2",
+      "location": {
+        "type": "textRange",
+        "start": 4,
+        "end": 12,
+        "label": "原文第 5 位起"
+      }
+    },
+    {
+      "title": "无依据宣称相关省份优惠销售名额",
+      "reason": "文本声称有相关省份优惠销售名额，但未提供相关政策文件或授权证明，无法证实该优惠名额的真实性，易误导消费者。",
+      "riskLevel": "medium",
+      "quote": "有相关省份优惠销售名额",
+      "locationHint": "原文中间优惠政策描述部分",
+      "suggestion": "删除该优惠名额宣称，或提供相关政策证明材料后再使用。",
+      "id": "AI-F3",
+      "location": {
+        "type": "textRange",
+        "start": 13,
+        "end": 24,
+        "label": "原文第 14 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "一带一路签约项目真实性核验",
+      "reason": "文本声称驼乳粉为一带一路签约项目，未提供相关官方签约证明文件，无法确认该宣称的真实性。",
+      "action": "要求商家提供一带一路相关官方签约证明文件，核实该项目的真实性及与该驼乳粉产品的关联。",
+      "locationHint": "原文开头产品身份描述部分",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "相关省份优惠销售名额真实性核验",
+      "reason": "文本声称有相关省份优惠销售名额，未提供相关政策文件或授权证明，无法确认该优惠名额的真实性。",
+      "action": "要求商家提供相关省份的优惠政策文件或授权证明，核实该优惠名额的真实性及适用范围。",
+      "locationHint": "原文中间优惠政策描述部分",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "驼乳粉功效宣称依据核验",
+      "reason": "文本声称驼乳粉可改善肺结节、降血糖、降脂降压，未提供相关医学证明或权威机构检测报告，无法确认该功效宣称的真实性。",
+      "action": "要求商家提供相关医学证明或权威机构检测报告，核实该功效宣称的真实性及合法性。",
+      "locationHint": "原文末尾功效描述部分",
+      "id": "AI-M3",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "AI-S-INVALID0",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "AI-S-INVALID1",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "AI-S-INVALID2",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "驼乳粉。",
+  "platforms": {
+    "xhs": "驼乳粉，欢迎了解。",
+    "douyin": "驼乳粉，欢迎咨询。",
+    "wechat": "驼乳粉，欢迎选购。"
+  },
+  "usage": {
+    "promptTokens": 1290,
+    "completionTokens": 864,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.6116,
+    "remainingCny": 29.3884,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

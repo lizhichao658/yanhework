@@ -1,0 +1,100 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "纳豆激酶胶囊，溶解血栓、疏通血管、降低血液粘稠，抗氧化，提高人体免疫力。",
+  "summary": "待审文本为纳豆激酶胶囊的功效宣传内容，未提供产品资质、功效依据等相关证明材料，存在未经证实的医疗功效宣称风险。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "未经证实的医疗功效宣称",
+      "reason": "文本中宣称纳豆激酶胶囊具有溶解血栓、疏通血管、降低血液粘稠、抗氧化、提高人体免疫力的功效，未提供对应的产品资质、功效验证报告等证明材料，属于无依据的功效承诺。",
+      "riskLevel": "high",
+      "quote": "溶解血栓、疏通血管、降低血液粘稠，抗氧化，提高人体免疫力",
+      "locationHint": "正文功效描述部分",
+      "suggestion": "删除所有未经证实的功效宣称内容，仅保留产品名称等基础信息，待补充相关资质证明后再进行合规宣传。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 7,
+        "end": 35,
+        "label": "原文第 8 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "产品功效宣称依据核验",
+      "reason": "文本中提及的溶解血栓、疏通血管、降低血液粘稠、抗氧化、提高人体免疫力等功效，未提供对应的科学验证报告、产品注册/备案证明等材料，无法确认宣称的真实性与合规性。",
+      "action": "请提供该纳豆激酶胶囊的产品注册/备案凭证、功效验证相关的权威检测报告或临床研究资料，确认功效宣称是否符合相关规定。",
+      "locationHint": "正文功效描述部分",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "reasonCode": "RIGHTS_OR_IDENTITY",
+      "title": "产品资质与宣传合规性核验",
+      "reason": "未提供该产品的生产资质、经营许可等相关证明材料，无法确认产品本身的合法性，以及宣传内容是否符合食品/保健品/药品的相关监管要求。",
+      "action": "请提供该产品的生产许可证、经营资质、产品执行标准等材料，确认产品属性及宣传边界。",
+      "locationHint": "全文",
+      "id": "AI-M2",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "AI-S-INVALID0",
+      "reasonCode": "INVALID_AI_REFERENCE",
+      "title": "改写建议无法对应原文",
+      "reason": "AI 返回的原句或命中编号未能校验，未自动应用。",
+      "action": "请人工对照原文处理此建议。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "纳豆激酶胶囊。",
+  "platforms": {
+    "xhs": "纳豆激酶胶囊，相关功效请以产品说明为准。",
+    "douyin": "纳豆激酶胶囊，产品详情可咨询客服。",
+    "wechat": "纳豆激酶胶囊，如需了解产品信息可联系我们。"
+  },
+  "usage": {
+    "promptTokens": 1286,
+    "completionTokens": 570,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.578974,
+    "remainingCny": 29.421026,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}

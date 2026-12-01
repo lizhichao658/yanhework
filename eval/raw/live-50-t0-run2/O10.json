@@ -1,0 +1,77 @@
+{
+  "model": "doubao-seed-2-1-lite-260915",
+  "promptVersion": "audit-v2",
+  "extractedText": "“一步到位”一次性祛斑技术采用了全球最稳定、最安全、最科学、最彻底的色斑分解技术。",
+  "summary": "待审文本为祛斑技术宣传语，使用了“全球最稳定、最安全、最科学、最彻底”等绝对化表述，并宣称“一次性祛斑”，涉及医疗美容效果承诺。",
+  "coverage": "completed_for_declared_scope",
+  "coverageDetails": {
+    "visual": "not_applicable",
+    "audio": "not_applicable",
+    "fullDuration": false,
+    "sampled": false,
+    "fps": null,
+    "note": "仅为文本内容初筛，不替代事实核验。"
+  },
+  "findings": [
+    {
+      "title": "绝对化用语与效果承诺",
+      "reason": "文本使用“全球最稳定、最安全、最科学、最彻底”等最高级表述，且宣称“一次性祛斑”，属于对祛斑效果的绝对化承诺，缺乏可验证依据。",
+      "riskLevel": "high",
+      "quote": "全球最稳定、最安全、最科学、最彻底的色斑分解技术",
+      "locationHint": "全文",
+      "suggestion": "删除绝对化最高级表述及“一次性祛斑”等效果承诺，改为客观描述技术原理或适用范围。",
+      "id": "AI-F1",
+      "location": {
+        "type": "textRange",
+        "start": 16,
+        "end": 40,
+        "label": "原文第 17 位起"
+      }
+    }
+  ],
+  "manualChecks": [
+    {
+      "reasonCode": "FACT_EVIDENCE_MISSING",
+      "title": "祛斑技术资质与效果依据待核验",
+      "reason": "“一步到位”一次性祛斑技术是否具备相关医疗美容资质、临床验证数据及安全性评估材料，当前文本未提供任何证明。",
+      "action": "请提供该技术的医疗美容机构资质、临床验证报告、安全性评估文件及相关监管部门批准证明。",
+      "locationHint": "全文",
+      "id": "AI-M1",
+      "location": {
+        "type": "wholeAsset",
+        "label": "原文（需人工核对位置）"
+      }
+    },
+    {
+      "id": "GENERATED-FACTS",
+      "reasonCode": "AI_GENERATED_FACT_REVIEW",
+      "title": "核验生成稿是否新增事实",
+      "reason": "模型可能为填补被删除的宣传语而补造口味、工艺、原料、价格、身份或活动信息；生成成功不代表事实保真。",
+      "action": "逐句对照输入与材料，删除或补证任何新增事实；没有原件依据时不能确认。",
+      "location": {
+        "type": "wholeAsset",
+        "label": "AI 整稿与三平台稿"
+      }
+    }
+  ],
+  "suggestions": [],
+  "rewrittenText": "“一步到位”色斑分解技术，可咨询专业机构了解适用情况。",
+  "platforms": {
+    "xhs": "“一步到位”色斑分解技术，想了解的朋友可咨询专业机构，获取适合自己的方案。",
+    "douyin": "“一步到位”色斑分解技术，具体效果和适用情况请咨询专业机构。",
+    "wechat": "“一步到位”色斑分解技术，欢迎咨询专业机构了解详情。"
+  },
+  "usage": {
+    "promptTokens": 1291,
+    "completionTokens": 417,
+    "audioTokens": 0
+  },
+  "assetMetadata": null,
+  "lawContext": null,
+  "budget": {
+    "limitCny": 30,
+    "accountedCny": 0.594946,
+    "remainingCny": 29.405054,
+    "note": "开发服务的预算保护记录，非账户账单；失败或用量不明保守保留占用，费用以方舟控制台为准。"
+  }
+}
