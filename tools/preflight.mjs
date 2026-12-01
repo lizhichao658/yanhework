@@ -101,7 +101,7 @@ if (writeReport) {
     '# 发布前自检报告',
     '',
     `- 生成时间：${localTime}（UTC+8）`,
-    `- 仓库：\`${commit || 'unknown'}\``,
+    `- 生成时 HEAD（不含报告自身提交）：\`${commit || 'unknown'}\``,
     `- 环境：${process.platform} / Node ${process.version}`,
     `- 浏览器：${skipBrowser ? '已跳过（--skip-browser）' : chromeVersion()}`,
     `- 结论：${failed.length ? `**${failed.length} 项失败**` : '**全部通过**'}`,
