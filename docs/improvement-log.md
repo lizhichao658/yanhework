@@ -32,7 +32,7 @@
 ## 3. 公网 H5- `web/index.html`、`web/app.js`、`web/style.css`：文字体验版、三场景、样例、结果区、参考法条、AI 角标、导出 JSON。
 - 服务端：`/api/demo/health`、`/api/demo/review`；每日预算 3 元、单 IP 3 次、1500 字、单并发；`/api/review` 仍需口令。
 - 部署：`render.yaml`、`Dockerfile`、`docs/deploy-h5.md`；本地按生产配置验证 health 200、未配 Key 时 review 返回 503 `MODEL_NOT_CONFIGURED`。
-- 截图：`docs/screenshots/h5-shell.png`、`h5-result.png`、`h5-mobile.png`、`h5-offline.png`、`h5-offline-mobile.png`。- 离线评审演示：`demo/index.html`（双击 `demo/打开离线演示.cmd`），内置三组夹具、不联网；重生成 `node demo/build-fixtures.mjs`，说明见 `demo/README.md`。
+- 截图：`docs/screenshots/h5-shell.png`、`h5-result.png`、`h5-mobile.png`、`h5-offline.png`、`h5-offline-mobile.png`。- Git：本地仓库 `main` 已初始化，`docs/yanhe-repo.bundle`（2.3 MB）可离线克隆；推送与 Render 步骤见 `docs/git-and-deploy.md`。- 离线评审演示：`demo/index.html`（双击 `demo/打开离线演示.cmd`），内置三组夹具、不联网；重生成 `node demo/build-fixtures.mjs`，说明见 `demo/README.md`。
 - 待办：GitHub/Gitee 仓库 + Render（或微信体验版）与 ARK Key。
 
 ## 4. 多用户与云端案例
@@ -67,5 +67,6 @@ npm.cmd run docs:check      # 17 篇文档，检查链接/命令/本机路径
 - 已同步 `server/`、`miniprogram/`、`tests/`、`src/`、`eval/`、`web/`、`tools/`、`prompts/`、`docs/` 及根配置文件到 `07_工程与运行指引/01-完整源码`。
 - 同步后逐文件 SHA256 比对：0 处不一致；未复制 `node_modules`、`.env.local`、`assets`。
 - 交付源码无 `node_modules`，运行测试需在开发副本或先 `npm ci`。
+
 
 
