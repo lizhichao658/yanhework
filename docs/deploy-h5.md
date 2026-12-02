@@ -73,3 +73,18 @@ curl -X POST https://<service>.onrender.com/api/demo/review `
 
 
 
+
+## 8. 上线前 10 项检查（Render + 方舟）
+
+1. 方舟控制台「模型激活」页：`doubao-seed-2-1-lite-260915` 已开通，普通按量计费；如看到 `SetLimitExceeded` / “安全体验模式”，先调整或关闭该上限，否则线上第一次真实审核就会 429。
+2. Render 环境变量：`ARK_API_KEY`（sync: false）、`ARK_KEY_TYPE=payg`、`YANHE_PUBLIC_DEMO=1`、`YANHE_HOST=0.0.0.0`、`YANHE_ACCESS_TOKEN`（≥24 位，`/api/review` 用）、`YANHE_DEMO_BUDGET_CNY=3`、`YANHE_DEMO_PER_IP=3`、`YANHE_TRUST_PROXY=1`。
+3. 健康检查：`GET /api/demo/health` 返回 `ok:true` 且 `configured:true`；`remainingCny` 接近 3。
+4. 立刻做一次冒烟：`POST /api/demo/review` 传 50–100 字样例，确认 `findings` 非空、`model` 与 `promptVersion` 正确、耗时在 30–60 秒。
+5. 打开首页：提交按钮、结果卡片、`参考法条`、`AI 生成` 角标、导出 JSON 均可见；手机 4G 再试一次。
+6. 失败路径：临时把 Key 改错，确认页面显示“未配置/失败请人工核验”，而不是显示“未发现问题”。
+7. 预算：`docs/` 的演示页写清“每日 3 元、单 IP 3 次”；用完显示 429 文案，不静默失败。
+8. 隐私：页面边界说明与小程序说明页一致；不收集手机号、不保存原文到第三方；日志不打印 Key。
+9. 回滚：保留上一版 Render deploy；改坏时一键回滚，并把 `docs/roadmap.md` 第 1 项改回“未上线”。
+10. 证据：`node tools/check-deploy.mjs https://<your-app>.onrender.com` 全 PASS；截图存 `docs/screenshots/`；把 URL 写进 README、`docs/competition-evidence.md` 与报名表。
+
+> 冷启动：Render 免费实例空闲后会休眠，首次请求可能 30–60 秒；演示前先打开一次预热。真实模型调用还受方舟账号额度约束，和 Render 无关。
