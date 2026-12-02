@@ -51,3 +51,6 @@ node eval/run-eval.mjs --replay eval/replay/live-50-t0 --only C01,C02,... --out 
 ```
 
 第二次的 37 份原始响应在 `eval/raw/live-50-t0-run2/`；第一次的 50 份在 `eval/raw/live-50-t0/`。两组都未提交密钥，模型名与提示词版本在报告头。
+
+> 2026-12-02 10:07 复测：单 token 请求仍返回 429 SetLimitExceeded（账号 2133136407，doubao-seed-2-1-lite 被暂停）。需在方舟控制台「模型激活」页调整或关闭安全体验模式后再续跑；这不是本仓库脚本的限流。
+
