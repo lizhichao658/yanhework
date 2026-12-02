@@ -5,6 +5,7 @@ import fs from 'node:fs'
 import path from 'node:path'
 import { execFileSync } from 'node:child_process'
 import { fileURLToPath } from 'node:url'
+import { renderMarkdown } from './md-page.mjs'
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..')
 const site = path.join(root, '_site')
@@ -15,6 +16,18 @@ fs.mkdirSync(site, { recursive: true })
 // 1) 规则层报告：先重算，再渲染
 execFileSync(process.execPath, ['eval/run-eval.mjs', '--rules', '--out', 'eval/report-rules.md'], { cwd: root, stdio: 'inherit' })
 execFileSync(process.execPath, ['eval/build-report.mjs', '--rules', 'eval/report-rules.json', '--out', '_site/eval/index.html'], { cwd: root, stdio: 'inherit' })
+
+// 1b) 候选词条模拟（不调用模型）
+execFileSync(process.execPath, ['eval/simulate-candidates.cjs'], { cwd: root, stdio: 'inherit' })
+fs.mkdirSync(path.join(site, 'eval'), { recursive: true })
+fs.writeFileSync(
+  path.join(site, 'eval', 'candidates.html'),
+  renderMarkdown(fs.readFileSync(path.join(root, 'eval', 'report-candidates.md'), 'utf8').replace(/^#\s+.*\n+/, ''), {
+    title: '候选词条模拟（不调用模型）',
+    subtitle: '7 条候选规则对 50 例标注集的召回增益与合规负例误报；候选未进入生产词库。',
+  }),
+  'utf8',
+)
 
 // 2) 离线演示
 fs.cpSync(path.join(root, 'demo'), path.join(site, 'demo'), { recursive: true })
@@ -69,6 +82,10 @@ const html = `<!doctype html>
     <a class="card" href="eval/index.html">
       <div class="t">评测报告（规则层） →</div>
       <div class="d">50 例标注集、逐例命中/漏检、精确率与合规负例误报；只跑本地规则，不是模型效果。</div>
+    </a>
+    <a class="card" href="eval/candidates.html">
+      <div class="t">候选词条模拟 →</div>
+      <div class="d">7 条候选规则能补多少漏检、会不会误报合规文案；不调用模型，候选未进词库。</div>
     </a>
     <a class="card" href="capability-boundary.pdf">
       <div class="t">能力边界与评测说明（PDF） →</div>
