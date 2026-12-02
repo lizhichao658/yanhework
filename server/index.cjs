@@ -9,6 +9,7 @@ const { validateInput: validateChatInput } = require('../miniprogram/utils/chat-
 const { validateMedia } = require('./media.cjs')
 const { BudgetLedger, estimateUsage } = require('./budget.cjs')
 const { engine } = require('../miniprogram/utils/engine-instance.js')
+const { buildLawContext } = require('./law-context.cjs')
 const USER_ERROR_CODES = new Set(['INVALID_REQUEST', 'UNSUPPORTED_MEDIA', 'INVALID_MEDIA', 'MEDIA_TOO_LARGE', 'MEDIA_TOO_LONG', 'MEDIA_INSPECTION_UNAVAILABLE', 'PAYLOAD_TOO_LARGE', 'BUDGET_LIMIT', 'MODEL_NOT_CONFIGURED', 'AGENT_PLAN_KEY_NOT_SUPPORTED', 'MODEL_TIMEOUT', 'MODEL_UNAVAILABLE', 'MODEL_RATE_LIMIT', 'MODEL_ACCESS_DENIED', 'INVALID_AI_OUTPUT'])
 
 const WEB_FILES = { '/': 'index.html', '/index.html': 'index.html', '/app.js': 'app.js', '/style.css': 'style.css' }
@@ -48,7 +49,8 @@ function validateInput(body) {
   const scene = body.scene || 'other'
   if (!['laozihao', 'feiyi', 'other'].includes(scene)) throw Object.assign(new Error('适用场景无效。'), { code: 'INVALID_REQUEST' })
   if (body.asset && !['image', 'audio', 'video'].includes(body.asset.type)) throw Object.assign(new Error('素材类型尚未支持。'), { code: 'UNSUPPORTED_MEDIA' })
-  return { text, scene, asset: body.asset || null, analysis: engine.analyze(text, { scene }) }
+  const analysis = engine.analyze(text, { scene })
+  return { text, scene, asset: body.asset || null, analysis, lawContext: buildLawContext(analysis.violations) }
 }
 
 function dayKey() { return new Date().toISOString().slice(0, 10) }

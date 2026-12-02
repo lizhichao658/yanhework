@@ -20,7 +20,7 @@
 
 ```bash
 npm ci --ignore-scripts
-npm test                 # 444 passed / 30 files
+npm test                 # 445 passed / 30 files
 npm run law:check        # 26 条规则引用全部可解析
 npm run demo:check      # 离线演示四组样例（需本机 Chrome）
 npm run preflight       # 发布前一条命令：演示+静态站+法规+文档+评测
@@ -59,5 +59,6 @@ node eval/run-eval.mjs --base-url http://127.0.0.1:8009 --limit 12
 - `docs/cloud-cases.md`：云端案例数据模型与接口
 - `docs/testing.md`：测试与冷启动复现
 - `docs/roadmap.md`：五项能力状态与下一步
+
 
 

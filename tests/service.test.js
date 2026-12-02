@@ -62,6 +62,13 @@ describe('ordinary Ark configuration and safe response handling', () => {
     expect(video.messages[1].content[1].video_url).toMatchObject({ url: 'data:video/mp4;base64,AAAA', fps: 1 })
     expect(JSON.stringify(video)).not.toContain(config.apiKey)
   })
+  it('attaches law context to local review input so the model sees the cited articles', () => {
+    const parsed = validateInput({ text: '本店荣获国家级认证', scene: 'laozihao' })
+    expect(parsed.analysis.violations.length).toBeGreaterThan(0)
+    expect(parsed.lawContext.articles.length).toBeGreaterThan(0)
+    expect(parsed.lawContext.articles[0].text.length).toBeGreaterThan(10)
+  })
+
   it('validates missing fields instead of accepting syntactically valid but unusable JSON', () => {
     expect(() => normalizeResult({ summary: '通过' }, input(), enabled())).toThrow('字段')
     expect(() => normalizeResult({ ...plain(), summary: '   ' }, input(), enabled())).toThrow('摘要')
@@ -188,3 +195,4 @@ describe('HTTP integration without any real model call', () => {
     expect((await fetch(base + '/api/health')).status).toBe(200)
   })
 })
+

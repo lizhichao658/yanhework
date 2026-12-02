@@ -41,7 +41,7 @@ npm.cmd run dev:service
 ## 验证
 
 ```powershell
-npm.cmd test                 # 444 项离线单测：不联网、不连数据库、不调用付费 API
+npm.cmd test                 # 445 项离线单测：不联网、不连数据库、不调用付费 API
 npm.cmd run test:integration # 10 项 MongoDB 集成测试：真实 mongod + 副本集事务
 npm.cmd run law:check        # 26 条规则的 lawRef 是否已登记、是否引用已改号条款
 node eval/run-eval.mjs --replay <dir>   # 回放评测，见 eval/README.md
@@ -69,6 +69,7 @@ mongod 或由 `mongodb-memory-server-core` 首次运行时下载；网络受限�
 
 
 参考：[模型列表](https://docs.volcengine.com/docs/ark/model-list?lang=en)、[Chat API](https://docs.volcengine.com/docs/ark/chat-api?lang=zh&redirect=1)、[音频理解](https://docs.volcengine.com/docs/ark/audio-understanding?lang=en)、[价格](https://docs.volcengine.com/docs/ark/model-pricing?lang=en&redirect=1)、[Agent Plan 使用范围](https://docs.volcengine.com/docs/ark/agent-plan-personal-plan-overview?lang=en)。
+
 
 
 

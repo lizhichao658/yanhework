@@ -44,6 +44,7 @@ npm run law:check
 - 解析失败或已改号的引用直接跳过，不猜测条号。
 - Worker 在调用模型前把结果放进 `input.lawContext`；`ark.buildRequest` 把法条原文与“只能据此解释、不得扩展、不得引用未列出的条款”一起发送。
 - 模型结果保留 `lawContext`（法规、条款、版本、生效日期、来源链接），H5 结果页显示「参考法条」，JSON 导出可追溯。
+- **2026-12-02 修复**：本地 `server/index.cjs` 的 `validateInput` 此前只做规则分析、未注入 `lawContext`，导致 H5 与本地评测请求不带法条；云函数 `cloud-handlers.cjs` 路径一直正确。现已补上并加 `tests/service.test.js` 用例；2026-12-01 的 50 例真实基线因此不含法条上下文，法条引用维度需在额度恢复后复跑。
 
 ## 引用回验与降级
 

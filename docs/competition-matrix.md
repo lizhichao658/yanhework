@@ -15,7 +15,7 @@
 | 多用户与云端案例 | ✅ 代码/集成测试 | `server/cloud-cases.cjs`、`miniprogram/utils/case-sync.js`、7+4+2+3 条测试 | 云开发控制台建集合/索引 + 双账号真机 |
 | 法规 RAG | ✅ 可核对引用 | `src/core/laws.json`、`server/law-context.cjs`、`law-citations.cjs`、`law:check` | 引用误报/漏报未按维度拆分；真实模型抽样复盘待做 |
 
-工程基线：`npm test` 444 / 30 files；`npm run test:integration` 10 / 2 files；`npm run law:check` 26 条；`docs:check` 25 篇；`docs:consistency` 17 篇。
+工程基线：`npm test` 445 / 30 files；`npm run test:integration` 10 / 2 files；`npm run law:check` 26 条；`docs:check` 25 篇；`docs:consistency` 17 篇。
 
 ## 1. 方向一：AI 创新应用开发（首选）
 
@@ -64,7 +64,7 @@
 | 创新性 | 规则→法条→模型→人工四层；“待办清零才能确认”的状态机；引用回验与降级 |
 | 实用性 | 老字号/非遗/地方商家真实场景；C01 潍坊风筝案例；三平台稿与 Word/JSON 留痕 |
 | 完成度 | 小程序 + H5 + 离线站 + 云函数 + 案例库 + 预算；50 例标注集 |
-| 工程质量 | 444 单测 / 10 集成 / 24 条法规测试；docs 与数字一致性检查；CI |
+| 工程质量 | 445 单测 / 10 集成 / 24 条法规测试；docs 与数字一致性检查；CI |
 | 合规与边界 | AIGC 标识、隐私说明、法条来源与版本、明确“不构成法律意见” |
 
 ## 5. 三分钟评审路径
@@ -109,6 +109,7 @@ node eval/run-eval.mjs --validate
 npm.cmd run eval:rules
 npm.cmd run eval:gaps
 ```
+
 
 
 

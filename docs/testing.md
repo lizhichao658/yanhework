@@ -4,7 +4,7 @@
 
 | 层 | 命令 | 依赖 | 当前结果 |
 | --- | --- | --- | --- |
-| 离线单测 | `npm test` | 无网络、无数据库、无付费 API | 444 passed / 30 files |
+| 离线单测 | `npm test` | 无网络、无数据库、无付费 API | 445 passed / 30 files |
 | MongoDB 集成测试 | `npm run test:integration` | 本机 mongod（单节点副本集） | 10 passed / 2 files（约 4 秒） |
 
 `npm test` 用内存假库（`tests/cloud-store.test.js` 里的 `database()`：Map 当表、
@@ -82,10 +82,10 @@ npm run test:integration   # 需 MONGOMS_SYSTEM_BINARY 或首次下载 mongod
 | --- | --- |
 | clone | HEAD `cd68bcf`，工作区干净 |
 | `npm ci` | 644 packages，17.1 s |
-| `npm test` | 444 passed / 30 files，1.19 s |
+| `npm test` | 445 passed / 30 files，1.19 s |
 | `law:check` | 全部 lawRef 已登记，未引用已改号条款 |
 | `docs:check` | 25 篇 ok |
-| `docs:consistency` | 17 篇 ok（444 单测 / 30 文件；10 集成 / 2 文件；50 例） |
+| `docs:consistency` | 17 篇 ok（445 单测 / 30 文件；10 集成 / 2 文件；50 例） |
 | `eval --validate` | 50 条通过（31 official / 12 constructed / 7 compliant） |
 | `test:integration` | 10 passed / 2 files，4.41 s（真实 mongod） |
 
@@ -123,6 +123,7 @@ npm run test:integration   # 需 MONGOMS_SYSTEM_BINARY 或首次下载 mongod
 无浏览器环境用 `npm run preflight -- --skip-browser`；CI 不跑浏览器部分，只跑单测/法规/文档/评测。
 
 发布包校验（2026-12-01 实测）：`npm run release:verify -- release` 六项 PASS——目录存在、7 个文件哈希、RELEASE.json、bundle HEAD、静态站 zip 四入口、preflight 报告 6 项；篡改 README 后哈希与大小两项 FAIL、退出码 1。
+
 
 
 
