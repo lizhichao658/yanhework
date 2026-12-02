@@ -79,7 +79,7 @@ const html = `<!doctype html>
   <div class="stats">
     <div class="stat"><b>50</b>示例标注集</div>
     <div class="stat"><b>26</b>条本地规则 / 11 类</div>
-    <div class="stat"><b>444</b>项离线单测</div>
+    <div class="stat"><b>445</b>项离线单测</div>
     <div class="stat"><b>10</b>项真实 mongod 集成</div>
     <div class="stat"><b>24</b>条法规测试</div>
   </div>
@@ -110,5 +110,6 @@ const html = `<!doctype html>
 `
 fs.writeFileSync(path.join(site, 'index.html'), html, 'utf8')
 console.log(`site: _site (demo/ + eval/ + index.html${fs.existsSync(pdf) ? ' + capability-boundary.pdf' : ''})`)
+
 
 
